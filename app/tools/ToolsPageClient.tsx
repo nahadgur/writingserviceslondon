@@ -100,8 +100,8 @@ export function ToolsPageClient() {
         </div>
       </div>
       <section className="container-width tools-contact-wrap"><div className="tools-contact">
-        <div><h2>Ready to speak to a specialist?</h2><p>Wills, lasting powers of attorney, trusts and probate support across London. Most wills are drafted within 3 to 7 working days.</p></div>
-        <Link href="/contact/#enquiry" className="btn-primary">Get your free match</Link>
+        <div><h2>Ready to speak to a specialist?</h2><p>Request an introduction to an independent provider for wills, lasting powers of attorney or estate planning.</p></div>
+        <Link href="/contact/#enquiry" className="btn-primary">Request an introduction</Link>
       </div></section>
     </main>
     <Footer />

@@ -6,14 +6,14 @@ import { ServicesIndexClient } from './ServicesIndexClient';
 
 export const metadata: Metadata = withPageSeo("/services/", {
   title: 'Will Writing Services in London | Single Wills, LPAs, Trusts, Probate',
-  description: 'Six services for London families: single and mirror wills, lasting powers of attorney, trust planning, estate planning reviews, and probate support. Fixed fees quoted upfront.',
+  description: 'Six services for London families: single and mirror wills, lasting powers of attorney, trust planning, estate planning reviews, and probate support. Introductions to an independent provider.',
   alternates: { canonical: '/services/' },
   openGraph: {
     type: 'website',
     url: `${siteConfig.url}/services/`,
     siteName: siteConfig.name,
     title: 'Will Writing Services in London',
-    description: 'Six core will writing and estate planning services for London, with fixed fees and home visits.',
+    description: 'Six core will writing and estate planning services for London, with an introduction to an independent provider.',
     locale: 'en_GB',
   },
   twitter: {

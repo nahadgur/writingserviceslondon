@@ -1,12 +1,12 @@
 // Search and social metadata only. Visible editorial copy stays in its original data files.
 export const pageSeo: Record<string, { title: string; description: string }> = {
   "/": {
-    "title": "Will Writing Services London – Fixed Fees & Home Visits",
-    "description": "Will writing, LPAs and probate support across London. Fixed fees from £150, home visits and a free first conversation. Book your consultation."
+    "title": "Will Writing Services London | Wills & LPAs",
+    "description": "Request an introduction to an independent provider for wills, lasting powers of attorney and estate planning in London. Agree fees with them directly."
   },
   "/services/": {
     "title": "Will & Estate Planning Services in London",
-    "description": "Explore single wills, mirror wills, LPAs, trusts, estate planning and probate support in London. Fixed fees quoted upfront, with home visits available."
+    "description": "Explore single wills, mirror wills, LPAs, trusts, estate planning and probate support in London. Request an introduction and agree the scope and fees with the independent provider."
   },
   "/location/": {
     "title": "Will Writing Across London – Areas We Cover",
@@ -21,12 +21,12 @@ export const pageSeo: Record<string, { title: string; description: string }> = {
     "description": "Explore detailed guides to wills, inheritance tax, LPAs, trusts and probate. Understand your options and prepare for estate planning in London."
   },
   "/contact/": {
-    "title": "Contact Will Writing Services London – Book a Consultation",
-    "description": "Book a free, no-obligation will writing consultation in London. Send your enquiry using our form, or contact us with service and privacy questions."
+    "title": "Contact Will Writing Services London | Request an Introduction",
+    "description": "Request an introduction to an independent will-writing provider or contact us with website and privacy questions."
   },
   "/about/": {
     "title": "About Will Writing Services London",
-    "description": "Learn how Will Writing Services London works: fixed fees, home visits, drafting and signing support, and when we recommend a solicitor for your estate."
+    "description": "Find out who receives your enquiry, who drafts the documents and who charges for the work when you request an introduction."
   },
   "/tools/": {
     "title": "Will & Estate Planning Calculators – London",
@@ -41,12 +41,12 @@ export const pageSeo: Record<string, { title: string; description: string }> = {
     "description": "Read the terms for using Will Writing Services London, including our service scope, website information, limitations and how to contact us with questions."
   },
   "/services/single-will/": {
-    "title": "Single Will Writing in London – Fixed Fees & Home Visits",
-    "description": "Make a single will in London with advice on beneficiaries, executors and guardians. Fixed fees quoted upfront, with home visits and signing support."
+    "title": "Single Will Writing in London | Independent Provider",
+    "description": "Make a single will in London with advice on beneficiaries, executors and guardians. Ask the independent provider about their scope, price and signing arrangements."
   },
   "/services/mirror-wills/": {
     "title": "Mirror Wills in London – Wills for Couples",
-    "description": "Plan together with mirror wills for married couples and civil partners in London. Discuss your wishes, guardians and beneficiaries, with fixed fees."
+    "description": "Plan together with mirror wills for married couples and civil partners in London. Discuss your wishes, guardians and beneficiaries with an independent provider."
   },
   "/services/lasting-power-of-attorney/": {
     "title": "Lasting Power of Attorney in London – LPA Services",
@@ -58,7 +58,7 @@ export const pageSeo: Record<string, { title: string; description: string }> = {
   },
   "/services/estate-planning/": {
     "title": "Estate Planning in London – Wills, Trusts & LPAs",
-    "description": "Review your London estate with support on wills, trusts, LPAs, inheritance tax and gifting. Understand your options and agree a fixed fee before work starts."
+    "description": "Review your London estate with support on wills, trusts, LPAs, inheritance tax and gifting. Understand your options and ask the independent provider for a written quote."
   },
   "/services/probate-support/": {
     "title": "Probate Support in London – Estate Administration",

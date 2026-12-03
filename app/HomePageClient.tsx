@@ -79,7 +79,7 @@ export function HomePageClient() {
         <div><p className="eyebrow">Why this matters</p><h2 id="home-timing-title">When to Make or Update Your Will</h2></div>
         <div>
           <p className="home-body">The triggers are predictable: buying a property, having a child, a parent's health declining. But most families act only after something has already gone wrong.</p>
-          <p className="home-body">A will takes two weeks to complete. An LPA takes five months to register. A grant of probate on an intestate estate takes six months or more. Every day without the right documents in place is a risk your family carries for you.</p>
+          <p className="home-body">Wills and probate timelines depend on the circumstances. For lasting powers of attorney, <a href="https://www.gov.uk/power-of-attorney/register">GOV.UK estimates 8 to 10 weeks</a> for an application without mistakes. Your provider can explain what to prepare and what may take longer.</p>
           <div className="home-disclosures">{urgencyCards.map(card => <HomeDisclosure key={card.head} title={card.head}><p>{card.body}</p><Link href={card.href} className="home-text-link">{card.cta}</Link></HomeDisclosure>)}</div>
         </div>
       </section>

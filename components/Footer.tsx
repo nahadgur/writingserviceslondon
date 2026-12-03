@@ -27,7 +27,7 @@ export function Footer() {
       <div className="edition-footer-brand">
         <Link href="/" className="edition-logo"><Image src="/logo-transparent.webp" width={52} height={48} alt="" /><span>Will Writing Services London</span></Link>
         <p>Wills, mirror wills, lasting powers of attorney, trust planning and probate support for families across every London borough.</p>
-        <p>Fixed fees quoted before any work begins. Home visits throughout London, including evenings and weekends.</p>
+        <p>We introduce you to an independent provider, who drafts the documents and charges you directly.</p>
       </div>
       <FooterGroup title="Services">{list(serviceLinks)}</FooterGroup>
       <FooterGroup title="London areas">{list(areaLinks)}</FooterGroup>

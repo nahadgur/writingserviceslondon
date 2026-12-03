@@ -6,7 +6,6 @@ import { services, type Service } from '@/data/services';
 import { AREA_HUBS } from '@/data/locations';
 import { FAQS_SERVICES } from '@/data/site';
 import { serviceContent } from '@/data/serviceContent';
-import { getPricingSummary } from '@/data/pricing';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { HeroLeadForm } from '@/components/HeroLeadForm';
@@ -154,7 +153,6 @@ const COMMON_MISTAKES: Record<string, { headline: string; mistakes: { what: stri
 
 export function ServiceDetailClient({ service }: { service: Service }) {
 
-  const pricing = getPricingSummary(service.slug);
   const pair = PAIRS_WITH[service.slug];
   const pairedService = pair ? services.find(s => s.slug === pair.slug) : undefined;
   const mistakes = COMMON_MISTAKES[service.slug];
@@ -384,13 +382,13 @@ export function ServiceDetailClient({ service }: { service: Service }) {
               <div className="lg:sticky" style={{ top: 28 }}>
                 <div className="hidden lg:block mb-6"><HeroLeadForm service={service.title} /></div>
                 <div className="sidebar-box">
-                  <h3 style={h(20, { color: 'var(--ink)', marginBottom: 6 })}>Book a consultation</h3>
-                  <p className="body-sm mb-4">{service.title} covering your area, with home visits. Most wills drafted within 3 to 7 working days.</p>
+                  <h3 style={h(20, { color: 'var(--ink)', marginBottom: 6 })}>Request an introduction</h3>
+                  <p className="body-sm mb-4">Tell us what you need and we can introduce you to an independent provider.</p>
                   <Link href="/contact/#enquiry" className="btn-primary w-full justify-center">
                     Find a specialist
                   </Link>
                   <ul className="mt-4 space-y-2 pt-4" style={{ borderTop: '0.5px solid var(--border)' }}>
-                    {['Drafted in 3 to 7 days', 'Fixed fees from £150', 'Home visits London-wide'].map((p, i) => (
+                    {['Independent provider', 'Agree fees directly', 'Confirm availability before instructing'].map((p, i) => (
                       <li key={i} className="flex items-center gap-2">
                         <span style={{ width: 4, height: 4, borderRadius: '50%', background: 'var(--brand)', flexShrink: 0 }} />
                         <span className="body-sm">{p}</span>
@@ -399,26 +397,18 @@ export function ServiceDetailClient({ service }: { service: Service }) {
                   </ul>
                 </div>
 
-                {pricing && (
-                  <div className="sidebar-box">
-                    <p className="eyebrow mb-3">Typical cost</p>
-                    <p style={{ fontFamily: 'var(--font-inter), Arial, sans-serif', fontSize: 26, color: 'var(--ink)', marginBottom: 3 }}>
-                      {pricing.from} – {pricing.to}
-                    </p>
-                    <p className="body-sm">{pricing.note}</p>
-                  </div>
-                )}
+                <p className="body-sm mb-4">The independent provider is responsible for the work and charges you directly.</p>
 
                 <div className="sidebar-dark p-5 rounded-lg">
                   <p style={{ fontFamily: 'var(--font-inter), Arial, sans-serif', fontSize: 20, fontStyle: 'normal', color: '#fff', marginBottom: 6 }}>
-                    Fixed fees, quoted upfront
+                    Ask for a written quote
                   </p>
                   <p className="body-sm mb-4" style={{ color: "rgba(255,255,255,0.76)" }}>
-                    No hourly billing and no charge for the first conversation.
+                    Ask the provider what is included and whether any third-party fees are separate.
                   </p>
                   <Link href="/contact/#enquiry"
                     style={{ width: '100%', background: '#fff', color: 'var(--ink)', fontFamily: 'var(--font-inter), Arial, sans-serif', fontSize: 12, fontWeight: 500, padding: "10px", borderRadius: 0, border: 'none', cursor: 'pointer' }}>
-                    Book a consultation
+                    Request an introduction
                   </Link>
                 </div>
 

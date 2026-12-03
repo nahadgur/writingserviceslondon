@@ -3,7 +3,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { services } from '@/data/services';
-import { getPricingSummary } from '@/data/pricing';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 
@@ -22,9 +21,7 @@ export function ServicesIndexClient() {
               Our Services
             </h1>
             <p className="body-lg max-w-xl">
-              We cover every aspect of will writing and estate planning.
-              Tell us your situation and quote a fixed fee before any work begins,
-              not a directory listing.
+              We introduce London families to an independent provider. Explore what you can enquire about, then agree the scope and fees directly with the provider.
             </p>
           </div>
         </section>
@@ -34,13 +31,13 @@ export function ServicesIndexClient() {
           <div className="container-width">
             <div style={{ borderTop: '0.5px solid var(--border)' }}>
               {services.map(s => {
-                const p = getPricingSummary(s.slug);
+
                 return (
                   <article key={s.id} className="directory-service">
                     <div className="directory-service-image"><Image src={s.image} alt={s.title} fill sizes="(min-width:1000px) 180px, 88px" className="object-cover" /></div>
                     <div className="directory-service-copy"><h2><Link href={'/services/' + s.slug + '/'}>{s.title}</Link></h2><p>{s.description}</p></div>
                     <div className="directory-service-action">
-                      {p && <div><p className="directory-price">{p.range}</p><p className="directory-price-note">{p.note}</p></div>}
+
                       <Link href="/contact/#enquiry" className="btn-secondary">Find a specialist</Link>
                     </div>
                   </article>

@@ -10,29 +10,29 @@ import { AREA_HUBS } from '@/data/locations';
 import { FAQS_HOME } from '@/data/site';
 
 const trustItems = [
-  { head: 'Fixed fees from £150',    body: 'Quoted in full before any work starts' },
-  { head: 'Drafted in 3 to 7 days',  body: 'Faster when the situation is urgent' },
-  { head: 'Signing done properly',   body: 'Two witnesses, in person, done right' },
-  { head: 'Home visits London-wide', body: 'Evenings and weekends included' },
+  { head: "Independent provider", body: "We introduce you; the provider does the work." },
+  { head: "Know who you’re hiring", body: "Ask who will write your documents and handle your instructions." },
+  { head: "Agree costs directly", body: "Ask the provider for a written quote, including any separate fees." },
+  { head: "Ask what is available", body: "Confirm timing, appointments and signing arrangements before you proceed." },
 ];
 
 const urgencyCards = [
-  { head: 'Buying a Home Together',        body: 'Unmarried partners have zero rights under the Intestacy Rules. A will protects your partner\'s right to your shared home.', cta: 'Mirror wills for couples →', href: '/services/mirror-wills/' },
-  { head: 'Children Under 18',             body: 'Without a will, a court decides who raises your children if both parents die. A will names their guardian.', cta: 'Single wills with guardianship →', href: '/services/single-will/' },
-  { head: 'A Growing Estate',              body: 'London property values mean most families exceed the £325k IHT threshold. Planning now can reduce or eliminate the bill.', cta: 'Estate planning review →', href: '/services/estate-planning/' },
-  { head: 'A Parent in Declining Health',  body: 'An LPA must be registered while capacity exists. Once it is lost, the application cannot be made at all.', cta: 'Lasting power of attorney →', href: '/services/lasting-power-of-attorney/' },
+  { head: 'Buying a Home Together', body: 'Ask how the property is owned and how each of you wants to provide for the other.', cta: 'Explore wills for couples →', href: '/services/mirror-wills/' },
+  { head: 'Children Under 18', body: 'Talk through who you would want to look after your children and how you want to provide for them.', cta: 'Explore single wills →', href: '/services/single-will/' },
+  { head: 'A Growing Estate', body: 'Ask how your home, savings and other assets fit into your plans and what needs a closer look.', cta: 'Estate planning review →', href: '/services/estate-planning/' },
+  { head: 'Planning for Later Life', body: 'Find out how to start a conversation about who could help with decisions in the future.', cta: 'Lasting power of attorney →', href: '/services/lasting-power-of-attorney/' },
 ];
 
 const whyUs = [
-  { head: 'Drafted Around Your Estate', body: 'A template asks what you own. We ask how it is held, who depends on it, and what happens if someone dies first. A cohabiting couple with a shared mortgage, a Hampstead family facing a seven-figure IHT exposure and a business owner with shareholder obligations need three different wills, not three copies of one.' },
-  { head: 'The Signing Handled With You',         body: 'Most home-made wills fail at execution, not drafting. Video witnessing ended on 31 January 2024, so two witnesses must now be physically present at the same time, and a witness who inherits loses their gift. We take you through the signing rather than emailing a document and wishing you luck.' },
-  { head: 'Plain About What We Are',                body: 'Will writing is not a regulated activity in England and Wales and we are not a firm of solicitors. Where an estate genuinely needs one, because of overseas property, a likely dispute, or substantial business assets, we say so rather than take the work.' },
+  { head: "Start with the people who matter", body: "Tell the provider who depends on you and what you want to happen. They can explain the options that fit your circumstances." },
+  { head: "Know what happens before you sign", body: "Ask your provider to explain how you will review the draft, sign it, and tell your family where to find it." },
+  { head: "Clear about our role", body: "Will Writing Services London is an introduction service, not a firm of solicitors. The independent provider is responsible for the work you agree with them." },
 ];
 
 const processSteps = [
-  { n: '1', head: 'Consultation', body: 'We talk through your family, your assets and what you want to happen, at your home or by phone or video if that is easier. No charge, and no obligation to go ahead.' },
-  { n: '2', head: 'Drafting and Review', body: 'We draft the will around what you have told us, usually within three to seven working days, and send it over for you to read properly. You come back with changes until it says exactly what you mean.' },
-  { n: '3', head: 'Signing and Witnessing', body: 'We take you through the signing appointment, in person, with two eligible witnesses present at the same time. This is the step that decides whether the will works, so we do not leave it to chance.' },
+  { n: '1', head: "Tell us what you need", body: "Send a short enquiry. We use it to arrange an introduction to an independent provider." },
+  { n: '2', head: "Speak to the provider", body: "The provider explains what they offer, who will do the work and what it will cost. You decide whether to instruct them." },
+  { n: '3', head: "Review the documents", body: "If you go ahead, the provider takes your instructions, drafts your documents and explains the signing arrangements." },
 ];
 
 const featuredAreas = AREA_HUBS.slice(0, 8);
@@ -44,10 +44,10 @@ export function HomePageClient() {
       <section className="home-hero" aria-labelledby="home-title">
         <div className="home-hero-copy">
           <p className="eyebrow">Wills, LPAs and probate support &nbsp;·&nbsp; London</p>
-          <h1 id="home-title">Will Writing<br />Services London</h1>
-          <p className="home-intro">Wills, mirror wills, lasting powers of attorney, trusts and probate support for London families. Fixed fees from £150, home visits in every borough, and urgent appointments when time is short.</p>
-          <div className="home-actions"><Link href="/contact/#enquiry" className="btn-primary">Book a consultation</Link><Link href="/services/" className="btn-secondary">See all services</Link></div>
-          <p className="home-facts">Fixed fees from £150 &nbsp;·&nbsp; Home visits London-wide &nbsp;·&nbsp; Free first conversation</p>
+          <h1 id="home-title">Look after the people<br />who matter most.</h1>
+          <p className="home-intro">Will Writing Services London introduces you to an independent provider for wills, lasting powers of attorney and estate planning. The provider drafts your documents and bills you directly.</p>
+          <div className="home-actions"><Link href="/contact/#enquiry" className="btn-primary">Request an introduction</Link><Link href="/services/" className="btn-secondary">See all services</Link></div>
+          <p className="home-facts">Independent provider &nbsp;·&nbsp; Agree the scope and fees directly</p>
         </div>
         <div className="home-hero-media"><Image src="/images/london-edition.webp" alt="London townhouses" fill priority sizes="(min-width:1280px) 520px, (min-width:768px) 44vw, 100vw" className="object-cover" /></div>
       </section>
@@ -62,10 +62,10 @@ export function HomePageClient() {
             </HomeDisclosure>)}
           </div>
           <aside className="home-process" id="process" aria-labelledby="home-process-title">
-            <p className="eyebrow">How it works</p><h2 id="home-process-title">Our Will Writing Process</h2>
+            <p className="eyebrow">How it works</p><h2 id="home-process-title">How the introduction works</h2>
             {processSteps.map(step => <div className="home-process-step" key={step.n}><h3>{step.head}</h3><p>{step.body}</p></div>)}
-            <Link href="/contact/#enquiry" className="btn-primary">Book a consultation</Link>
-            <p className="home-process-note">The first conversation is free and there is no obligation to go ahead.</p>
+            <Link href="/contact/#enquiry" className="btn-primary">Request an introduction</Link>
+            <p className="home-process-note">Sending an enquiry does not instruct the provider or commit you to paid work.</p>
           </aside>
         </div>
       </section>
@@ -97,8 +97,8 @@ export function HomePageClient() {
       </section>
 
       <section className="home-contact-band">
-        <div><p className="eyebrow">Wills, LPAs and probate support &nbsp;·&nbsp; London</p><h2>Book Your Will Writing Consultation</h2><p className="home-facts">Fixed fees from £150 &nbsp;·&nbsp; Home visits London-wide &nbsp;·&nbsp; Free first conversation</p></div>
-        <Link href="/contact/#enquiry" className="btn-primary">Book a consultation</Link>
+        <div><p className="eyebrow">Will Writing Services London</p><h2>Take the first step for your family</h2><p className="home-facts">Ask for an introduction to an independent provider.</p></div>
+        <Link href="/contact/#enquiry" className="btn-primary">Request an introduction</Link>
       </section>
     </main>
     <Footer />

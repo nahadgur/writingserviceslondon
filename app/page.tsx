@@ -31,7 +31,7 @@ export default function HomePage() {
     '@type': 'WebPage',
     '@id': `${siteConfig.url}/#webpage`,
     name: 'Will Writing Services London',
-    description: 'Will writing service for London families. Single wills, mirror wills, lasting powers of attorney, trust planning and probate support, with home visits across every London borough.',
+    description: siteConfig.description,
     url: siteConfig.url,
     isPartOf: { '@id': `${siteConfig.url}/#website` },
     about: { '@id': `${siteConfig.url}/#organization` },

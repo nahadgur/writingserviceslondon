@@ -47,7 +47,7 @@ export const FAQS_HOME = [
   },
   {
     question: 'Do you visit people at home or in hospital?',
-    answer: 'Yes. We cover every London borough and most appointments happen at the client\'s home, including evenings and weekends. We also attend hospitals, hospices and care homes, which matters because the signing has to be done in person with two witnesses physically present.',
+    answer: 'Ask the independent provider about home, hospital or care-home appointments and confirm availability for your address before proceeding.',
   },
   {
     question: 'Do I need a solicitor or a will writer?',

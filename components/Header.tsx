@@ -51,6 +51,6 @@ export function Header() {
       </nav>
     </header>
     <button className={`edition-menu-backdrop ${open ? 'is-open' : ''}`} type="button" tabIndex={-1} aria-label="Close menu" aria-hidden={!open} onClick={() => { setOpen(false); toggle.current?.focus(); }} />
-    <div className="edition-mobile-action"><span>Will Writing Services London</span><Link href="/contact/#enquiry" className="btn-primary" onClick={() => setOpen(false)}>Book a consultation</Link></div>
+    <div className="edition-mobile-action"><span>Will Writing Services London</span><Link href="/contact/#enquiry" className="btn-primary" onClick={() => setOpen(false)}>Request an introduction</Link></div>
   </>;
 }

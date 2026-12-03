@@ -39,7 +39,7 @@ export function ContactPageClient() {
                 color: 'rgba(255,255,255,0.72)',
               }}
             >
-              The fastest way to get started is the enquiry form. For questions about how the service works, data requests, or feedback about work we have done, use the channels below.
+              The fastest way to get started is the enquiry form. For questions about the introduction, data requests or feedback about this website, use the channels below.
             </p>
           </div>
         </section>
@@ -58,7 +58,7 @@ export function ContactPageClient() {
                 padding: 28,
               }}
             >
-              <p className="eyebrow mb-3" style={{ color: 'var(--brand)' }}>Book a consultation</p>
+              <p className="eyebrow mb-3" style={{ color: 'var(--brand)' }}>Send an enquiry</p>
               <h2
                 style={{
                   fontFamily: 'var(--font-inter), Arial, sans-serif',
@@ -69,7 +69,7 @@ export function ContactPageClient() {
                   marginBottom: 12,
                 }}
               >
-                Book a consultation
+                Request an introduction
               </h2>
               <p
                 style={{
@@ -81,7 +81,7 @@ export function ContactPageClient() {
                   marginBottom: 20,
                 }}
               >
-                Tell us your situation. We will get back to you within one working day to arrange a consultation. Free, no obligation.
+                Tell us what type of help you need. We can introduce you to an independent provider who will explain their services and fees. Please do not include private family, financial or medical information.
               </p>
               <div className="edition-contact-form">
                 <HeroLeadForm />
@@ -209,7 +209,7 @@ export function ContactPageClient() {
               color: 'rgba(28,24,20,0.55)',
             }}
           >
-            We are not a firm of solicitors. Information on this site is general guidance about the law, not advice on your circumstances and estate planning specialists. See our{' '}
+            We are not a firm of solicitors. Information on this site is general guidance about the law, not advice on your own circumstances. See our{' '}
             <Link href="/about/" style={{ color: 'var(--brand)', textDecoration: 'underline' }}>about page</Link>
             {' '}for how we work, or our{' '}
             <Link href="/terms/" style={{ color: 'var(--brand)', textDecoration: 'underline' }}>terms</Link>

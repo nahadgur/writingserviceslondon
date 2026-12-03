@@ -4070,7 +4070,7 @@ export const blogArticles: BlogArticle[] = [
         },
         {
             "type": "p",
-            "text": "LPA registration takes 8-12 weeks with the Office of the Public Guardian (OPG) and requires completed LP1 forms, certificate provider signature, and £82 fee per LPA. Note the 2024 OPG backlog may extend waits, so apply early for property and financial or health and welfare LPAs. We guide donors through the process to appoint attorneys for financial affairs or health welfare decisions."
+            "text": "The Office of the Public Guardian charges £92 to register an LPA. GOV.UK estimates 8 to 10 weeks for an error-free application. See the official registration guidance at https://www.gov.uk/power-of-attorney/register."
         },
         {
             "type": "p",
@@ -4085,7 +4085,7 @@ export const blogArticles: BlogArticle[] = [
                 "Certificate provider signature (professional recommended).",
                 "Attorney acceptance forms signed.",
                 "Send original plus copies to OPG with fee.",
-                "Wait 8-12 weeks amid backlog.",
+                "Allow 8 to 10 weeks for an error-free application.",
                 "OPG issues reference number.",
                 "Store digital copies securely.",
                 "Provide activation instructions to donor."
@@ -4259,7 +4259,7 @@ export const blogArticles: BlogArticle[] = [
         },
         {
             "type": "p",
-            "text": "Fixed fees: Single lasting power of attorney £495 (inc. OPG £82), Mirror LPAs £795, Simple Will £250, Complex Will with Trusts £650, Probate Application £2,500 + VAT."
+            "text": "The Office of the Public Guardian registration fee is £92 per LPA. Ask for a current written quote for any preparation or other professional work, including what is included and whether VAT applies."
         },
         {
             "type": "p",
@@ -4339,7 +4339,7 @@ export const blogArticles: BlogArticle[] = [
         },
         {
             "type": "p",
-            "text": "Setting up Lasting Power of Attorney and Will Writing Services in London usually takes 2-4 weeks for wills (draughting and signing) and 8-12 weeks for LPAs due to Office of the Public Guardian registration. London-based services often expedite this with digital processes, but delays can occur during peak times. Starting early ensures protection when needed."
+            "text": "Allow 8 to 10 weeks for LPA registration if there are no mistakes in the application, according to GOV.UK. Ask separately about preparation time; it is not part of the stated registration period."
         },
         {
             "type": "h3",

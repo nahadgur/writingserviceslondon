@@ -10,7 +10,7 @@ export const pageSeo: Record<string, { title: string; description: string }> = {
   },
   "/location/": {
     "title": "Will Writing Across London – Areas We Cover",
-    "description": "Find will writing services in your London area. Explore 15 local hubs, nearby neighbourhoods and home visit options for wills, LPAs and estate planning."
+    "description": "Explore 15 London areas and request an introduction to an independent provider for wills, LPAs and estate planning."
   },
   "/blog/": {
     "title": "Will Writing & Estate Planning Blog – London",
@@ -62,7 +62,7 @@ export const pageSeo: Record<string, { title: string; description: string }> = {
   },
   "/services/probate-support/": {
     "title": "Probate Support in London – Estate Administration",
-    "description": "Get probate support in London, from applying for a grant to estate administration. Discuss property, paperwork and the help you need after a bereavement."
+    "description": "Understand grant fees, estate administration and what to check before instructing a probate professional in London."
   },
   "/guides/how-to-write-a-will-in-london/": {
     "title": "How to Write a Will in London – Step-by-Step Guide",
@@ -201,63 +201,63 @@ export const pageSeo: Record<string, { title: string; description: string }> = {
     "description": "Compare an LPA with deputyship for London families. Understand when each is used, how applications work and the differences in cost and timescale."
   },
   "/location/mayfair/": {
-    "title": "Will Writing in Mayfair W1 – Home Visits",
-    "description": "Will writing and estate planning in Mayfair W1, covering Belgravia and Knightsbridge. Discuss wills, LPAs and property with a home visit and upfront fees."
+    "title": "Will Writing in Mayfair W1 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Mayfair W1. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/kensington/": {
-    "title": "Will Writing in Kensington W8 – Home Visits",
-    "description": "Arrange will writing in Kensington W8 and nearby Notting Hill and Holland Park. Plan for family and property with home visits and fixed fees quoted upfront."
+    "title": "Will Writing in Kensington W8 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Kensington W8. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/chelsea/": {
-    "title": "Will Writing in Chelsea SW3 – Home Visits",
-    "description": "Will writing for Chelsea SW3, Fulham and South Kensington. Discuss your beneficiaries, property and lasting powers of attorney with home visits available."
+    "title": "Will Writing in Chelsea SW3 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Chelsea SW3. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/hampstead/": {
-    "title": "Will Writing in Hampstead NW3 – Home Visits",
-    "description": "Plan your will in Hampstead NW3, Golders Green or Highgate. Get support with family wishes, property and LPAs, with home visits and clear fees before work starts."
+    "title": "Will Writing in Hampstead NW3 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Hampstead NW3. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/islington/": {
-    "title": "Will Writing in Islington N1 – Home Visits",
-    "description": "Will writing in Islington N1, including Angel, Canonbury and Barnsbury. Arrange a home visit to discuss wills, LPAs and plans for your family and property."
+    "title": "Will Writing in Islington N1 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Islington N1. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/hackney/": {
-    "title": "Will Writing in Hackney E8 – Home Visits",
-    "description": "Arrange will writing in Hackney E8, Dalston and Stoke Newington. Discuss your wishes, executors and family circumstances with fixed fees and home visits."
+    "title": "Will Writing in Hackney E8 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Hackney E8. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/canary-wharf/": {
-    "title": "Will Writing in Canary Wharf E14 – Home Visits",
-    "description": "Will writing for Canary Wharf E14, Poplar and Limehouse. Plan for property, family and beneficiaries with home appointments and fees agreed before work begins."
+    "title": "Will Writing in Canary Wharf E14 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Canary Wharf E14. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/clapham/": {
-    "title": "Will Writing in Clapham SW4 – Home Visits",
-    "description": "Plan a will in Clapham SW4, Brixton or Balham. Discuss your partner, children and shared property, with home visits and fixed fees quoted before drafting."
+    "title": "Will Writing in Clapham SW4 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Clapham SW4. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/greenwich/": {
-    "title": "Will Writing in Greenwich SE10 – Home Visits",
-    "description": "Will writing in Greenwich SE10 and nearby Blackheath, Lewisham and Deptford. Get help planning your wishes, choosing executors and arranging a home visit."
+    "title": "Will Writing in Greenwich SE10 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Greenwich SE10. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/richmond/": {
-    "title": "Will Writing in Richmond TW9 – Home Visits",
-    "description": "Will writing and estate planning in Richmond TW9 and nearby areas. Discuss family wishes, property, trusts and LPAs with home visits and upfront fees."
+    "title": "Will Writing in Richmond TW9 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Richmond TW9. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/camden/": {
-    "title": "Will Writing in Camden NW1 – Home Visits",
-    "description": "Arrange will writing in Camden NW1, Primrose Hill and Kentish Town. Plan beneficiaries, executors and guardians with home visits and fixed fees agreed upfront."
+    "title": "Will Writing in Camden NW1 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Camden NW1. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/shoreditch/": {
-    "title": "Will Writing in Shoreditch EC2A – Home Visits",
-    "description": "Will writing for Shoreditch EC2A, Old Street and Spitalfields. Discuss family, property and business interests with a home visit and a clear fixed-fee quote."
+    "title": "Will Writing in Shoreditch EC2A – Independent Provider",
+    "description": "Enquire about wills and estate planning in Shoreditch EC2A. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/battersea/": {
-    "title": "Will Writing in Battersea SW11 – Home Visits",
-    "description": "Plan your will in Battersea SW11, Nine Elms or Clapham Junction. Get support with family wishes, shared property and LPAs, with home appointments available."
+    "title": "Will Writing in Battersea SW11 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Battersea SW11. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/dulwich/": {
-    "title": "Will Writing in Dulwich SE21 – Home Visits",
-    "description": "Will writing in Dulwich SE21, Herne Hill and nearby areas. Discuss your children, property and beneficiaries with home visits and fees agreed before drafting."
+    "title": "Will Writing in Dulwich SE21 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Dulwich SE21. Confirm scope, fees and availability directly with the independent provider."
   },
   "/location/stratford/": {
-    "title": "Will Writing in Stratford E15 – Home Visits",
-    "description": "Arrange will writing in Stratford E15, Bow and Forest Gate. Plan for family and property with help on wills and LPAs, plus home visits and upfront fees."
+    "title": "Will Writing in Stratford E15 – Independent Provider",
+    "description": "Enquire about wills and estate planning in Stratford E15. Confirm scope, fees and availability directly with the independent provider."
   }
 };

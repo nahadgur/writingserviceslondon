@@ -81,6 +81,6 @@ export const FAQS_LOCATION = [
   },
   {
     question: 'Do you offer ongoing estate planning reviews?',
-    answer: 'Yes. Estate planning is not a one-time exercise. Wills should be reviewed after marriage, divorce, births, deaths, property purchases, and significant changes in asset values, and we offer review and update arrangements as your situation changes.',
+    answer: 'Review your will after major changes such as marriage, divorce, a birth, a death or a change in property ownership. Ask the independent provider whether they offer a review and what it includes.',
   },
 ];

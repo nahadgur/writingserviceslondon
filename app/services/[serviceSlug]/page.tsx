@@ -23,7 +23,7 @@ export function generateMetadata({ params }: { params: { serviceSlug: string } }
   if (!service) return { title: 'Service not found' };
 
   const headline = titleSuffix[service.slug] ?? `${service.title} in London`;
-  const title = `${headline} | Fixed Fees, Home Visits`;
+  const title = `${headline} | Will Writing Services London`;
   const description = service.description;
   const url = `${siteConfig.url}/services/${service.slug}/`;
 

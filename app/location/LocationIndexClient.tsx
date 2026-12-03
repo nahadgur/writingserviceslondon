@@ -36,7 +36,7 @@ export function LocationIndexClient() {
               Will writing across every<br className="hidden sm:block" /> London area
             </h1>
             <p className="body-lg max-w-xl">
-              We cover all of London, with home visits in every borough. Select your area
+              We accept enquiries across London. Confirm appointment options with the independent provider. Select your area
               to see specialists, postcodes covered, and local estate planning information.
             </p>
           </div>

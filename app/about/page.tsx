@@ -10,7 +10,7 @@ import { editorialAuthorSchema } from '@/lib/schema';
 export const metadata: Metadata = withPageSeo("/about/", {
   title: 'About Us',
   description:
-    'Will Writing Services London is a will writing and estate planning service for London families. Fixed fees, home visits across every borough, and the signing handled properly.',
+    'Will Writing Services London introduces London families to an independent will writing and estate planning provider. Learn who drafts the documents and who charges you.',
   alternates: { canonical: '/about/' },
   robots: { index: true, follow: true },
 });
@@ -47,7 +47,7 @@ export default function AboutPage() {
                 color: 'rgba(255,255,255,0.72)',
               }}
             >
-              {siteConfig.name} writes wills, lasting powers of attorney and trusts for people across London. We come to you, quote a fixed fee before starting, and take you through the signing so the document actually works when it is needed.
+              {siteConfig.name} introduces London families to an independent provider for wills, lasting powers of attorney and estate planning. The provider carries out the work and charges you directly.
             </p>
           </div>
         </section>
@@ -67,29 +67,29 @@ export default function AboutPage() {
           >
             <Section title="What We Do">
               <p>
-                We draft single wills and mirror wills, prepare both types of lasting power of attorney, set up protective property and discretionary trusts, carry out estate planning reviews, and support executors through probate. The full breakdown is on the{' '}
+                We arrange the introduction rather than drafting wills or taking formal instructions. The topics you can enquire about are listed on the{' '}
                 <Link href="/services/">services page</Link>.
               </p>
               <p>
-                Most of the work happens at a client&apos;s kitchen table. We cover every London borough, including evenings and weekends, and we attend hospitals, hospices and care homes where health makes that necessary.
+                Before you agree to proceed, ask the provider which services they offer, how you can meet them and who will look after your instructions.
               </p>
             </Section>
 
             <Section title="What We Are Not">
               <p>
-                We are <strong>not</strong> a firm of solicitors, and we do not hold client funds. Will writing is not a regulated activity in England and Wales, which is worth knowing when you compare providers: the job title alone tells you very little, so ask about experience with estates like yours.
+                We are <strong>not</strong> a firm of solicitors. We do not give legal advice or draft your documents. Ask the provider to explain their qualifications and who will be responsible for your work.
               </p>
               <p>
-                Some matters genuinely need a solicitor. Contested estates, property held abroad, substantial business assets, and situations where a claim against the estate looks likely all fall into that category. We will tell you when your situation is one of them rather than take the work.
+                If your circumstances are complex, ask the provider whether a solicitor or other specialist should advise you before you decide how to proceed.
               </p>
             </Section>
 
             <Section title="How the Process Works">
               <ol>
-                <li><strong>Consultation.</strong> We talk through your family, your assets and what you want to happen. At your home, or by phone or video if that is easier. It is free and there is no obligation to go ahead.</li>
-                <li><strong>Quote.</strong> A fixed fee in writing before any work starts. No hourly billing, and any third-party costs such as the Office of the Public Guardian registration fee are identified separately.</li>
-                <li><strong>Drafting and review.</strong> Usually three to seven working days. You read the draft properly and come back with changes until it says exactly what you mean.</li>
-                <li><strong>Signing and witnessing.</strong> We take you through the signing appointment in person. This is the step that decides whether the will works at all.</li>
+                <li><strong>Enquiry.</strong> Tell us what kind of help you are looking for so we can arrange an introduction.</li>
+                <li><strong>Scope and fees.</strong> Ask the independent provider for their terms, a written quote and any separate charges before you instruct them.</li>
+                <li><strong>Drafting and review.</strong> If you proceed, the provider takes your instructions, drafts the documents and agrees how you can review them.</li>
+                <li><strong>Signing and witnessing.</strong> The provider explains the arrangements that apply to your documents.</li>
               </ol>
             </Section>
 
@@ -104,10 +104,10 @@ export default function AboutPage() {
 
             <Section title="What It Costs">
               <p>
-                A single will is £150 to £350 and mirror wills for a couple are £250 to £550 for the pair. Lasting powers of attorney are £300 to £900 each, plus the £82 Office of the Public Guardian registration fee. Trust planning runs from £500 to £1,500, estate planning reviews £400 to £1,200, and probate support for straightforward estates £1,500 to £3,500.
+                The independent provider sets and charges their own fees. Ask what is included and whether there are separate registration or other third-party fees.
               </p>
               <p>
-                Where a price sits in its range depends on complexity. The first conversation is free, and you get the full figure in writing before anything starts.
+                Sending an enquiry does not commit you to buying a service.
               </p>
             </Section>
 
@@ -122,7 +122,7 @@ export default function AboutPage() {
 
             <Section title="How We Handle Your Data">
               <p>
-                We collect only what we need to respond to your enquiry: name, contact details, broad service type and an optional message. We do not pass your details to any other company, and we never sell or share them for marketing. The full UK GDPR detail is in our{' '}
+                We collect contact details and the broad service type to respond and arrange an introduction. Please do not include sensitive details in the enquiry form. Read more in our{' '}
                 <Link href="/privacy/">privacy notice</Link>.
               </p>
             </Section>

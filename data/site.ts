@@ -3,7 +3,7 @@ export const siteConfig = {
   name: 'Will Writing Services London',
   tagline: 'Wills, Lasting Powers of Attorney and Estate Planning Across London',
   url: 'https://www.willwritingserviceslondon.co.uk',
-  description: 'Will writing service for London families. Single wills, mirror wills, lasting powers of attorney, trust planning and probate support. Fixed fees from £150, home visits across every London borough, urgent appointments when time is short.',
+  description: 'Will Writing Services London introduces families to an independent provider for wills, lasting powers of attorney and estate planning. The provider drafts the documents and charges clients directly.',
 };
 
 // Real testimonials only — do not add placeholder copy here.
@@ -20,10 +20,10 @@ export const TESTIMONIALS: {
 export const testimonials = TESTIMONIALS;
 
 export const TRUST_BADGES = [
-  { icon: 'PoundSterling', title: 'Fixed Fees, Quoted Upfront',     description: 'You get the full price before any work starts. No hourly billing, no surprise charges, and no fee for the initial conversation about what you need.' },
-  { icon: 'ShieldCheck',   title: 'Legally Compliant Documents',    description: 'Every will we draft complies with section 9 of the Wills Act 1837, and we take you through the signing and witnessing so the document holds up when it matters.' },
-  { icon: 'Award',         title: 'Home Visits Across London',      description: 'We come to you, in any London borough. Evening and weekend appointments are available, and we visit hospitals, hospices and care homes where the situation calls for it.' },
-  { icon: 'UserCheck',     title: 'Urgent Wills When Time Is Short', description: 'Where there is a diagnosis, imminent surgery or a sudden decline, we prioritise the appointment and can usually draft and complete a will within a day.' },
+  { icon: 'PoundSterling', title: 'Agree fees directly', description: 'Ask the independent provider for a written quote and what it includes before instructing them.' },
+  { icon: 'ShieldCheck', title: 'Independent provider', description: 'The provider takes your instructions, drafts the documents and explains how to sign them.' },
+  { icon: 'Award', title: 'London enquiries', description: 'Ask the provider what appointments and home visits they can offer.' },
+  { icon: 'UserCheck', title: 'Time-sensitive enquiries', description: 'Let us know if there is a deadline. Confirm availability directly with the provider.' },
 ];
 
 export const trustBadges = TRUST_BADGES;
@@ -35,15 +35,15 @@ export const FAQS_HOME = [
   },
   {
     question: 'How does the process work?',
-    answer: 'You tell us your situation and we arrange a consultation, at your home or by phone or video, whichever suits. We take your instructions, draft the will, and send it to you to read through and amend. Once you are happy with it we take you through the signing appointment, which has to happen in person with two witnesses present at the same time.',
+    answer: 'We introduce you to an independent provider. If you choose to instruct them, the provider takes your instructions, prepares the documents and explains the signing arrangements.',
   },
   {
     question: 'How much does a will cost in London?',
-    answer: 'A single will costs £150–£350 and mirror wills for a couple range from £250–£550 for the pair. Costs depend on complexity — straightforward wills sit at the lower end, while those involving trusts, business assets, or blended families require more detailed drafting. You get a fixed-fee quote before any work begins.',
+    answer: 'The independent provider sets and charges their fees. Ask for a written quote and whether there are any separate registration or third-party costs.',
   },
   {
     question: 'How quickly can a will be written?',
-    answer: 'Most wills are drafted within 3–7 working days of the consultation, and the whole process from first contact to a signed will usually takes one to two weeks. Where there is real urgency — a serious diagnosis, imminent surgery, or a sudden decline — we prioritise the appointment and can often draft and complete a will within a day.',
+    answer: 'Ask the independent provider to confirm a timeline for your circumstances. Tell us when you enquire if you have a deadline.',
   },
   {
     question: 'Do you visit people at home or in hospital?',
@@ -62,18 +62,18 @@ export const FAQS_SERVICES = [
   },
   {
     question: 'Can the whole process be handled remotely?',
-    answer: 'Consultations and document review can be done by phone or video. The signing cannot. Since the temporary video witnessing rules expired on 31 January 2024, every will in England and Wales must be signed with two witnesses physically present at the same time, so there is always one in-person appointment. We come to you for it.',
+    answer: 'Ask the independent provider which parts of their process they can handle remotely and what arrangements apply to signing your documents.',
   },
   {
     question: 'How do I know my documents will be legally valid?',
-    answer: 'Every document we draft complies with the Wills Act 1837 and current legislation, and we take you through execution, witnessing and attestation rather than leaving you to work it out. Getting the signing right is where most home-made wills fail.',
+    answer: 'Ask the independent provider who will draft the document and explain the signing and witnessing requirements before you proceed.',
   },
 ];
 
 export const FAQS_LOCATION = [
   {
     question: 'Do you cover all areas of London?',
-    answer: 'Yes. We work across all London areas and serve 15 major area hubs, each covering multiple surrounding neighbourhoods. Because we offer home visits throughout the capital, where you live within London is rarely a limiting factor.',
+    answer: 'We accept enquiries from London. Confirm which areas and appointment types the independent provider covers.' ,
   },
   {
     question: 'Why use a London will writer rather than an online service?',

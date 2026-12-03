@@ -31,7 +31,7 @@ const tools = [
   {
     id: 'lpa',
     title: 'LPA cost estimator',
-    desc: 'Calculate the cost of registering a lasting power of attorney including OPG fees, fee reductions, and the current 20-week timeline.',
+    desc: 'Calculate the cost of registering a lasting power of attorney including the standard OPG fee and possible help with fees.',
     guide: '/guides/lasting-power-of-attorney-guide/',
     guideLabel: 'LPA guide',
     component: <LPAEstimator />,

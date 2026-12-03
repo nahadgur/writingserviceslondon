@@ -261,8 +261,8 @@ export const guides: Guide[] = [
         id: 'registration-process',
         heading: 'Registering your LPA',
         body: [
-          'An LPA must be registered with the Office of the Public Guardian (OPG) before it can be used. Registration costs £82 per LPA (reduced to £41 or free if you receive means-tested benefits or have an income under £12,000). The application is submitted either online via the OPG\'s digital service or on paper using the prescribed forms.',
-          'Registration currently takes approximately 20 weeks from submission. This is the single most important timing consideration for LPAs -- you cannot use an unregistered LPA even in an emergency. Families who create an LPA only after a health event often find themselves waiting months for registration while decisions cannot be made.',
+          "An LPA must be registered with the Office of the Public Guardian before it can be used. The standard fee is £92 per LPA (£184 for both types). A 50% reduction or exemption may apply; see <a href=\"https://www.gov.uk/government/publications/applying-for-a-reduced-fee-for-your-power-of-attorney\">GOV.UK’s fee guidance</a>.",
+          "<a href=\"https://www.gov.uk/power-of-attorney/register\">GOV.UK</a> estimates 8 to 10 weeks if there are no mistakes in the application. Allow extra time if the Office of the Public Guardian needs corrections.",
           'During registration, the OPG notifies the people you have named as "persons to be notified" (if any) and your certificate provider. There is a 3-week waiting period during which anyone can raise an objection to the registration. If no objections are raised, the OPG registers the document and returns it with a stamp -- this stamped original is the document your attorneys will use.',
         ],
         toolSlot: 'lpa-estimator',
@@ -274,7 +274,7 @@ export const guides: Guide[] = [
         body: [
           'If you lose capacity without a registered LPA, nobody -- not your spouse, your adult children, or your closest relatives -- has legal authority to manage your finances or make decisions about your care. Banks will freeze accounts. Utility companies will not accept instructions from family members. Decisions about care placement and medical treatment fall entirely to clinical and social care professionals.',
           'The alternative is an application to the Court of Protection to appoint a deputy. This process costs £3,000-£5,000 in court fees and professional costs, takes 3-6 months, and results in an ongoing annual fee and reporting requirement to the OPG. Deputies are also subject to restrictions that attorneys under an LPA are not.',
-          'By contrast, an LPA costs £82 per document in OPG fees plus professional drafting costs of around £250-£500 per LPA. The cost difference is stark, and the LPA is available immediately when needed.',
+          "Registering one LPA costs £92 at the standard rate. Any professional preparation fee is separate. An LPA cannot be used before registration.",
         ],
         legalNote: 'Court of Protection deputyship is governed by Part 8 of the Mental Capacity Act 2005 (ss.16-23). The court has jurisdiction where a person lacks capacity and no valid LPA is in place. Application fees are set by the Court of Protection Fees Order 2023.',
       },
@@ -289,7 +289,7 @@ export const guides: Guide[] = [
       },
     ],
     faqs: [
-      { question: 'How long does it take to register an LPA?', answer: 'The OPG currently takes approximately 20 weeks to register an LPA from the date of receipt of a complete application. This includes a mandatory 3-week notification period. There is no expedited process for urgent cases -- the only way to have an LPA available quickly is to register it well in advance.' },
+      { question: 'How long does it take to register an LPA?', answer: 'GOV.UK estimates 8 to 10 weeks if there are no mistakes in the application.' },
       { question: 'Can I use an old enduring power of attorney?', answer: 'Yes, if it was properly executed before 1 October 2007. EPAs are still valid and can be used for property and financial affairs. However, an EPA does not cover health and welfare decisions. If you have an EPA, you should create a health and welfare LPA to cover the gap, and consider whether your EPA still reflects your wishes.' },
       { question: 'Do I need a solicitor to make an LPA?', answer: 'No. You can complete an LPA yourself using the OPG\'s online service or paper forms. However, errors in LPA documents can delay or prevent registration. Professional drafting reduces this risk and ensures the document reflects your wishes accurately. For complex situations -- multiple attorneys, joint and several authorities, restrictions or conditions -- professional help is particularly valuable.' },
       { question: 'Can my attorney make gifts from my estate?', answer: 'A property and financial affairs attorney can make gifts on your behalf only within the limits set out in s.12 of the Mental Capacity Act 2005 -- gifts on customary occasions (birthdays, weddings) of a reasonable value relative to the size of the estate. Larger gifts require Court of Protection approval. An attorney who makes gifts beyond these limits is acting improperly and can be removed by the OPG.' },
@@ -785,7 +785,7 @@ export const guides: Guide[] = [
         id: 'lpa-review',
         heading: 'Lasting powers of attorney',
         body: [
-          'If you do not have both a property and financial affairs LPA and a health and welfare LPA, the priority action is to create them now. The registration process currently takes approximately 20 weeks. A health event at 60 or 65 is not uncommon -- the window for creating LPAs while you still have capacity may be shorter than you expect.',
+          "If you are considering either type of LPA, allow time for registration. GOV.UK estimates 8 to 10 weeks if the application has no mistakes.",
           'If you have existing LPAs, check that the attorneys named are still appropriate, willing, and able to act. An attorney who is themselves elderly, unwell, or estranged from you may not be the right person to manage your affairs. Updating attorneys requires creating a new LPA -- the existing one cannot simply be amended.',
         ],
       },

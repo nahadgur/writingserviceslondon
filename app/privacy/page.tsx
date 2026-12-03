@@ -79,7 +79,7 @@ export default function PrivacyPage() {
           >
             <Section title="Plain-English summary">
               <p>
-                We collect your name, contact details, and the type of will or estate-planning help you need, so that we can contact you about your enquiry and carry out the work if you go ahead. We do not pass your details to any other company. They are never sold and never shared for marketing. You have full UK GDPR rights, including the right to ask us to delete your data and the right to complain to the ICO.
+                We use your name, contact details and the broad type of help you need to respond to your enquiry and arrange an introduction. We may share information from your enquiry with the independent provider for that purpose. The provider explains how they handle information you give them directly. Please do not include sensitive personal information in the form.
               </p>
             </Section>
 
@@ -87,10 +87,10 @@ export default function PrivacyPage() {
               <p>
                 {siteConfig.name} (&ldquo;we&rdquo;, &ldquo;us&rdquo;) operates {' '}
                 <strong>{siteConfig.url.replace(/https?:\/\//, '')}</strong>{' '}
-                as a will writing and estate planning service for London. We are the data controller for personal information submitted via this site.
+                as an introduction service for London. We are the data controller for personal information submitted via this site.
               </p>
               <p>
-                <strong>We are not a firm of solicitors.</strong> Will writing is not a regulated activity in England and Wales. We handle your enquiry ourselves and do not pass it to any other company.
+                <strong>We are not a firm of solicitors.</strong> The independent provider, not this website, carries out any work you agree to.
               </p>
             </Section>
 
@@ -106,7 +106,7 @@ export default function PrivacyPage() {
                 <li><strong>IP address</strong> — used briefly to rate-limit submissions and block automated spam. It is not stored alongside your enquiry record.</li>
               </ul>
               <p>
-                We do <strong>not</strong> collect estate values, asset details, beneficiary information, or any specific testamentary content through our forms. Those details are discussed at the consultation rather than collected through a web form.
+                Please do not put estate values, beneficiary details, medical information or proposed will instructions in the form. Provide any detailed information directly to your chosen provider through the channel they agree with you.
               </p>
               <p>
                 If you accept analytics cookies, we also collect anonymised browsing data through Google Analytics 4 — see &quot;Cookies&quot; below.
@@ -115,16 +115,16 @@ export default function PrivacyPage() {
 
             <Section title="3. Why we collect it (lawful basis)">
               <p>
-                We process enquiry data on the basis of <strong>your consent</strong> (UK GDPR Article 6(1)(a)). You tick a box on the form to confirm you want us to contact you about your enquiry. You can withdraw consent at any time by emailing us, and withdrawal does not affect the lawfulness of processing carried out before you withdrew.
+                We use your consent to contact you about an enquiry and share the necessary enquiry details to make the introduction. You can withdraw consent by emailing us. Withdrawal does not affect processing that was lawful before you withdrew.
               </p>
               <p>
-                If you go on to instruct us, we then process your data on the basis of <strong>performance of a contract</strong> (Article 6(1)(b)) for the work itself, and on the basis of our <strong>legal obligations</strong> (Article 6(1)(c)) where we are required to keep records of it.
+                If you instruct an independent provider, ask them for their privacy notice and how they handle the information you give them for the work.
               </p>
             </Section>
 
             <Section title="4. Who we share it with">
               <p>
-                We do not share your enquiry with any other will writer, firm, or introducer. Your details stay with us. The only third parties involved are the technology providers we use to run the site and hold our records, listed below. They act as our processors and may not use your data for their own purposes.
+                When arranging the introduction we may share the details needed for it, such as your name, contact details and requested service, with the independent provider. The provider may handle your information under their own privacy notice. We also use the technology providers listed below to operate the site and manage our enquiry records.
               </p>
               <p>The form submission itself is processed using:</p>
               <ul>
@@ -142,7 +142,7 @@ export default function PrivacyPage() {
 
             <Section title="5. How long we keep it">
               <p>
-                Enquiry records for people who do not go on to instruct us are kept for <strong>24 months</strong> from the date of submission, after which they are deleted. We keep them this long to handle follow-up questions and complaints. Where you do instruct us, we keep the client file for as long as we are required to, because a will can be relied on decades after it is signed and we may need to evidence how it was prepared and executed.
+                For enquiries that do not lead to an instruction, we keep our enquiry record for <strong>24 months</strong> from submission to handle follow-up questions and complaints. The independent provider’s retention policy for work you agree with them is separate.
               </p>
               <p>
                 Anonymised analytics data is retained for 14 months in Google Analytics, then automatically deleted by Google.

@@ -39,15 +39,15 @@ const tools = [
   {
     id: 'probate',
     title: 'Probate fee calculator',
-    desc: 'Estimate HMCTS court fees and professional costs for probate on a London estate, including timeline by complexity.',
+    desc: 'Check the standard first grant application fee and extra copy costs in England and Wales.',
     guide: '/guides/probate-guide-london/',
     guideLabel: 'Probate guide',
     component: <ProbateFeeCalculator />,
   },
   {
     id: 'care',
-    title: 'Care cost protection estimator',
-    desc: 'Illustrates the potential benefit of a protective property trust in shielding your estate from residential care cost means-testing.',
+    title: 'Residential care funding guide',
+    desc: 'Understand England’s current residential-care capital limits and what a council financial assessment considers.',
     guide: '/guides/trust-planning-guide/',
     guideLabel: 'Trust planning guide',
     component: <CareCalculator />,
@@ -77,7 +77,7 @@ export function ToolsPageClient() {
         <div className="container-width">
           <p className="eyebrow">Free tools</p>
           <h1>Estate planning calculators for London residents</h1>
-          <p className="body-lg">Six free tools covering inheritance tax, intestacy, LPA costs, probate fees, care cost protection, and will reviews. All figures current for 2026.</p>
+          <p className="body-lg">Six free tools covering inheritance tax, intestacy, LPA costs, probate fees, residential care funding, and will reviews.</p>
         </div>
       </section>
       <div className="container-width tools-workspace">

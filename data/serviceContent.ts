@@ -7,7 +7,7 @@ export const serviceContent: Record<string, {
     intro: [
       "A single will is the foundation of any estate plan — the legal document that determines who receives your assets, who manages your estate as executor, and who cares for any minor children as guardian. Without one, the Intestacy Rules decide these matters, and they rarely reflect what you would actually want.",
       "London residents face additional complexity: high property values mean even modest estates can exceed the inheritance tax threshold; complex family arrangements require careful drafting; and the pace of London life means important documents are often deferred until circumstances make them urgent. A professionally drafted will removes all of this uncertainty.",
-      "Our will writers produce documents that are legally robust, clearly expressed, and tailored to your specific circumstances. They take time to understand your wishes, explain the implications of different provisions, and ensure the final document truly reflects your intentions."
+      "This site introduces you to an independent provider. If you choose to instruct them, they draft your will and bill you directly. Ask for their written terms, scope and timings before you decide."
     ],
     benefits: [
       { "title": "Legal Certainty for Your Loved Ones", "desc": "A professionally drafted will removes ambiguity about your wishes and gives your executors clear authority to act. This prevents delays, reduces the risk of disputes, and ensures your estate is distributed as you intend — not as the Intestacy Rules dictate." },
@@ -34,7 +34,7 @@ export const serviceContent: Record<string, {
     intro: [
       "Mirror wills are two separate but matching wills — one for each partner — that leave everything to each other first, and then to the same chosen beneficiaries. They are the standard recommendation for married couples, civil partners, and cohabiting couples who share the same wishes for their estate.",
       "For cohabiting couples in particular, mirror wills are essential. The intestacy rules do not recognise unmarried partners — without a will, a partner receives nothing from your estate regardless of how long you have lived together. Mirror wills correct this and ensure both partners have proper legal protection.",
-      "Our will writers draft mirror wills that are legally robust, clearly differentiated where circumstances require, and reviewed jointly with both partners to ensure the provisions truly reflect what both of you want. The process is straightforward and typically completed within two weeks."
+      "An independent provider can explain whether mirror wills fit your circumstances. Check who will draft the wills, what their quote covers and when they can do the work."
     ],
     benefits: [
       { "title": "Protection for Unmarried Partners", "desc": "The intestacy rules offer no protection to unmarried partners. Mirror wills give both partners legal certainty that their estate passes to each other, not to the state or distant relatives." },
@@ -140,29 +140,22 @@ export const serviceContent: Record<string, {
   },
   "probate-support": {
     intro: [
-      "Probate is the legal process of administering a deceased person's estate — collecting assets, paying debts and taxes, and distributing what remains to the beneficiaries. Obtaining the grant of probate (or letters of administration where there is no will) gives executors the legal authority to deal with banks, investment providers, and property registries.",
-      "The probate process can be straightforward for simple estates, but it becomes complex when there is property to sell, inheritance tax to pay, overseas assets to address, or when family circumstances create complications. Professional probate support ensures the process is handled correctly, efficiently, and with appropriate care for the bereaved family.",
-      "Our probate specialists are experienced, compassionate professionals who guide executors through every stage of the process — from the initial application to the final distribution of the estate. They handle HMRC correspondence, IHT calculations, and legal formalities so executors can focus on supporting their families."
+      "A grant of probate, or letters of administration where appropriate, gives the personal representative authority to deal with an estate. Whether a grant is needed depends on how the assets were held and the requirements of the organisations involved.",
+      "This website does not prepare or submit grant applications or administer estates. Before instructing a professional, check who will do each part of the work, whether they are authorised for any reserved probate work, and what they will charge."
     ],
     benefits: [
-      { "title": "Executor Relief", "desc": "Being an executor is a significant legal responsibility. Professionals handle the paperwork, HMRC submissions, and legal formalities — allowing executors to focus on family support rather than administrative complexity during a difficult time." },
-      { "title": "HMRC Compliance", "desc": "Inheritance tax returns must be accurate and submitted on time. Errors can trigger HMRC enquiries and penalties. Specialist probate professionals ensure all valuations, deductions, and reliefs are properly handled and the IHT400 is correctly completed." },
-      { "title": "Faster Estate Administration", "desc": "Professional probate support typically results in faster estate resolution than DIY probate. Specialists know the process, understand common delays, and can escalate where necessary to keep things moving." },
-      { "title": "Dispute Risk Reduction", "desc": "Professional involvement reduces the risk of executor errors that can lead to personal liability, and provides clear documentation of all decisions — important if beneficiaries later question how the estate was administered." }
+      { title: "Check whether you need a grant", desc: "Ask the banks or other organisations holding assets what evidence they need." },
+      { title: "Separate grant fees from other costs", desc: "Court fees, professional charges and any tax due are different costs. Ask for a written breakdown." }
     ],
-    candidateIntro: "Probate support is valuable for:",
+    candidateIntro: "Independent specialist advice can be particularly useful for:",
     candidates: [
-      "Executors dealing with an estate for the first time and unfamiliar with the legal and administrative requirements",
-      "Estates with significant assets including property, investments, or business interests requiring formal valuation",
-      "Estates where inheritance tax is payable, requiring accurate completion of the IHT400 and supporting schedules",
-      "Complex estates involving overseas assets, multiple properties, or disputed ownership",
-      "Families where the executor lives overseas or is unable to manage the process personally due to their own health or circumstances"
+      "Executors dealing with their first estate",
+      "Estates with property, overseas assets or inheritance tax questions",
+      "Estates where the will or ownership of assets is disputed"
     ],
     process: [
-      { "title": "Estate Assessment", "desc": "Your specialist reviews the deceased's assets, liabilities, the will (if one exists), and the family situation. This identifies whether a grant of probate or letters of administration is needed, and whether inheritance tax applies." },
-      { "title": "Asset Valuation and IHT", "desc": "All assets are valued at the date of death. If inheritance tax is payable, the IHT400 and relevant schedules are completed, submitted to HMRC, and any tax due is arranged from estate funds before the grant can be issued." },
-      { "title": "Grant Application", "desc": "The probate application is submitted to the Probate Registry with the will (if applicable), death certificate, and inheritance tax forms. Current processing times vary — your specialist monitors progress and chases where necessary." },
-      { "title": "Estate Administration", "desc": "Once the grant is received, assets are collected, debts paid, final accounts prepared, and the estate distributed to beneficiaries according to the will or intestacy rules. Full estate accounts are provided to all beneficiaries." }
+      { title: "Gather the relevant information", desc: "Find the will if there is one, and list the assets, debts and organisations involved." },
+      { title: "Check the scope of professional help", desc: "Confirm who would do the work, what is included in their fee and whether they are authorised to prepare any grant papers." }
     ],
   },
 };

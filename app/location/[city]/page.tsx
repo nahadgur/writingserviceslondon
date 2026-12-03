@@ -38,8 +38,8 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
   const hub = getAreaHubBySlug(params.city);
   if (!hub) return { title: 'Area not found' };
 
-  const title = `Will Writers in ${hub.name} ${hub.postcode} | Fixed Fees, Home Visits`;
-  const description = `Will writing and estate planning covering ${hub.name} (${hub.postcode}) and surrounding areas including ${hub.subAreas.slice(0, 3).map(a => a.name).join(', ')}. Most wills drafted within 3 to 7 working days.`;
+  const title = `Will Writers in ${hub.name} ${hub.postcode} | Independent Provider`;
+  const description = `Will writing and estate planning covering ${hub.name} (${hub.postcode}) and surrounding areas including ${hub.subAreas.slice(0, 3).map(a => a.name).join(', ')}. Ask the independent provider about fees and availability.`;
   const url = `${siteConfig.url}/location/${hub.slug}/`;
 
   return withPageSeo('/location/' + hub.slug + '/', {
@@ -69,23 +69,23 @@ const serif = (size: number | string, extra?: React.CSSProperties): React.CSSPro
   ...extra,
 });
 
-function buildFaqs(hubName: string, subAreaNames: string[]) {
+function buildFaqs(hubName: string) {
   return [
     {
       question: `How quickly can a will be written in ${hubName}?`,
-      answer: `Most wills are drafted within 3 to 7 working days of the consultation. Where there is real urgency we prioritise the appointment and can often complete within a day. We cover ${hubName} and all surrounding areas including ${subAreaNames.slice(0, 4).join(', ')}.`,
+      answer: `Ask the independent provider for a timescale before you instruct them. Mention any deadline in your enquiry.`,
     },
     {
       question: `What does a will cost in ${hubName}?`,
-      answer: `A single will is £150 to £350 and mirror wills for a couple are £250 to £550 for the pair, depending on complexity. You get a fixed-fee quote before any work begins, and there is no charge for the initial conversation.`,
+      answer: `The independent provider sets and charges their own fees. Ask for a written quote that explains what is included before you proceed.`,
     },
     {
       question: `Do will writers offer home visits in ${hubName}?`,
-      answer: `Yes. We offer home visits across ${hubName} and surrounding areas, including evenings and weekends. For elderly clients or those with mobility issues this is standard practice.`,
+      answer: `Ask the independent provider whether they offer home visits in ${hubName}, what they cost and when they are available.`,
     },
     {
       question: `What estate planning services are available in ${hubName}?`,
-      answer: `In ${hubName} we handle single wills, mirror wills, both types of Lasting Power of Attorney, protective property trusts, discretionary trusts, estate planning reviews, and probate support.`,
+      answer: `You can enquire about wills, lasting powers of attorney, trusts and estate planning in ${hubName}. Check the provider’s scope and terms before instructing them.`,
     },
   ];
 }
@@ -125,7 +125,7 @@ export default function CityPage({ params }: { params: { city: string } }) {
     },
   };
 
-  const faqs = ac?.faqOverride ?? buildFaqs(hub.name, hub.subAreas.map(s => s.name));
+  const faqs = ac?.faqOverride ?? buildFaqs(hub.name);
   const nearbyHubs = AREA_HUBS.filter(h => h.region === hub.region && h.slug !== hub.slug);
 
   const faqSchema = {
@@ -233,10 +233,9 @@ export default function CityPage({ params }: { params: { city: string } }) {
         {/* ── Trust strip ──────────────────────────────────────── */}
         <div className="trust-strip">
           {[
-            { head: 'Drafted in 3 to 7 days',  body: 'Faster where the situation is urgent' },
-            { head: 'Fixed fees from £150',    body: 'Quoted upfront, no hourly billing' },
-            { head: 'We come to you',          body: 'Home visits, evenings and weekends' },
-            { head: 'Home visits available',   body: 'Most specialists will come to you' },
+            { head: 'Independent provider', body: 'They draft your documents' },
+            { head: 'Agree fees directly', body: 'Ask what a written quote includes' },
+            { head: 'Check appointment options', body: 'Confirm availability with the provider' },
           ].map((t, i) => (
             <div key={i} className="trust-item">
               <p className="trust-head">{t.head}</p>
@@ -355,8 +354,7 @@ export default function CityPage({ params }: { params: { city: string } }) {
                   Areas we cover around {hub.name}
                 </h2>
                 <p className="body-md mb-5">
-                  Our will writers serve clients across {hub.name} and all surrounding
-                  neighbourhoods — including {hub.subAreas.slice(0, 3).map(s => s.name).join(', ')} and beyond.
+                  We accept enquiries from {hub.name} and nearby neighbourhoods including {hub.subAreas.slice(0, 3).map(s => s.name).join(', ')}. Ask the provider what areas they cover.
                 </p>
                 <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 mb-5">
                   {hub.subAreas.map(a => (
@@ -497,13 +495,13 @@ export default function CityPage({ params }: { params: { city: string } }) {
                 </div>
 
                 <div style={{ background: 'var(--ink)', borderRadius: 0, padding: "20px 18px" }}>
-                  <p style={serif(20, { color: '#fff', marginBottom: 4 })}>From £150</p>
-                  <p className="body-sm mb-4" style={{ color: "rgba(255,255,255,0.76)" }}>Fixed-fee quotes, no hidden costs.</p>
+                  <p style={serif(20, { color: '#fff', marginBottom: 4 })}>Ask about fees</p>
+                  <p className="body-sm mb-4" style={{ color: "rgba(255,255,255,0.76)" }}>You agree the scope and fees directly with the provider.</p>
                   <a
                     href="/contact/#enquiry"
                     style={{ display: 'block', textAlign: 'center', textDecoration: 'none', background: '#fff', color: 'var(--ink)', fontFamily: 'var(--font-inter), Arial, sans-serif', fontSize: 12, fontWeight: 500, padding: "10px", borderRadius: 0 }}
                   >
-                    Get free quotes
+                    Request an introduction
                   </a>
                 </div>
               </div>

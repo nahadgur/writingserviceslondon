@@ -86,7 +86,7 @@ const COMMON_MISTAKES: Record<string, { headline: string; mistakes: { what: stri
     mistakes: [
       {
         what: 'Not registering the LPA until it\'s needed',
-        why: 'An LPA only takes effect once registered with the Office of the Public Guardian, which currently takes 16-20 weeks. Waiting until you need the LPA (e.g. after a sudden stroke) means months of delay during which no-one can act. A specialist registers it immediately, then it sits ready to use.',
+        why: 'An LPA only takes effect once registered with the Office of the Public Guardian, which GOV.UK estimates takes 8 to 10 weeks if there are no mistakes. Waiting until you need the LPA (e.g. after a sudden stroke) means months of delay during which no-one can act. Ask the provider what they can help with and who will submit the application.',
       },
       {
         what: 'Choosing only one attorney with no replacement',
@@ -140,8 +140,8 @@ const COMMON_MISTAKES: Record<string, { headline: string; mistakes: { what: stri
         why: 'Executors who distribute the estate before settling all debts and claims can become personally liable for the shortfall. The s27 Trustee Act 1925 advertisement and proper waiting period protect against this — generalists often skip it; specialists never do.',
       },
       {
-        what: 'Missing the 6-month deemed-domicile and IHT instalment windows',
-        why: 'IHT must be paid before the grant of probate is issued (with limited instalment options for property). Missing the structuring windows costs interest at HMRC\'s rate. A specialist sequences the probate application around these deadlines.',
+        what: 'Confusing the inheritance tax payment deadline with the probate application',
+        why: 'Inheritance Tax is usually due by the end of the sixth month after the death, with interest on late payment. Some assets may qualify for instalments. For relevant events from 6 April 2025, long-term UK residence generally replaced domicile for determining whether overseas assets are in scope. Cross-border estates need specialist advice.',
       },
       {
         what: 'Failing to claim the unused nil-rate band from a predeceased spouse',
@@ -194,7 +194,7 @@ export function ServiceDetailClient({ service }: { service: Service }) {
                   {service.description}
                 </p>
                 <div className="flex flex-col gap-2 mb-6">
-                  {['Fixed fee quoted upfront', 'Home visits across London', 'Covering all London areas'].map((b, i) => (
+                  {['Independent provider', 'Agree fees directly', 'Ask about availability'].map((b, i) => (
                     <div key={i} className="flex items-center gap-2.5">
                       <CheckCircle size={13} style={{ color: 'var(--brand)', flexShrink: 0 }} />
                       <span style={{ fontFamily: 'var(--font-inter), Arial, sans-serif', fontSize: 13.5, fontWeight: 400, color: 'rgba(255,255,255,0.88)' }}>{b}</span>
@@ -353,8 +353,8 @@ export function ServiceDetailClient({ service }: { service: Service }) {
                 {service.title} across London
               </h2>
               <p className="body-md mb-5">
-                We cover {service.title.toLowerCase()} specialists across all major London areas.
-                Select your area to find specialists who serve your neighbourhood specifically.
+                You can enquire about {service.title.toLowerCase()} across London.
+                Select your area and ask the independent provider to confirm availability.
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 mb-8">
                 {AREA_HUBS.map(hub => (

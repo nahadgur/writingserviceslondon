@@ -1,4 +1,5 @@
 // data/guides.ts
+import { probateFeesSummary } from '@/lib/probateFees';
 // 12 authoritative estate planning guides for London residents
 // Legal citations accurate as of 2026. No em dashes. Apostrophes escaped.
 
@@ -466,7 +467,7 @@ export const guides: Guide[] = [
     publishDate: '2026-01-15',
     readingTime: 14,
     heroHeading: 'A trust is not a tax dodge -- it is a mechanism for ensuring the right people receive the right assets at the right time',
-    heroParagraph: 'Trusts have a reputation for complexity and opacity that puts most families off considering them. In reality, the most commonly used trusts in English estate planning are straightforward in purpose: they protect assets from care costs, ensure property reaches intended beneficiaries, and give flexibility to accommodate changing circumstances. This guide explains the main types and when each is appropriate.',
+    heroParagraph: 'Trusts have a reputation for complexity and opacity that puts most families off considering them. In reality, the most commonly used trusts in English estate planning are straightforward in purpose: they can control how assets pass to beneficiaries and give flexibility to accommodate changing circumstances. This guide explains the main types and when each is appropriate.',
     relatedService: 'trust-planning',
     relatedLocations: ['dulwich', 'hampstead', 'richmond'],
     relatedGuides: ['inheritance-tax-guide-london', 'mirror-wills-guide', 'estate-planning-over-50'],
@@ -483,14 +484,14 @@ export const guides: Guide[] = [
       },
       {
         id: 'protective-property-trust',
-        heading: 'Protective property trust -- shielding the family home from care costs',
+        heading: 'Protective property trusts and residential care assessments',
         body: [
           'A protective property trust (PPT), sometimes called a property trust will, is the most widely used trust in English estate planning for homeowning couples. It works by ensuring that when the first partner dies, their share of the family home does not pass outright to the survivor but instead passes into a trust, with the survivor as the primary beneficiary.',
-          'The practical effect is that the deceased\'s share of the property is ring-fenced. If the surviving partner later needs residential care, the local authority means-tests their assets -- including property. But the deceased\'s share, held in trust, is not the survivor\'s asset and should not be assessed. The survivor\'s own share may still be assessed, but protecting half the property significantly reduces exposure.',
+          'Whether a council includes any property or trust interest in a residential care assessment depends on the ownership, trust terms and circumstances. The council may also consider deliberate deprivation of assets. A trust does not guarantee a lower contribution.',
           'The survivor has the right to live in the property during their lifetime under the trust terms. On the survivor\'s death, both shares of the property pass to the ultimate beneficiaries -- typically the children. The trust also provides protection if the survivor remarries, ensuring the deceased\'s share does not ultimately pass to a new spouse.',
         ],
         toolSlot: 'care-cost-calculator',
-        legalNote: 'Means-testing for residential care is governed by the Care Act 2014 and the Care and Support (Charging and Assessment of Resources) Regulations 2014. The upper threshold above which a person is fully self-funding is currently £100,000 (increased from £23,250 in October 2025). The treatment of property held in trust depends on the nature of the interest -- a life interest does not give the beneficiary a capital asset for means-testing purposes.',
+        legalNote: 'In England in 2026–27 the residential-care capital limits are £14,250 and £23,250. The council assesses income and capital and determines which assets count.',
         tip: 'A PPT only works if the property is owned as tenants in common rather than joint tenants. If your property is held as joint tenants, a deed of severance must be executed before the wills are made. Your will writer will advise on this.',
       },
       {
@@ -566,7 +567,7 @@ export const guides: Guide[] = [
           'The probate application itself is made online via the HMCTS probate service at probate.service.gov.uk, or on paper. The original will and death certificate must be submitted. HMCTS will issue the grant once satisfied that the application is complete and any IHT has been accounted for.',
         ],
         toolSlot: 'probate-fee-calculator',
-        legalNote: 'The probate fee is set by the Probate Fees Order 2021: £300 for estates over £5,000, reduced to nil for estates of £5,000 or less. Certified copies of the grant cost £1.50 each. The online probate service was made available as the primary route for personal applications following the Courts and Tribunals Service\'s digital reform programme.',
+        legalNote: probateFeesSummary,
       },
       {
         id: 'iht-catch22',
@@ -584,7 +585,7 @@ export const guides: Guide[] = [
         body: [
           'Once the grant of probate is issued, the executor has full authority to collect assets, pay debts, and distribute the estate. This includes collecting all bank accounts, claiming life insurance proceeds, selling or transferring property, and filing any outstanding tax returns on behalf of the deceased.',
           'Executors have personal liability for errors. An executor who distributes the estate before paying all debts -- including unknown creditors -- can be personally liable to those creditors. An executor who fails to account for tax correctly can be liable for penalties. Advertising for creditors in the London Gazette and a national newspaper provides protection under the Trustee Act 1925 s.27.',
-          'For complex estates, professional probate support removes this personal liability risk and speeds the administration. Our [probate support service](/services/probate-support/) covers executors across London.',
+          'An executor of a complex estate may want qualified advice. Confirm who will act, what they are authorised to do and what they charge. Read our [probate information page](/services/probate-support/) for more context.',
         ],
         legalNote: 'Executor liability to unknown creditors is governed by s.27 of the Trustee Act 1925, which provides protection to executors who advertise in the prescribed manner before distributing the estate. The limitation period for creditor claims against estates is six years for most claims under the Limitation Act 1980.',
       },
@@ -599,7 +600,7 @@ export const guides: Guide[] = [
       },
     ],
     faqs: [
-      { question: 'How much does probate cost in London?', answer: 'The court fee is £300 for estates over £5,000. Professional probate support costs vary: fixed fee for simple estates from around £1,500-£3,000; percentage-based fees (typically 1-2% of the gross estate value) for larger or more complex estates. The total cost for a £1,000,000 London estate with property and IHT might be £15,000-£25,000 in professional fees and court costs.' },
+      { question: 'How much does probate cost in London?', answer: probateFeesSummary },
       { question: 'How long does probate take?', answer: 'HMCTS currently processes straightforward probate applications in 8-16 weeks. The overall estate administration -- from death to final distribution -- takes an average of 9-12 months for straightforward estates and 12-24 months where property sales, IHT, or disputes are involved.' },
       { question: 'Do I need a solicitor for probate?', answer: 'No. Executors can apply for probate personally using the HMCTS online service or paper forms. However, for estates involving IHT, property in sole names, disputes between beneficiaries, or overseas assets, professional help significantly reduces the risk of errors and delays. The cost of putting things right after an error typically exceeds the cost of professional advice upfront.' },
       { question: 'What is the difference between probate and letters of administration?', answer: 'A grant of probate is issued where the deceased left a valid will naming an executor who is applying. Letters of administration are issued where there is no will (or no executor able and willing to act) -- the court appoints an administrator from the statutory next of kin hierarchy. Both documents give the holder authority to collect and distribute the estate.' },

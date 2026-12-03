@@ -9,7 +9,7 @@ import { siteConfig } from '@/data/site';
 export const metadata: Metadata = withPageSeo("/terms/", {
   title: 'Terms of use',
   description:
-    'Terms of use for Will Writing Services London, a will writing and estate planning service for London. Read the rules of using this site and the limits of our liability.',
+    'Terms of use for Will Writing Services London, an introduction service. Independent providers set the terms and fees for their work.',
   alternates: { canonical: '/terms/' },
   robots: { index: true, follow: true },
 });
@@ -79,7 +79,7 @@ export default function TermsPage() {
           >
             <Section title="1. About these terms">
               <p>
-                These terms govern your use of {siteConfig.url.replace(/https?:\/\//, '')} and the will writing and estate planning service operated by {siteConfig.name}. By using the site or submitting an enquiry, you agree to these terms. If you don&apos;t agree, please don&apos;t use the service.
+                These terms govern your use of {siteConfig.url.replace(/https?:\/\//, '')} and our introduction service. By using the site or submitting an enquiry, you agree to these terms. If you don&apos;t agree, please don&apos;t use the service.
               </p>
               <p>
                 We may update these terms from time to time. The &quot;Last reviewed&quot; date at the top of the page reflects the most recent change. Continued use of the site after changes means you accept the updated terms.
@@ -88,16 +88,16 @@ export default function TermsPage() {
 
             <Section title="2. What we are">
               <p>
-                {siteConfig.name} is a will writing and estate planning service for London. We take your instructions, draft the documents, and take you through signing and witnessing.
+                {siteConfig.name} is an introduction service for London. We do not take formal will instructions, draft your documents or provide legal advice.
               </p>
               <p>
-                <strong>We are not a firm of solicitors and we do not hold client funds.</strong> Will writing is not a regulated activity in England and Wales. Where a matter genuinely calls for a solicitor, for example contested estates, substantial business assets, or property held abroad, we will tell you so rather than take the work.
+                <strong>We are not a firm of solicitors.</strong> If you agree to proceed, you instruct the independent provider directly. They are responsible for the services they agree to deliver.
               </p>
             </Section>
 
             <Section title="3. Quotes and fees">
               <p>
-                The initial consultation is free and carries no obligation to proceed. If you decide to go ahead we give you a fixed-fee quote in writing before any work begins, and that is the price you pay. We do not bill by the hour. Third-party fees, such as the Office of the Public Guardian registration fee for a lasting power of attorney, are payable separately and we will identify them in the quote.
+                The independent provider sets and charges their own fees. Ask for their written terms, the total price and any separate registration or other third-party charges before you instruct them. Sending us an enquiry does not commit you to paying for or instructing the provider.
               </p>
             </Section>
 
@@ -115,24 +115,24 @@ export default function TermsPage() {
               <ul>
                 <li>You are at least 18 years old.</li>
                 <li>The information you provide in the enquiry form is accurate and complete to the best of your knowledge.</li>
-                <li>You consent to us contacting you about your enquiry (you tick a box on the form to confirm this).</li>
+                <li>You confirm you want us to respond and can share your details with an independent provider for the introduction, as explained in the privacy notice.</li>
                 <li>You will not use the site to submit malicious, abusive, or fraudulent enquiries, or to attempt to interfere with the site&apos;s operation.</li>
               </ul>
             </Section>
 
             <Section title="6. Our responsibilities to you">
               <p>
-                When you instruct us, we are responsible for:
+                We handle the introduction. The provider is responsible for the work under the terms you agree with them. Before proceeding, ask them to explain:
               </p>
               <ul>
-                <li>Quoting a fixed fee in writing before work begins, and honouring it.</li>
-                <li>Taking your instructions properly and drafting documents that reflect them.</li>
-                <li>Explaining what the law requires for the document to be valid, including how it must be signed and witnessed.</li>
-                <li>Setting out clearly what happens to the original document and how it can be retrieved.</li>
-                <li>Responding to complaints about our work.</li>
+                <li>Who will carry out the work and what it will cost.</li>
+                <li>How they take your instructions, draft documents and handle any revisions.</li>
+                <li>How they will explain signing and witnessing requirements.</li>
+                <li>What happens to your original documents and how you can retrieve them.</li>
+                <li>Their complaints process.</li>
               </ul>
               <p>
-                You remain responsible for reading the draft and telling us if it does not say what you intend, and for signing the document in the way we explain. A will that is not executed correctly is not valid, however well it is drafted. If something is wrong with our work, tell us and we will put it right. If you are not satisfied with how we handle a complaint you may be able to take it further, and we will tell you what routes are open to you at that point.
+                Ask the provider about concerns with their work. Please contact us separately if your concern is about the website or how we handled your introduction.
               </p>
             </Section>
 
@@ -142,7 +142,6 @@ export default function TermsPage() {
               </p>
               <ul>
                 <li>Loss caused by information you gave us that was inaccurate or incomplete.</li>
-                <li>Loss caused by a document being signed or witnessed other than as we explained.</li>
                 <li>Loss arising from reliance on general information published on this site.</li>
                 <li>Indirect or consequential losses (lost income, lost opportunity, etc.).</li>
               </ul>

@@ -88,9 +88,9 @@ export function HeroLeadForm({ city, service }: Props) {
       ) : (
         <>
           <p style={{ fontFamily: 'var(--font-inter), Arial, sans-serif', fontSize: 19, fontStyle: 'normal', color: 'var(--ink)', marginBottom: 3 }}>
-            {city ? `Book a consultation in ${city}` : 'Book a consultation'}
+            {city ? `Request an introduction in ${city}` : 'Request an introduction'}
           </p>
-          <p className="body-sm mb-4">Free &nbsp;·&nbsp; No obligation &nbsp;·&nbsp; 24hr response</p>
+          <p className="body-sm mb-4">Independent provider &nbsp;·&nbsp; No commitment to paid work</p>
 
           <form ref={formRef} onSubmit={submit} noValidate className="space-y-3">
 
@@ -136,7 +136,7 @@ export function HeroLeadForm({ city, service }: Props) {
                 Message <span style={{ fontWeight: 400, textTransform: 'none', letterSpacing: 0 }}>(optional)</span>
               </label>
               <textarea id={`${formId}-msg`} rows={2} className="field-input resize-none"
-                placeholder="e.g. blended family, home visit needed, urgent..." />
+                placeholder="e.g. single will or lasting power of attorney; no sensitive details" />
             </div>
 
             <label
@@ -160,7 +160,7 @@ export function HeroLeadForm({ city, service }: Props) {
                 style={{ marginTop: 3, accentColor: 'var(--brand)' }}
               />
               <span>
-                I consent to Will Writing Services London contacting me about this enquiry. We do not pass your details to anyone else. See our{' '}
+                I agree to Will Writing Services London contacting me and sharing my contact details and enquiry with an independent provider to arrange an introduction. See our{' '}
                 <Link href="/privacy/" style={{ color: 'var(--brand)', textDecoration: 'underline' }}>
                   privacy notice
                 </Link>.
@@ -177,7 +177,7 @@ export function HeroLeadForm({ city, service }: Props) {
           </form>
 
           <p className="body-sm text-center mt-3" style={{ color: 'var(--dust)' }}>
-            Fixed fees, quoted before any work begins
+            The independent provider explains and charges their own fees
           </p>
         </>
       )}

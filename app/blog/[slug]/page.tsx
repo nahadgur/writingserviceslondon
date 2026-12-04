@@ -20,7 +20,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const image = `${siteConfig.url}${article.featuredImage}`;
 
   return withPageSeo('/blog/' + article.slug + '/', {
-    title: article.metaTitle,
+    title: article.editorialPhoto ? { absolute: article.metaTitle } : article.metaTitle,
     description: article.metaDescription,
     alternates: { canonical: `/blog/${article.slug}/` },
     openGraph: {
@@ -93,6 +93,7 @@ export default function BlogArticlePage({ params }: { params: { slug: string } }
       description: article.metaDescription,
       datePublished: article.publishDate,
       dateModified,
+      includeEditorialReviewer: !article.editorialPhoto,
       image: article.featuredImage ? `${siteConfig.url}${article.featuredImage}` : undefined,
     }),
   ];

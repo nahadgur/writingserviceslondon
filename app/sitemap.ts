@@ -116,7 +116,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // — that's the authored "last reviewed" date for the article.
   const guidePages: MetadataRoute.Sitemap = guides.map(g => ({
     url: `${base}/guides/${g.slug}/`,
-    lastModified: g.publishDate,
+    lastModified: g.dateModified || g.publishDate,
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }));

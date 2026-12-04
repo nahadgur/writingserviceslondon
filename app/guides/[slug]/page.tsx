@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       description: guide.metaDescription,
       locale: 'en_GB',
       publishedTime: guide.publishDate,
-      modifiedTime: guide.publishDate,
+      modifiedTime: guide.dateModified || guide.publishDate,
       images: [{ url: image, width: 1536, height: 1024, alt: guide.featuredImageAlt }],
     },
     twitter: { card: 'summary_large_image', title: guide.metaTitle, description: guide.metaDescription, images: [image] },
@@ -70,7 +70,8 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
       headline: guide.title,
       description: guide.metaDescription,
       datePublished: guide.publishDate,
-      dateModified: guide.publishDate,
+      dateModified: guide.dateModified || guide.publishDate,
+      includeEditorialReviewer: !guide.editorialPhoto,
       image: `${siteConfig.url}${guide.featuredImage}`,
     }),
     faqSchema(guide.faqs),
@@ -104,15 +105,16 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
             {/* YMYL byline. No fabricated named author per fleet rule —
                 the editorial team IS the publisher. */}
             <p className="edition-article-byline">
-              <span>Published and reviewed by WWSL, the {siteConfig.name} editorial team</span>
+              <span>{guide.editorialPhoto ? `By the ${siteConfig.name} editorial team` : `Published and reviewed by WWSL, the ${siteConfig.name} editorial team`}</span>
               <span aria-hidden="true">·</span>
               <span>
-                <time dateTime={guide.publishDate}>{new Date(guide.publishDate).toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+                {guide.dateModified && 'Updated '}<time dateTime={guide.dateModified || guide.publishDate}>{new Date(guide.dateModified || guide.publishDate).toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
               </span>
             </p>
             <div className="edition-article-image">
               <Image src={guide.featuredImage} alt={guide.featuredImageAlt} fill priority sizes="(min-width: 1104px) 1024px, 100vw" className="object-cover" />
             </div>
+            {guide.editorialPhoto && <p className="edition-article-byline">AI-generated editorial image</p>}
           </div>
         </section>
 
@@ -148,7 +150,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
                 {/* Book a consultation */}
                 <div className="sidebar-box">
                   <h3 style={serif(18, { marginBottom: 6 })}>Book a consultation</h3>
-                  <p className="body-sm mb-4">Wills, LPAs and probate support across London. Fixed fees from £150.</p>
+                  <p className="body-sm mb-4">{guide.editorialPhoto ? 'We introduce you to an independent provider. Agree the work and fees directly with them.' : 'Wills, LPAs and probate support across London. Fixed fees from £150.'}</p>
                   <Link href="/contact/#enquiry" className="btn-primary w-full justify-center" style={{ display: 'flex', textDecoration: 'none' }}>
                     Find a specialist
                   </Link>

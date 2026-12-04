@@ -160,6 +160,7 @@ export function BlogPostClient({ article, related = [], hub }: { article: BlogAr
             {article.featuredImage && <div className="edition-article-image">
               <Image src={article.featuredImage} alt={article.featuredImageAlt || article.title} fill priority sizes="(min-width: 1104px) 1024px, 100vw" className="object-cover" />
             </div>}
+            {article.editorialPhoto && <p className="edition-article-byline">AI-generated editorial image</p>}
           </div>
         </section>
 
@@ -222,7 +223,7 @@ export function BlogPostClient({ article, related = [], hub }: { article: BlogAr
                   }
 
                   // Mid-article CTA banner + pull quote before second h2
-                  if (i === secondH2) {
+                  if (i === secondH2 && !article.editorialPhoto) {
                     rendered.push(
                       <aside key={'mid-cta-' + i} className="article-cta">
                         <p className="article-cta-kicker">Book a consultation</p>

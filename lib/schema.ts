@@ -29,6 +29,7 @@ export function articleSchema(opts: {
   datePublished: string;
   dateModified: string;
   image?: string;
+  includeEditorialReviewer?: boolean;
 }) {
   return {
     '@context': 'https://schema.org',
@@ -41,7 +42,7 @@ export function articleSchema(opts: {
     dateModified: opts.dateModified,
     author: { '@id': AUTHOR_ID },
     publisher: { '@id': ORG_ID },
-    reviewedBy: { '@id': AUTHOR_ID },
+    ...(opts.includeEditorialReviewer !== false ? { reviewedBy: { '@id': AUTHOR_ID } } : {}),
     mainEntityOfPage: opts.url,
     inLanguage: 'en-GB',
   };

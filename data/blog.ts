@@ -9,6 +9,7 @@ export interface BlogArticle {
   slug: string; title: string; metaTitle: string; metaDescription: string;
   category: string; publishDate: string; featuredImage: string; excerpt: string;
   featuredImageAlt?: string;
+  editorialPhoto?: boolean;
   hub: string;
   draft: boolean;
   dateModified?: string;
@@ -17,6 +18,131 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    "slug": "could-your-partner-lose-their-home-if-you-die",
+    "title": "Could Your Partner Lose Their Home if You Die Without the Right Estate Planning?",
+    "metaTitle": "Could Your Partner Lose Their Home if You Die?",
+    "metaDescription": "Check who can stay, who owes the mortgage and whether one income could cover it. A practical planning guide for England and Wales.",
+    "excerpt": "When people say, “I want my partner to have the house,” they often mean, “I don’t want them to have to move just when everything else has changed.” Giving someone a share of the home and making it possible for them to keep living there are different things.",
+    "featuredImage": "/images/editorial/partner-staying-in-home.webp",
+    "featuredImageAlt": "A couple looking at paperwork beside a bay window",
+    "content": [
+      {
+        "type": "p",
+        "text": "**The risk is real, but a sale is not inevitable.** First check whether your partner would have a legal basis to stay. Then check whether they could afford to. In England and Wales, a will, a mortgage agreement and an insurance policy answer different parts of that question."
+      },
+      {
+        "type": "h2",
+        "text": "Test the plan against the house you actually own"
+      },
+      {
+        "type": "p",
+        "text": "**The house is in your name alone.** If you are not married or civil partners, your partner generally won’t inherit your estate by default. They may have their own beneficial interest, a tenancy or another claim. Don’t assume either that they can stay indefinitely or that they must move out immediately. Start with the [GOV.UK intestacy checker](https://www.gov.uk/inherits-someone-dies-without-will). If ownership is unclear, get legal advice; [Shelter explains how occupation and ownership rights can differ](https://england.shelter.org.uk/professional_resources/legal/relationship_breakdown/housing_rights_of_cohabiting_sole_homeowners/occupation_rights_if_one_partner_is_the_sole_owner)."
+      },
+      {
+        "type": "p",
+        "text": "**You own it together.** A beneficial joint tenant usually takes the other owner’s interest by survivorship. If you hold as tenants in common, your share usually enters your estate. The survivor keeps their own share, but may need to deal with other beneficiaries. [HM Land Registry explains what co-ownership means](https://www.gov.uk/guidance/owning-land-and-property-with-someone-else). If you’ve just bought, [check your conveyancing documents](/blog/bought-house-together-never-made-wills/) before assuming which applies."
+      },
+      {
+        "type": "h2",
+        "text": "Run the one-income test"
+      },
+      {
+        "type": "p",
+        "text": "Imagine the mortgage payment is £1,250 a month and home running costs are £400. Those two items alone are £1,650 a month, or £19,800 over a year, before food, travel or other expenses. Use your own numbers and ask:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "What would the survivor reliably have available each month and in the first few weeks?",
+          "Who is named as borrower? What does the lender say happens to this mortgage on death?",
+          "Is there life cover? Who could claim it, what might it pay, and would the money be available for the mortgage?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A will does not cancel a loan or require a lender to transfer it. A joint borrower can still be responsible for the full outstanding debt, not merely their assumed half. A sole mortgage does not disappear on death either. If you have been bereaved and are unsure what to pay or have received a letter you don’t understand, contact the lender’s bereavement team. Ask about support rather than assuming there is a payment holiday. [MoneyHelper explains how mortgage debt is handled after death](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/dealing-with-the-debts-of-someone-who-has-died.html)."
+      },
+      {
+        "type": "h2",
+        "text": "Be precise about what you want “staying” to mean"
+      },
+      {
+        "type": "p",
+        "text": "Would you want your partner to own the property outright, to have time to decide whether to move, or to be able to stay for life while your children inherit later? A solicitor can explain whether a right to occupy or a trust could achieve that with an interest you can leave. Ask who pays for repairs and insurance, what happens if your partner wants to move, and when the right would end. [The Law Society explains how trusts work](https://www.lawsociety.org.uk/en/public/for-public-visitors/common-legal-issues/trusts). Don’t assume a trust overrides a lender, removes tax, or guarantees the home is protected from care costs."
+      },
+      {
+        "type": "p",
+        "text": "Write down the outcome you want and the two biggest bills the survivor would face. Take that note, both wills and the latest mortgage statement to the person advising you. Read about [estate planning introductions](/services/estate-planning/), then agree the scope and fees directly with the independent provider."
+      }
+    ],
+    "category": "Will Writing",
+    "hub": "will-for-unmarried-couples",
+    "publishDate": "2026-12-04",
+    "draft": false,
+    "editorialPhoto": true
+  },
+  {
+    "slug": "bought-house-together-never-made-wills",
+    "title": "We Bought a House Together but Never Made Wills",
+    "metaTitle": "Bought a House Together Without Wills? What to Check",
+    "metaDescription": "Find the documents that show what you own, what passes automatically and what a will can cover after you buy a home together.",
+    "excerpt": "You found the deposit, signed the mortgage and got the keys. But can you put your hand on the document that says what each of you owns? If you bought in England or Wales and never made wills, start there.",
+    "featuredImage": "/images/editorial/joint-home-will-documents.webp",
+    "featuredImageAlt": "House keys and a folder beside a moving box in a flat",
+    "content": [
+      {
+        "type": "h2",
+        "text": "Pull out four things from your buying folder"
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "**The title register.** Check who is named as legal owner. Get a copy from [HM Land Registry](https://www.gov.uk/get-information-about-property-and-land/search-the-register) if you no longer have one. The register can offer clues but is not a statement of who benefits financially or in what proportions.",
+          "**The signed transfer and any declaration of trust.** For many purchases the transfer is form TR1. Look for [panel 10 or a separate declaration](https://www.gov.uk/government/publications/registered-titles-whole-transfer-tr1/guidance-completing-form-tr1-for-the-transfer-of-registered-property). Keep any later deed or notice about a change of ownership with it. If the papers conflict, ask your conveyancer to explain how the home is held.",
+          "**The mortgage offer and latest statement.** Confirm who is named on the loan, the balance and how the lender handles the death of a borrower. Ownership and mortgage liability are separate. Keep insurer contact details with the paperwork, not logins or PINs. [MoneyHelper explains what to ask the lender](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/dealing-with-finances-and-insurance-after-your-partner-dies.html).",
+          "**Your wills, or a note that you don’t have any.** Don’t assume buying a house made an older will invalid. Check how the will deals with any part of the home you can leave. If you don’t have a valid will, the [intestacy rules](https://www.gov.uk/inherits-someone-dies-without-will) apply to your estate, not to property interests that pass by survivorship. If you aren’t married or in a civil partnership, see [what can pass automatically and what can’t](/guides/will-for-unmarried-couples/)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A £30,000 deposit doesn’t tell you what you can leave"
+      },
+      {
+        "type": "p",
+        "text": "Say Priya put in £30,000 and Tom put in £10,000. Tell the conveyancer that, but don’t assume it proves Priya owns 75% of the home. Check what was agreed and what the documents record. If they hold the beneficial interest as joint tenants, the interest normally goes to the survivor and cannot be redirected by a gift in a will. With specified shares as tenants in common, a will can ordinarily direct the deceased’s share, subject to estate debts and other applicable rules. See [GOV.UK’s ownership comparison](https://www.gov.uk/joint-property-ownership) and [Shelter’s guide to co-owners’ beneficial interests](https://england.shelter.org.uk/professional_resources/legal/relationship_breakdown/housing_rights_of_cohabiting_joint_homeowners/establishing_joint_legal_owner_interest_for_cohabiting_couples)."
+      },
+      {
+        "type": "p",
+        "text": "A Form A restriction is a clue, not a statement of each owner’s share. It can exist for other reasons, including because the application did not make the intended beneficial ownership clear. Conversely, don’t assume the absence of a restriction settles a disputed or recently changed position. Ask your conveyancer to read the whole file. [HM Land Registry explains the distinction](https://hmlandregistry.blog.gov.uk/2026/05/01/legal-estates-and-beneficial-interests-whats-the-difference/)."
+      },
+      {
+        "type": "h2",
+        "text": "Take three questions to the appointment"
+      },
+      {
+        "type": "list",
+        "items": [
+          "How do we each hold the beneficial interest now, based on our documents?",
+          "If one of us died, what would pass automatically, and what would an executor or administrator have to deal with?",
+          "If we want a different result, do we need wills, an ownership review or both? What should we ask the lender?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If the practical question is whether the survivor could pay to stay, [run the one-income test](/blog/could-your-partner-lose-their-home-if-you-die/) too. If drafting a will is the next step, check [the signing and witnessing rules](https://www.gov.uk/make-will/make-sure-your-will-is-legal) and choose witnesses with care, especially if you were planning to ask a beneficiary. Don’t write amendments on a signed will or change the way you own the home without getting advice about the consequences."
+      },
+      {
+        "type": "p",
+        "text": "Start with a conveyancer if the ownership papers are unclear. When you’re ready to talk about a will, you can use the [single-will introduction service](/services/single-will/). The independent provider will explain the scope and fees directly."
+      }
+    ],
+    "category": "Will Writing",
+    "hub": "will-for-unmarried-couples",
+    "publishDate": "2026-12-04",
+    "draft": false,
+    "editorialPhoto": true
+  },
   {
     slug: 'will-writing-services-london-2026-guide-for-families',
     hub: 'how-to-write-a-will-in-london',

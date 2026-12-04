@@ -97,8 +97,8 @@ export const pageSeo: Record<string, { title: string; description: string }> = {
     "description": "Plan for cryptocurrency, online accounts and digital property in your will. Learn how to record assets and help executors access what they need."
   },
   "/guides/will-for-unmarried-couples/": {
-    "title": "Wills for Unmarried Couples in London – Planning Guide",
-    "description": "Understand why a will matters for unmarried couples in London. Explore inheritance, shared property, pension nominations and ways to provide for a partner."
+    "title": "Do Unmarried Partners Inherit? Wills & Joint Property",
+    "description": "Living together doesn’t give you automatic inheritance rights. See what happens to your home, savings and estate when an unmarried partner dies."
   },
   "/guides/estate-planning-over-50/": {
     "title": "Estate Planning Checklist for Londoners Over 50",

@@ -80,7 +80,7 @@ export function GuideBody({ guide }: Props) {
                   Speak to a specialist about your estate
                 </p>
                 <p style={{ fontFamily: 'var(--font-inter), Arial, sans-serif', fontSize: 12, fontWeight: 400, color: "rgba(255,255,255,0.76)", marginBottom: 14 }}>
-                  Wills, LPAs and probate support and estate planning professionals across London.
+                  {guide.editorialPhoto ? 'We can introduce you to an independent provider for advice on the scope and fees.' : 'Wills, LPAs and probate support and estate planning professionals across London.'}
                 </p>
                 <Link href="/contact/#enquiry" className="btn-primary">Find my specialist</Link>
               </div>
@@ -97,7 +97,7 @@ export function GuideBody({ guide }: Props) {
             Book a will writing consultation
           </h2>
           <p style={{ fontFamily: 'var(--font-inter), Arial, sans-serif', fontSize: 13, fontWeight: 400, color: "rgba(255,255,255,0.76)", marginBottom: 20, maxWidth: 420, margin: '0 auto 20px' }}>
-            Wills, LPAs and probate support covering your area. Most wills are drafted within 3 to 7 working days.
+            {guide.editorialPhoto ? 'The independent provider drafts your documents and bills you directly. Ask them about fees and availability.' : 'Wills, LPAs and probate support covering your area. Most wills are drafted within 3 to 7 working days.'}
           </p>
           <Link href="/contact/#enquiry" className="btn-primary" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: '#fff', color: 'var(--ink)', fontFamily: 'var(--font-inter), Arial, sans-serif', fontSize: 13, fontWeight: 500, padding: "13px 28px", borderRadius: 0, border: 'none', cursor: 'pointer' }}>
             Book a consultation

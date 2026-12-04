@@ -21,6 +21,8 @@ export interface Guide {
   metaDescription: string;
   category: 'wills' | 'tax' | 'lpa' | 'trusts' | 'probate' | 'planning';
   publishDate: string;
+  dateModified?: string;
+  editorialPhoto?: boolean;
   readingTime: number;
   heroHeading: string;
   heroParagraph: string;
@@ -674,76 +676,83 @@ export const guides: Guide[] = [
 
   // ─── 9. Wills for unmarried couples ───────────────────────────────────────
   {
-    slug: 'will-for-unmarried-couples',
-    featuredImage: '/images/guides/will-for-unmarried-couples.webp',
-    featuredImageAlt: 'Unmarried London couple making wills with a professional adviser at home',
-    title: 'Wills for Unmarried Couples in London',
-    metaTitle: 'Wills for Unmarried Couples London — Cohabitation Rights 2026',
-    metaDescription: 'Why unmarried couples in London need wills urgently. Covers the intestacy trap, joint tenancy vs tenancy in common, pension nominations, and protection options.',
-    category: 'wills',
-    publishDate: '2026-01-15',
-    readingTime: 11,
-    heroHeading: 'The cohabitation trap is not theoretical -- in London, it costs families millions every year',
-    heroParagraph: 'England and Wales has no concept of a common-law spouse. Regardless of how long two people have lived together, shared a mortgage, raised children, or conducted themselves as a married couple, an unmarried partner has no automatic right to inherit on death. The Law Commission has recommended reform repeatedly; Parliament has not acted. Until it does, the only protection is a valid will.',
-    relatedService: 'mirror-wills',
-    relatedLocations: ['islington', 'hackney', 'clapham'],
-    relatedGuides: ['intestacy-rules-uk', 'mirror-wills-guide', 'how-to-write-a-will-in-london'],
-    sections: [
-      {
-        id: 'the-cohabitation-trap',
-        heading: 'What the law actually says about cohabiting couples',
-        body: [
-          'The Cohabitation Rights Bill has been introduced in Parliament on multiple occasions and has repeatedly failed to progress into law. As of 2026, England and Wales remains one of the few common law jurisdictions with no statutory protection for cohabiting partners on death. Scotland introduced the Family Law (Scotland) Act 2006 which provides limited rights; England has not followed.',
-          'The practical consequence is that if you die without a will and you are not married or in a civil partnership, your partner receives nothing. The estate passes according to the intestacy rules -- to children, then parents, then siblings, then more distant relatives. A partner who has lived with the deceased for 30 years and contributed to the home in every respect has exactly the same legal standing as a stranger.',
-          'This is not a failure to appreciate the law -- it is a failure to act on it. HMRC estimates that over 3 million couples cohabit without marriage in England and Wales. A significant proportion of them are exposed to the intestacy trap.',
-        ],
-        legalNote: 'The intestacy rules under Part IV of the Administration of Estates Act 1925 do not recognise cohabiting partners. The Inheritance (Provision for Family and Dependants) Act 1975 s.1(1A) allows a cohabiting partner who lived with the deceased for at least two years to apply for reasonable financial provision -- but this requires litigation, is uncertain, and is not a substitute for a will.',
-      },
-      {
-        id: 'property-ownership',
-        heading: 'Joint tenancy versus tenancy in common -- the property question',
-        body: [
-          'For cohabiting couples who own property together, how the property is legally held is critical. Joint tenants hold the property with a right of survivorship: when one dies, the survivor automatically becomes the sole owner, regardless of any will or intestacy rules. This provides effective protection for the property.',
-          'Tenants in common each hold a defined share of the property. There is no right of survivorship. On death, the deceased\'s share falls into their estate and passes under their will (if any) or the intestacy rules. For an unmarried couple holding as tenants in common, the surviving partner has no automatic right to the deceased\'s share -- it could pass to the deceased\'s parents, siblings, or children from a previous relationship.',
-          'Most couples who buy property together do so as joint tenants by default. But a deed of severance (converting from joint tenancy to tenancy in common) is commonly used in estate planning -- for example, when implementing a protective property trust, or when partners have different financial contributions and want to reflect this. If you are unsure how your property is held, the Land Registry title register will confirm it.',
-        ],
-        tip: 'Check your Land Registry title register. If the property is held as tenants in common, it will say "No disposition by a sole proprietor... etc." (a restriction is entered). If it is silent on this, it is likely held as joint tenants. Your conveyancing solicitor can confirm and advise on whether severance is appropriate for your situation.',
-      },
-      {
-        id: 'pension-nominations',
-        heading: 'Pensions -- the nomination problem',
-        body: [
-          'Pensions do not pass under your will. They pass according to a nomination (or expression of wishes) form submitted to your pension provider. The pension trustees have discretion as to whom they pay -- but a current, clearly expressed nomination to your partner is persuasive.',
-          'Many people have outdated nomination forms that name an ex-partner, a parent who has since died, or simply no one. For unmarried partners, an up-to-date nomination is especially important because the pension trustees are not required to pay to the estate -- and if the estate passes under intestacy, the partner receives nothing from either the estate or the pension.',
-          'Review your nomination forms annually or after any significant relationship change. This takes minutes and could determine who receives a substantial asset. Contact your pension provider to request the current form and update it.',
-        ],
-      },
-      {
-        id: 'life-insurance',
-        heading: 'Life insurance in trust',
-        body: [
-          'A life insurance policy can be an effective way to provide for an unmarried partner without relying on the estate or the will. The key is to write the policy in trust -- which means it pays out to the named beneficiary (your partner) directly, bypassing the estate entirely. This avoids probate delays and, in many cases, IHT.',
-          'If you hold a life insurance policy but have not written it in trust, the proceeds will form part of your estate on death, increase the IHT exposure, and be delayed by the probate process. Most life insurance providers offer a free trust deed -- it is a simple document worth completing.',
-          'For unmarried couples without significant savings, a term life insurance policy written in trust provides immediate, accessible financial protection for the surviving partner during the most financially vulnerable period after bereavement.',
-        ],
-      },
-      {
-        id: 'what-to-do',
-        heading: 'What to do now',
-        body: [
-          'The priority actions for cohabiting couples are: make mirror wills naming each other as primary beneficiary; review how your property is held and take advice if you own as tenants in common; update pension nomination forms; write any life insurance in trust; and check whether either partner has assets in their sole name that need addressing.',
-          'These steps can be completed in a matter of weeks. The cost of mirror wills is £250-£550. The cost of not having them, for a London couple with a jointly owned property, could be the entire value of the estate.',
-          'Our [mirror wills service](/services/mirror-wills/) covers your area, with home visits within 24 hours.',
-        ],
-        toolSlot: 'intestacy-calculator',
-      },
+    "slug": "will-for-unmarried-couples",
+    "title": "Wills for Unmarried Couples in London",
+    "featuredImage": "/images/editorial/unmarried-partners-inheritance.webp",
+    "featuredImageAlt": "An older couple talking at a kitchen table beside a folder",
+    "editorialPhoto": true,
+    "metaTitle": "Do Unmarried Partners Inherit? Wills & Joint Property",
+    "metaDescription": "Living together doesn’t give you automatic inheritance rights. See what happens to your home, savings and estate when an unmarried partner dies.",
+    "category": "wills",
+    "publishDate": "2026-01-15",
+    "dateModified": "2026-12-04",
+    "readingTime": 5,
+    "heroHeading": "We’ve Been Together for 25 Years but Never Married. What Happens if One of Us Dies?",
+    "heroParagraph": "You might share a home, a mortgage and the job of reminding each other where the spare keys are. If one of you dies, that history doesn’t tell the law who should receive their savings or their share of the house.",
+    "relatedService": "single-will",
+    "relatedLocations": [
+      "islington",
+      "hackney",
+      "clapham"
     ],
-    faqs: [
-      { question: 'Are we common-law married after living together for X years?', answer: 'No. There is no such thing as common-law marriage in England and Wales. Regardless of how long you have cohabited, you do not acquire the legal rights of a married couple. This applies to inheritance, pension rights, and tax treatment. The only way to acquire those rights is to marry, form a civil partnership, or make specific legal arrangements such as wills and cohabitation agreements.' },
-      { question: 'Can we get married just to protect our estate?', answer: 'Yes, and it is a legitimate planning consideration. Marriage confers full spousal rights including automatic inheritance under the intestacy rules, the spousal IHT exemption, and transferable nil-rate bands. A civil partnership has the same legal effect. However, marriage automatically revokes any existing will under s.18 of the Wills Act 1837, so you must make new wills promptly after the ceremony.' },
-      { question: 'What is a cohabitation agreement and do we need one?', answer: 'A cohabitation agreement is a contract between cohabiting partners that records how assets are owned, how expenses are shared, and what happens if the relationship ends. It is not the same as a will -- it does not deal with inheritance. But it can clarify property ownership and reduce disputes. A cohabitation agreement combined with mirror wills provides much stronger protection than either alone.' },
-      { question: 'If we have children together, does that give us any rights?', answer: 'Having children together does not create any inheritance rights between the parents. However, your children are each other\'s next of kin and would inherit under the intestacy rules if both of you died without wills. The issue is that an unmarried surviving partner who is the primary carer has no automatic authority over the children\'s inherited assets without being appointed as trustee in a will.' },
+    "relatedGuides": [
+      "mirror-wills-guide",
+      "how-to-write-a-will-in-london"
     ],
+    "sections": [
+      {
+        "id": "the-cohabitation-trap",
+        "heading": "What 25 years together does and doesn’t change",
+        "body": [
+          "In England and Wales, living together for 25 years does not give an unmarried partner the inheritance rights of a spouse or civil partner. If your partner dies without a valid will, you do not automatically inherit from their estate just because you lived together. That does not mean everything you shared goes to someone else. Start by separating what is already yours, what passes automatically and what belongs to the estate. See the [Administration of Estates Act’s rules on intestacy](https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46) and the [Law Society’s cohabitation guide](https://www.lawsociety.org.uk/Public/For-public-visitors/Common-legal-issues/Cohabitation-your-rights).",
+          "The Ministry of Justice has [consulted on changing these inheritance rules](https://www.gov.uk/government/consultations/a-fairer-end-to-relationships/a-fairer-end-to-relationships-consultation-document). The proposed changes are not the rules in force on 4 December 2026."
+        ]
+      },
+      {
+        "id": "property-ownership",
+        "heading": "Look at the house and the savings separately",
+        "body": [
+          "If you own the beneficial interest in your home as joint tenants, your partner’s interest usually passes to you automatically when they die. This is called survivorship. Their will does not redirect that interest. If you hold as tenants in common, your own share remains yours. Your partner’s share usually enters their estate and passes under their will or the intestacy rules. [GOV.UK explains both forms of joint ownership](https://www.gov.uk/joint-property-ownership).",
+          "Imagine Jo and Sam own their home as beneficial joint tenants. Jo dies without a will, leaving adult children and savings held in Jo’s name alone. Sam normally takes Jo’s interest in the home by survivorship. Assuming Jo has no spouse or civil partner, Jo’s children would generally inherit Jo’s estate, which includes the sole savings after debts and other estate liabilities are settled. If Jo and Sam held distinct shares as tenants in common instead, Jo’s share of the home would usually also enter the estate. The relationship is the same; the ownership documents change the outcome."
+        ]
+      },
+      {
+        "id": "pension-nominations",
+        "heading": "Check pensions and life cover separately",
+        "body": [
+          "Do not assume a pension benefit or life insurance payout follows the same route as savings in one name. Ask each scheme or insurer who can receive the benefit, how the policy is held and what any nomination means. A nomination is not always binding. [MoneyHelper explains who to contact about each benefit](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/dealing-with-finances-and-insurance-after-your-partner-dies.html)."
+        ]
+      },
+      {
+        "id": "if-your-partner-has-died",
+        "heading": "What if your partner has already died?",
+        "body": [
+          "Find the latest will if there is one, gather the ownership papers and identify any immediate bills. The [GOV.UK inheritance checker](https://www.gov.uk/inherits-someone-dies-without-will) is a starting point for establishing who can inherit or apply to administer the estate. It does not resolve disputed ownership or decide a claim.",
+          "If the deceased was domiciled in England or Wales, a surviving partner who lived with them in the same household as a couple throughout the two years immediately before death may be eligible to apply for reasonable financial provision under the [Inheritance (Provision for Family and Dependants) Act 1975](https://www.legislation.gov.uk/ukpga/1975/63/section/1). If the deceased was maintaining you immediately before they died, that may be a separate basis to apply. Neither makes you an automatic beneficiary or guarantees an award.",
+          "The [usual time limit](https://www.legislation.gov.uk/ukpga/1975/63/section/4) is six months from the first grant of representation, not six months from the death. A late application needs the court’s permission. If you may need to claim, or your right to stay is disputed, speak promptly to a solicitor who handles inheritance disputes."
+        ]
+      },
+      {
+        "id": "what-to-do",
+        "heading": "What I’d check together this weekend",
+        "body": [
+          "1. Find both wills, or note that one or both of you don’t have one. Tell the people you’ve chosen as executors where the signed originals are kept.",
+          "2. Ask your conveyancer what the ownership papers say. Don’t assume both names on a mortgage statement settle it. If you’ve recently bought, start with [four documents to check](/blog/bought-house-together-never-made-wills/).",
+          "3. List savings in each name and check your pension and insurance paperwork. Decide what you want the survivor to be able to pay for in the first few months. Then [check what it would cost to stay in the home](/blog/could-your-partner-lose-their-home-if-you-die/).",
+          "A will can put your intentions into effect for assets you can leave, but it needs to work with the way you own them. You can [request an introduction](/contact/#enquiry) to an independent provider, who will explain the work and fees, draft your documents and bill you directly."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does living together for a long time make us common-law spouses?",
+        "answer": "Not in England and Wales. The length of a relationship does not by itself create a right to inherit under the intestacy rules."
+      },
+      {
+        "question": "Do I lose my own share of our house if my partner dies?",
+        "answer": "No. Your own interest remains yours. What happens to your partner’s interest depends on how the beneficial interest was held and, if it belongs to the estate, on the will or the intestacy rules."
+      }
+    ]
   },
 
   // ─── 10. Estate planning over 50 ─────────────────────────────────────────

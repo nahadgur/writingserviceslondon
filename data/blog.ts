@@ -19,6 +19,175 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "what-happens-to-mortgage-when-your-partner-dies",
+    "title": "What Happens if Your Partner Dies Before You've Paid Off Your Mortgage?",
+    "metaTitle": "What Happens to a Mortgage When Your Partner Dies?",
+    "metaDescription": "Find out what to ask the lender after a partner dies, how joint and sole mortgages differ, and what to check before the next payment.",
+    "excerpt": "The mortgage direct debit is due on Friday. You’re grieving, and you don’t know whether the money is going to come out or whose account it should come from. Here’s what to ask before you change anything.",
+    "hub": "will-for-unmarried-couples",
+    "content": [
+      {
+        "type": "p",
+        "text": "In England and Wales, **the mortgage does not disappear when someone dies**. On a joint mortgage, the surviving borrower is usually responsible for the outstanding loan. If your partner was the only borrower, the debt usually has to be dealt with through their estate; being their partner does not by itself make you the borrower. The loan remains secured on the property. [MoneyHelper explains how joint and sole debts are handled](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/dealing-with-the-debts-of-someone-who-has-died)."
+      },
+      {
+        "type": "h2",
+        "text": "If a mortgage payment is due, ask the lender these four questions"
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "Will the next payment still be collected? Confirm the date, amount and account. Don't simply cancel the direct debit or assume a new one is needed.",
+          "If I can’t cover the next payment, what arrangement can you consider? Ask whether interest will continue and what the arrangement means for the balance.",
+          "What proof do you need from me, and what can you confirm before probate? Have the mortgage reference to hand and ask how to send any documents securely.",
+          "What does the lender need before the house can be transferred, refinanced or sold? Ask for the answer in writing, especially if several people are dealing with the estate."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The lender’s process matters. For example, [Family Building Society explains separately how it deals with sole and joint borrowers](https://www.familybuildingsociety.co.uk/help-and-extra-support/bereavement/mortgage-and-savings-accounts). Its arrangements are not a promise from your lender. [MoneyHelper’s bereavement guide](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/dealing-with-finances-and-insurance-after-your-partner-dies) explains why it’s worth making that first call promptly."
+      },
+      {
+        "type": "h2",
+        "text": "Check the insurance before counting on a payout"
+      },
+      {
+        "type": "p",
+        "text": "Look for mortgage protection, life cover, an endowment policy or any relevant workplace benefit. The insurer or scheme can confirm whether cover is in force, who can claim and where any payment goes. [Citizens Advice explains what to look for when dealing with the estate](https://www.citizensadvice.org.uk/family/death-and-wills/dealing-with-the-financial-affairs-of-someone-who-has-died/). A policy you remember buying is not money available for Friday’s instalment."
+      },
+      {
+        "type": "h2",
+        "text": "Keep the mortgage and the right to stay separate"
+      },
+      {
+        "type": "p",
+        "text": "Being a joint borrower is about the debt. What you own and who inherits are separate questions. For example, a surviving joint borrower might still owe the full loan even where a deceased tenant in common’s share goes to someone else. [GOV.UK explains the difference between joint tenants and tenants in common](https://www.gov.uk/joint-property-ownership). If the lender’s paperwork and the title tell different stories, get legal advice before agreeing to a transfer or sale."
+      },
+      {
+        "type": "p",
+        "text": "If you’re planning ahead together, keep the mortgage reference, insurance provider and location of the signed wills somewhere both of you can find them. Our guide on [whether a partner could lose their home](/blog/could-your-partner-lose-their-home-if-you-die/) covers the planning decisions separately. For help with an estate, we can [introduce you to an independent provider](/services/probate-support/); agree the work and fees with them directly."
+      }
+    ],
+    "category": "Will Writing",
+    "publishDate": "2026-12-05",
+    "draft": false,
+    "editorialPhoto": true,
+    "featuredImage": "/images/editorial/what-happens-to-mortgage-when-your-partner-dies.webp",
+    "featuredImageAlt": "A woman reading a folder at her kitchen table"
+  },
+  {
+    "slug": "will-writing-company-closed-how-to-find-your-will",
+    "title": "What Happens if Your Will Writing Company Goes Out of Business?",
+    "metaTitle": "Will Writing Company Closed? Find Your Original Will",
+    "metaDescription": "Find out who may hold your signed will if a provider closes, what executors can do if only a copy turns up, and how to record its location.",
+    "excerpt": "The website has disappeared, the phone number doesn’t work, and the envelope in the drawer says “copy”. That doesn’t mean the will is invalid. It means you need to find out who has the signed original.",
+    "hub": "probate-guide-london",
+    "content": [
+      {
+        "type": "p",
+        "text": "**A firm closing does not, by itself, cancel a signed will.** The practical risk is losing track of the original. In England and Wales, what you do next depends on whether the firm was a regulated solicitor’s practice, whether someone else held its documents, and whether you are the person who made the will or are tracing it after a death. [The Law Society explains the routes for tracking down a will](https://www.lawsociety.org.uk/public/for-public-visitors/common-legal-issues/dealing-with-someones-affairs-when-they-die)."
+      },
+      {
+        "type": "h2",
+        "text": "Start with the firm’s legal name and the storage receipt"
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "Check the engagement letter, invoice and any storage certificate. Identify the legal entity, the date of the will and any separate document custodian. The name on the logo may not be the name on the contract.",
+          "For a solicitor’s practice, check the Solicitors Regulation Authority’s guidance. In a voluntary closure, a successor or storage provider may have the papers. If the SRA intervened, follow its instructions for tracing documents rather than assuming the old office still has them.",
+          "For an independent will-writing business, start with any closure notice or successor named on your paperwork. Ask whether the signed original was transferred and who can release it. If a written receipt names a separate storage company, check with that company."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "See the [SRA’s guidance on closed firms](https://www.sra.org.uk/consumers/problems/solicitor-closed-down) and the [Competition and Markets Authority’s will-writing buyer guidance](https://www.gov.uk/government/publications/what-to-consider-when-buying-will-writing-services/what-to-consider-when-buying-will-writing-services). The SRA route does not cover every will writer. Use a verified contact before providing identity documents."
+      },
+      {
+        "type": "h2",
+        "text": "If you made the will and are still able to review it"
+      },
+      {
+        "type": "p",
+        "text": "Ask the custodian to confirm where the signed original and any codicils are, what proof is needed for release and whether there is a charge. If no one can locate them, ask a professional whether a replacement will is appropriate. For the future, [HM Courts and Tribunals Service offers an official storage service](https://www.gov.uk/government/publications/store-a-will-with-the-probate-service). Whichever option you choose, update the note your executors have. A location note is not a substitute for the signed document."
+      },
+      {
+        "type": "h2",
+        "text": "If the person has died and you have only a copy"
+      },
+      {
+        "type": "p",
+        "text": "Keep the copy, earlier versions, storage letters and a note of the enquiries you made. [HMCTS normally requires the original for probate](https://www.gov.uk/applying-for-probate/if-theres-a-will). The official guidance also points to form PA13 if the original is lost. A copy is not automatically accepted, and a missing original is not a reason to assume there was no will. Ask a probate practitioner what evidence may be needed, especially if there are competing versions."
+      },
+      {
+        "type": "p",
+        "text": "Our [London will storage guide](/blog/where-to-store-your-will-in-london/) covers choosing a place for the original once it has been found or replaced. If you need help deciding what to do next, we can [introduce you to an independent provider](/contact/#enquiry), who will explain their work and fees."
+      }
+    ],
+    "category": "Will Writing",
+    "publishDate": "2026-12-05",
+    "draft": false,
+    "editorialPhoto": true,
+    "featuredImage": "/images/editorial/will-writing-company-closed-how-to-find-your-will.webp",
+    "featuredImageAlt": "Hands opening a plain document wallet beside a drawer"
+  },
+  {
+    "slug": "who-looks-after-your-dog-if-you-die",
+    "title": "Who Looks After Your Dog if You Die?",
+    "metaTitle": "Who Looks After Your Dog if You Die? A Practical Plan",
+    "metaDescription": "Plan who collects your dog on day one, who could care for them long term, and what to put in your will in England and Wales.",
+    "excerpt": "Your neighbour knows where you keep the spare key. Do they know who can take your dog that first night, which vet to call, or what food to buy? A will and a first-night plan answer different questions.",
+    "hub": "how-to-write-a-will-in-london",
+    "content": [
+      {
+        "type": "p",
+        "text": "**Choose a person for the first night and a person for the years that follow.** They can be the same person, but neither should find out by surprise. In England and Wales, speak to a will writer or solicitor about leaving the dog to an agreed person and whether to make a separate gift towards care. A dog is not a beneficiary you can simply pay a cash gift to. [IDR Law explains ways to provide for a pet](https://idrn.idrlaw.co.uk/what-happens-to-my-pet-after-i-die/)."
+      },
+      {
+        "type": "h2",
+        "text": "Write a plan that works before the will is found"
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "Ask a primary carer and a backup who would actually take the dog. Check their tenancy, work routine, other pets and whether they could keep the dog long term.",
+          "Keep a short care sheet with the vet’s contact, routine, prescribed medication instructions and where to find the lead and food. Tell the people you trust how to reach the person who can let them in. Keep security codes and account passwords off the sheet.",
+          "Tell the executor where the original will is and how to reach the carers. Check the details after a move, a change in the dog’s health or a change in the carer’s situation."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "This can be as simple as asking one person to collect the dog and another to take over once they are home. Whoever is responsible for a dog must take reasonable steps to meet its welfare needs under [section 9 of the Animal Welfare Act 2006](https://www.legislation.gov.uk/ukpga/2006/45/section/9)."
+      },
+      {
+        "type": "h2",
+        "text": "Ask about money separately from who takes the dog"
+      },
+      {
+        "type": "p",
+        "text": "Food is only part of the cost. Think about insurance, medication, boarding and what happens if the first carer can’t take the dog. If you want a gift to depend on taking the dog, or want stronger safeguards around how money can be used, have a professional draft that arrangement. Don’t assume that a note beside the lead imposes the same obligations as a properly drafted will. [GOV.UK sets out what to cover when writing a will and when to seek help](https://www.gov.uk/make-will/writing-your-will)."
+      },
+      {
+        "type": "h2",
+        "text": "If friends or family can’t give a long-term home"
+      },
+      {
+        "type": "p",
+        "text": "[Dogs Trust’s Canine Care Card](https://www.dogstrust.org.uk/get-help/canine-care-card) explains enrolment and eligibility. Confirm that the scheme can help in your circumstances and keep a first-night backup. Don’t simply put an organisation’s name in your will without checking its current terms."
+      },
+      {
+        "type": "p",
+        "text": "If you already have a will, start with our guide to [when and how to review it](/guides/updating-your-will/). If you want help documenting the arrangement, we can [introduce you to an independent will-writing provider](/services/single-will/). They draft the documents and charge you directly."
+      }
+    ],
+    "category": "Will Writing",
+    "publishDate": "2026-12-05",
+    "draft": false,
+    "editorialPhoto": true,
+    "featuredImage": "/images/editorial/who-looks-after-your-dog-if-you-die.webp",
+    "featuredImageAlt": "A woman clipping a lead onto a dog in a hallway"
+  },
+  {
     "slug": "could-your-partner-lose-their-home-if-you-die",
     "title": "Could Your Partner Lose Their Home if You Die Without the Right Estate Planning?",
     "metaTitle": "Could Your Partner Lose Their Home if You Die?",

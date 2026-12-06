@@ -19,6 +19,182 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "why-getting-married-should-prompt-you-to-check-your-will",
+    "title": "Why Getting Married Should Prompt You to Check Your Will",
+    "metaTitle": "Does Getting Married Revoke Your Will?",
+    "metaDescription": "Getting married in England and Wales can revoke your will. Check whether the marriage exception applies and what to review before or after the wedding.",
+    "category": "Will Writing",
+    "hub": "updating-your-will",
+    "excerpt": "You’ve booked the venue and told the family. Before the wedding, find your existing will and check whether it will still do what you want after the ceremony.",
+    "content": [
+      {
+        "type": "p",
+        "text": "Getting married in England and Wales generally revokes an existing will. The important exception is where the will shows that, when you made it, you expected to marry that particular person and intended the marriage not to revoke it. That is the rule in [section 18 of the Wills Act 1837](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18). The fact that the will already names your partner, or that you had been together for years, is not by itself the same thing."
+      },
+      {
+        "type": "h2",
+        "text": "Find the signed will before you try to interpret it"
+      },
+      {
+        "type": "p",
+        "text": "Check when it was made and read the wording about the intended marriage with the person who drafted it or an independent adviser. Don't assume a date close to the wedding makes the difference. And if you married last year and only just realised this might apply, start with the same check now. [GOV.UK recommends reviewing a will after major life changes](https://www.gov.uk/make-will/updating-your-will), and [Citizens Advice explains the effect a marriage can have on a will](https://www.citizensadvice.org.uk/family/death-and-wills/wills/)."
+      },
+      {
+        "type": "h2",
+        "text": "Think about the people you meant to protect"
+      },
+      {
+        "type": "p",
+        "text": "Suppose you made a will years ago that divided your estate between two adult children. You are marrying someone who has moved into your home. The priorities in the old document might no longer fit, even if the will was drafted to survive the marriage. Put two questions on paper: what should your partner be able to do after your death, and what do you want your children to receive? Bring both to the discussion instead of starting with a percentage."
+      },
+      {
+        "type": "h2",
+        "text": "Three useful things to bring to a will review"
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "The signed will or the location of the original, any later codicils and your wedding date or certificate.",
+          "A list of the people you want to provide for and any executor or guardian choices you want to revisit.",
+          "A rough list of assets, with a note of what you own jointly. Flag any uncertainty about how the home is owned rather than guessing."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The point is to know what takes effect either side of the wedding, not just to tick off a document. If the old will has already been revoked and you die without a valid replacement, [intestacy rules](/guides/intestacy-rules-uk/) can apply to assets that would otherwise pass under a will."
+      },
+      {
+        "type": "p",
+        "text": "For help checking the timing and wording, we can [introduce you to an independent will writer](/services/single-will/). They discuss your circumstances and agree their scope and fees directly. This guide covers England and Wales and does not determine whether a particular will is valid."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative photo: [Gusti Mega / Pexels](https://www.pexels.com/photo/couple-hands-wearing-wedding-rings-on-wooden-round-table-11303650/)."
+      }
+    ],
+    "publishDate": "2026-12-06",
+    "draft": false,
+    "editorialPhoto": true,
+    "featuredImage": "/images/editorial/why-getting-married-should-prompt-you-to-check-your-will.webp",
+    "featuredImageAlt": "Two people wearing rings rest their hands on a wooden table"
+  },
+  {
+    "slug": "what-happens-if-your-chosen-attorney-dies-before-you",
+    "title": "What Happens if Your Chosen Attorney Dies Before You?",
+    "metaTitle": "What If Your LPA Attorney Dies Before You?",
+    "metaDescription": "Find out what to check in an England and Wales LPA when an attorney dies, how replacements work and when to notify the Office of the Public Guardian.",
+    "category": "Lasting Power of Attorney",
+    "hub": "lasting-power-of-attorney-guide",
+    "excerpt": "The answer is in the appointment wording, not in who is next in the family. Here’s how to check who, if anyone, can still make decisions.",
+    "content": [
+      {
+        "type": "p",
+        "text": "When an attorney on an England and Wales lasting power of attorney (LPA) dies, it does not always end the whole document. Check how the attorneys were appointed, whether any replacement is named and what decisions the document covers. [Section 13 of the Mental Capacity Act 2005](https://www.legislation.gov.uk/ukpga/2005/9/section/13) and the [Office of the Public Guardian’s practice note](https://www.gov.uk/government/publications/public-guardian-practice-note-notification-of-death/public-guardian-practice-note-notification-of-death) set out why those details matter."
+      },
+      {
+        "type": "h2",
+        "text": "Start with the registered LPA, not the family tree"
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "One attorney, no eligible replacement: the LPA generally ends. A relative does not take over simply because they are next of kin.",
+          "Attorneys appointed jointly: they had to act together. The remaining attorney cannot assume they can now make those decisions alone. Check whether the LPA has an eligible replacement or a provision that changes what happens.",
+          "Attorneys appointed jointly and severally: the surviving attorney or attorneys can generally continue. If the LPA uses different arrangements for different decisions, check which decisions required joint agreement before anyone acts."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A named replacement may be able to step in under the appointment terms. It matters who they replace and when. [Age UK explains why someone making an LPA can appoint replacements](https://www.ageuk.org.uk/information-advice/money-legal/legal-issues/power-of-attorney/); the [OPG guidance for making and registering an LPA](https://www.gov.uk/government/publications/lasting-power-of-attorney-forms/lp12-make-and-register-your-lasting-power-of-attorney-a-guide-web-version) explains the options. If you have one LPA for finances and another for health and welfare, read each separately. They need not name the same people."
+      },
+      {
+        "type": "h2",
+        "text": "What to do this week"
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "Find the original or a copy of both LPAs. Note the donor’s name, which attorney died and how they were appointed.",
+          "Report the death to the Office of the Public Guardian. Use its current instructions rather than sending documents to an address from an old letter. Ask how to confirm the document’s status before using it again.",
+          "If the donor can still make a new LPA, they can discuss making and registering one where needed. If they no longer have capacity to make an LPA and no one has authority for a necessary decision, obtain advice on the appropriate Court of Protection route. Don't act on the old document just because a bill is due."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "It is worth checking your own appointment wording before it becomes urgent. Our [lasting power of attorney guide](/guides/lasting-power-of-attorney-guide/) explains the two types, and we can [introduce you to an independent provider](/services/lasting-power-of-attorney/) if you want help preparing a new one. They agree their charges directly. This is general information for England and Wales."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative photo: [Kampus Production / Pexels](https://www.pexels.com/photo/elderly-couple-completing-documents-7477698/)."
+      }
+    ],
+    "publishDate": "2026-12-06",
+    "draft": false,
+    "editorialPhoto": true,
+    "featuredImage": "/images/editorial/what-happens-if-your-chosen-attorney-dies-before-you.webp",
+    "featuredImageAlt": "An older couple review paperwork at a table at home"
+  },
+  {
+    "slug": "what-to-check-before-signing-your-new-will",
+    "title": "What to Check Before Signing Your New Will",
+    "metaTitle": "Before You Sign Your Will: A Practical Checklist",
+    "metaDescription": "Check the final will, choose independent witnesses and know what to do on signing day in England and Wales. Includes a practical checklist.",
+    "category": "Will Writing",
+    "hub": "how-to-write-a-will-in-london",
+    "excerpt": "Signing should be the last step, not the moment you discover a name is wrong or the person you invited as a witness is receiving a gift.",
+    "content": [
+      {
+        "type": "p",
+        "text": "The will is on the table, two people have come round to witness it, and one of them is your daughter’s husband. If your daughter receives a gift under the will, pause. The choice of witness can affect the gift even where the rest of the will is valid. Here’s a short signing-day checklist for England and Wales."
+      },
+      {
+        "type": "h2",
+        "text": "Do one final read before anyone picks up a pen"
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "Check you are looking at the agreed final version. Read the names of the executors and beneficiaries, any substitute names, and what happens to everything left after specific gifts.",
+          "Look for missing pages, outdated names or a change you asked for that hasn’t made it into the document. If something is wrong, go back to the drafter. Don’t hand-edit the agreed version just to keep the appointment.",
+          "Choose two independent adult witnesses. Neither should be getting a gift or be the spouse or civil partner of a beneficiary. If in doubt, find another witness before you start."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Under [section 15 of the Wills Act 1837](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/15), an affected gift can fail without the entire will being invalid. [Citizens Advice explains that distinction](https://www.citizensadvice.org.uk/family/death-and-wills/wills/). You don't need to take that risk: choose people who have no entitlement under the will."
+      },
+      {
+        "type": "h2",
+        "text": "Have both witnesses there when you sign"
+      },
+      {
+        "type": "p",
+        "text": "For a straightforward signing, arrange for you and both witnesses to be physically present with the same paper document. Both should see you sign. Then each witness signs in your presence. The witnesses don't have to sign at the same moment as each other. Follow the instructions supplied with the will and check the [GOV.UK signing guidance](https://www.gov.uk/make-will/make-sure-your-will-is-legal) and [section 9 of the Wills Act 1837](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9). If the person making the will cannot sign in the usual way, ask the drafter for advice before improvising."
+      },
+      {
+        "type": "h2",
+        "text": "Make the original easy for your executors to find"
+      },
+      {
+        "type": "p",
+        "text": "After signing, check that the signature and witness details are complete, and keep the original somewhere safe. Tell your executors where it is and how to get it. If you notice a mistake after signing, don’t cross anything out. Ask about a formally executed amendment or a new will. Our [will storage guide](/blog/where-to-store-your-will-in-london/) explains the next step."
+      },
+      {
+        "type": "p",
+        "text": "If you are getting a will drafted or revised, we can [introduce you to an independent provider](/services/single-will/). They set their own charges and can explain their signing instructions before anyone takes a pen to the original. This checklist is general information for England and Wales."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative photo: [Kampus Production / Pexels](https://www.pexels.com/photo/mature-couple-sitting-in-an-office-and-holding-hands-on-a-signed-document-8439684/)."
+      }
+    ],
+    "publishDate": "2026-12-06",
+    "draft": false,
+    "editorialPhoto": true,
+    "featuredImage": "/images/editorial/what-to-check-before-signing-your-new-will.webp",
+    "featuredImageAlt": "A couple hold hands over paperwork on an office table"
+  },
+  {
     "slug": "what-happens-to-mortgage-when-your-partner-dies",
     "title": "What Happens if Your Partner Dies Before You've Paid Off Your Mortgage?",
     "metaTitle": "What Happens to a Mortgage When Your Partner Dies?",

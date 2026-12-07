@@ -19,6 +19,175 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "who-would-look-after-your-children-if-both-parents-died",
+    "title": "Who Would Look After Your Children if Something Happened to Both Parents?",
+    "metaTitle": "Who Looks After Children if Both Parents Die?",
+    "metaDescription": "Learn when a guardian named in a will can take over in England and Wales, what happens without an appointment, and what to discuss with your family.",
+    "category": "Will Writing",
+    "hub": "how-to-write-a-will-in-london",
+    "excerpt": "The person who could pick up your children tomorrow might not be the person who should raise them. A will lets you plan for the longer decision.",
+    "featuredImageAlt": "Parents look at paperwork at a kitchen counter while two children sit nearby",
+    "content": [
+      {
+        "type": "p",
+        "text": "You know who could collect your children from school if you were suddenly delayed. It takes a different conversation to decide who could raise them if neither parent were there. In England and Wales, a parent with parental responsibility can appoint a guardian for after their death, including in a will. Make the choice with the person, not just for them."
+      },
+      {
+        "type": "h2",
+        "text": "When does a guardian actually take over?"
+      },
+      {
+        "type": "p",
+        "text": "[Section 5 of the Children Act 1989](https://www.legislation.gov.uk/ukpga/1989/41/section/5) explains who can appoint a guardian and when the appointment takes effect. If both parents die and no parent with parental responsibility remains, a valid appointment can take effect. If one parent survives and has parental responsibility, a guardian normally does not take over straight away. A child arrangements order about where the child lives or an existing special guardianship can change the analysis. Take advice if there is an order or you are not sure who has [parental responsibility](https://www.gov.uk/parental-rights-responsibilities)."
+      },
+      {
+        "type": "p",
+        "text": "If no valid appointment takes effect, an eligible person can ask the court to appoint a guardian in circumstances set out in section 5. An informal promise from a relative and being the child's godparent are not appointments. [Coram Child Law Advice](https://childlawadvice.org.uk/information-pages/testamentary-guardianship/) explains how testamentary guardianship works, including the importance of surviving parents and court orders."
+      },
+      {
+        "type": "h2",
+        "text": "Ask about a real school week, not just whether they’d say yes"
+      },
+      {
+        "type": "p",
+        "text": "Picture a family with two children in different schools. One relative lives nearby and can help tomorrow; the person the parents would choose for the long term lives further away. It is reasonable to choose different people for immediate help and longer-term care. Before signing anything, discuss who might move, whether the children could stay together, and who would keep their relationships with both sides of the family."
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "Ask the person and a possible backup whether they are willing. Discuss their housing, other caring commitments and practical support.",
+          "Check your own parental responsibility and tell your adviser about any written agreements or court orders. Compare both parents' existing wills if there are two.",
+          "Discuss who would manage any money left for the children and how practical expenses would be handled. Don’t assume the person caring for them also controls their inheritance.",
+          "Tell your executor where the signed will is kept. Keep a separate, current list of school and family contacts for emergencies."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Start with a private conversation and follow it with [a properly drafted will](/guides/how-to-write-a-will-in-london/). We can [introduce you to an independent will writer](/services/single-will/). If there is a dispute or a court order, speak to a family solicitor. This guide covers England and Wales."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative photo: [Alena Darmel / Pexels](https://www.pexels.com/photo/a-couple-looking-at-documents-while-their-daughters-are-sitting-on-a-kitchen-counter-7642101/)."
+      }
+    ],
+    "publishDate": "2026-12-07",
+    "draft": false,
+    "editorialPhoto": true,
+    "featuredImage": "/images/editorial/who-would-look-after-your-children-if-both-parents-died.webp"
+  },
+  {
+    "slug": "can-you-leave-money-directly-to-your-grandchildren",
+    "title": "Can You Leave Money Directly to Your Grandchildren?",
+    "metaTitle": "Can You Leave Money to Grandchildren in Your Will?",
+    "metaDescription": "Learn how to leave a named gift or share to grandchildren in England and Wales, and what to specify when a grandchild is under 18.",
+    "category": "Will Writing",
+    "hub": "how-to-write-a-will-in-london",
+    "excerpt": "You can name your grandchildren in your will. The decisions that need more thought are when they receive the money and what happens if the family grows.",
+    "featuredImageAlt": "Two people look at a document in a kitchen",
+    "content": [
+      {
+        "type": "p",
+        "text": "Perhaps you want to leave each grandchild something of their own, rather than asking their parents to pass it on. In England and Wales you can name grandchildren as beneficiaries in your will. The next choice is what they get: a fixed sum, a share of what remains in your estate, or a gift held under specific terms until they meet a condition."
+      },
+      {
+        "type": "h2",
+        "text": "A fixed amount and a share solve different problems"
+      },
+      {
+        "type": "p",
+        "text": "A fixed gift gives your executor a clear figure to work from. A share changes with the value of the estate. Think about what you want to happen after any estate debts and other gifts are dealt with, especially if most of your wealth is in a property rather than cash. [GOV.UK's will-writing guide](https://www.gov.uk/make-will/writing-your-will) explains the importance of identifying who benefits and what happens if they die before you. [Citizens Advice](https://www.citizensadvice.org.uk/family/death-and-wills/wills/) explains the role of the will and why clear instructions matter."
+      },
+      {
+        "type": "h2",
+        "text": "What if the grandchildren are still young?"
+      },
+      {
+        "type": "p",
+        "text": "Do not leave the age decision to an informal message. Ask who holds and manages the money, when it is released, and whether the trustees may use any of it earlier for the child. For example, with a bare trust in England and Wales the beneficiary generally has the right to the assets at 18. Other trusts work differently; the actual wording and type matter. See [HMRC's explanation of trust types](https://www.gov.uk/trusts-taxes/types-of-trust) and [the Trustee Act provisions on maintenance and advancement](https://www.legislation.gov.uk/ukpga/Geo5/15-16/19/part/II/crossheading/maintenance-advancement-and-protective-trusts/england). Ask before choosing a later age or adding spending restrictions, especially for a large gift."
+      },
+      {
+        "type": "h2",
+        "text": "Put the decisions on one page"
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "List each intended beneficiary and say whether children born later, adopted grandchildren or step-grandchildren are meant to be included. Ask how to define the group rather than relying on a label everyone interprets differently.",
+          "Choose a fixed figure or share. Decide who should benefit if a grandchild dies before you or does not meet a condition.",
+          "For a minor, discuss the trustees, release age and whether school or other costs can be met early. Ask what the setup and ongoing responsibilities would be."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A hypothetical grandparent may want a fixed amount for two named grandchildren and also want future grandchildren treated equally. Simply naming the two existing children may not achieve both goals. Bring that tension to a conversation, rather than pasting a clause from another family’s will."
+      },
+      {
+        "type": "p",
+        "text": "Our [trust planning guide](/guides/trust-planning-guide/) explains why the type of arrangement matters. We can [introduce you to an independent provider](/services/single-will/) who agrees the scope and fees directly. This guide is for England and Wales and does not calculate the tax on a gift or trust."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative photo: [Ivan S / Pexels](https://www.pexels.com/photo/women-looking-at-the-document-8962524/)."
+      }
+    ],
+    "publishDate": "2026-12-07",
+    "draft": false,
+    "editorialPhoto": true,
+    "featuredImage": "/images/editorial/can-you-leave-money-directly-to-your-grandchildren.webp"
+  },
+  {
+    "slug": "what-happens-if-someone-misuses-lasting-power-of-attorney",
+    "title": "What Happens if Someone Misuses Their Lasting Power of Attorney?",
+    "metaTitle": "How to Report Misuse of a Lasting Power of Attorney",
+    "metaDescription": "Worried an attorney is acting outside a lasting power of attorney? Learn how to report concerns to the OPG in England and Wales.",
+    "category": "Lasting Power of Attorney",
+    "hub": "lasting-power-of-attorney-guide",
+    "excerpt": "An unexplained payment is a reason to check, not proof of wrongdoing. Find out who can investigate and what information is useful.",
+    "featuredImageAlt": "A hand holds a pen over paperwork on a table",
+    "content": [
+      {
+        "type": "p",
+        "text": "There’s a payment no one can explain, or someone appears to be making decisions the person never gave them authority to make. You can raise a concern without deciding for yourself that the attorney has done something wrong. In England and Wales, the [Office of the Public Guardian’s reporting service](https://www.gov.uk/report-concern-about-attorney-deputy-guardian) is a starting point for concerns about how someone is using their authority."
+      },
+      {
+        "type": "h2",
+        "text": "Start with what happened and what authority was given"
+      },
+      {
+        "type": "p",
+        "text": "Read the registered document if you are entitled to see it. An LPA for property and finances is not an LPA for health and welfare. Note any restrictions or instructions. Keep a short factual timeline: the date, the decision or transaction, and what you personally know. Treat a missing explanation as a concern to investigate, not proof of misuse. [Citizens Advice explains what to do if an attorney may not be acting in someone’s best interests](https://www.citizensadvice.org.uk/wales/family/looking-after-people/managing-affairs-for-someone-else/)."
+      },
+      {
+        "type": "h2",
+        "text": "Who to tell, and what happens next"
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "If someone is in immediate danger, call 999. If you suspect a crime, [contact the police](https://www.police.uk/pu/contact-us/). Do not wait for an OPG assessment to protect someone in immediate danger.",
+          "For a concern about the exercise of an attorney’s powers, use the official OPG reporting route. Include the donor and attorney details you know, dates, and relevant documents you lawfully hold. Don’t publish statements or share private records with people who do not need them.",
+          "OPG checks whether it has authority to investigate and may refer concerns elsewhere where appropriate. A Court of Protection decision is not automatic. Under section 22 of the Mental Capacity Act, the court can revoke an LPA in applicable circumstances where the donor lacks capacity to do so, including certain cases of an attorney acting outside authority or against the donor’s best interests."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "See [section 22 of the Mental Capacity Act 2005](https://www.legislation.gov.uk/ukpga/2005/9/section/22) for the court’s powers. [MoneyHelper’s guidance on changes and concerns](https://www.moneyhelper.org.uk/en/family-and-care/long-term-care/change-power-of-attorney) also distinguishes reporting concerns from ending or changing your own arrangement. Do not take over the donor’s finances or attempt to undo transactions without authority. If the donor can make their own decisions, involve them and ask an independent adviser about the options."
+      },
+      {
+        "type": "p",
+        "text": "For background on the difference between the two types of appointment, read our [lasting power of attorney guide](/guides/lasting-power-of-attorney-guide/). If you are trying to report a concern, use the official route above rather than a commercial enquiry form. This guide covers England and Wales."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative photo: [Ron Lach / Pexels](https://www.pexels.com/photo/unrecognizable-hand-of-woman-sitting-at-table-and-reviewing-documents-9870135/)."
+      }
+    ],
+    "publishDate": "2026-12-07",
+    "draft": false,
+    "editorialPhoto": true,
+    "featuredImage": "/images/editorial/what-happens-if-someone-misuses-lasting-power-of-attorney.webp"
+  },
+  {
     "slug": "why-getting-married-should-prompt-you-to-check-your-will",
     "title": "Why Getting Married Should Prompt You to Check Your Will",
     "metaTitle": "Does Getting Married Revoke Your Will?",

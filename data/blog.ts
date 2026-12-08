@@ -19,6 +19,190 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "what-happens-to-your-will-if-you-separate-but-do-not-divorce",
+    "title": "What Happens to Your Will if You Separate but Don't Divorce?",
+    "metaTitle": "Does Separation Change Your Will? England and Wales",
+    "metaDescription": "Find out why separating does not usually change your will, what a final divorce order changes, and what to check about your home and executor.",
+    "category": "Will Writing",
+    "hub": "updating-your-will",
+    "excerpt": "Moving out changes a lot. It does not, by itself, change who inherits under your will or who can act as executor.",
+    "featuredImageAlt": "A man with glasses reads a piece of paper at a kitchen table",
+    "content": [
+      {
+        "type": "p",
+        "text": "You have agreed who keeps the car and who collects the children. But your will is still in a drawer, and it names the person you’ve just separated from. In England and Wales, moving out or agreeing to live apart does not by itself change your will. If you are still married, an existing gift or appointment of your spouse as executor can still operate."
+      },
+      {
+        "type": "h2",
+        "text": "Separation and a final divorce order are different"
+      },
+      {
+        "type": "p",
+        "text": "Do not assume filing for divorce, receiving a conditional order or signing a private separation agreement removes your spouse from your will. [GOV.UK’s separation and divorce guide](https://www.gov.uk/separation-divorce) distinguishes the different routes. If a court has made a judicial separation order, get advice about that order rather than treating it like an informal separation. It can have separate effects, including on what happens if someone dies without a will."
+      },
+      {
+        "type": "p",
+        "text": "On divorce, [section 18A of the Wills Act 1837](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18A) generally treats the former spouse as having died before you for gifts and appointments as executor or trustee, unless the will shows a contrary intention. The rest of the will is not automatically cancelled. Read it to see who takes the gift or acts if your former spouse cannot, especially if there is no fallback. [Citizens Advice’s wills guidance](https://www.citizensadvice.org.uk/family/death-and-wills/wills/) explains why divorce is a reason to review the document rather than assuming the result will be what you want."
+      },
+      {
+        "type": "h2",
+        "text": "Your will may not control your share of the home"
+      },
+      {
+        "type": "p",
+        "text": "Imagine you leave your estate to your children in a new will but still own a home with your spouse as beneficial joint tenants. Ordinarily the property passes automatically to the other joint owner on death, rather than under your will. If you hold it as tenants in common, your share does not pass automatically this way. [HM Land Registry’s joint ownership guidance](https://www.gov.uk/joint-property-ownership) explains the distinction. Ask a solicitor to check the beneficial ownership and any ongoing financial proceedings before taking action. Changing ownership on paper is not a substitute for dealing with a mortgage or a financial settlement."
+      },
+      {
+        "type": "h2",
+        "text": "Three things to take to a will review"
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "Your signed will. Mark every place your spouse is named, including as executor or trustee and in fallback clauses.",
+          "Your property and financial records. Note assets that can pass independently of the will, such as jointly held property; ask pension or insurance providers about their own nominations and rules.",
+          "Copies of relevant orders or agreements. Tell the adviser if there is a separation, divorce application or final order, and if anyone depends on you financially. A new will does not necessarily prevent a claim on the estate."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "[GOV.UK’s guidance on updating a will](https://www.gov.uk/make-will/updating-your-will) explains that formal changes need proper signing and witnessing. Don’t cross out a name on the original and assume it’s effective. See [our will update guide](/guides/updating-your-will/) or [ask for an introduction to an independent will writer](/services/single-will/). For a dispute, court order or unresolved finances, speak to a family or private client solicitor."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative photo: [T Leish / Pexels](https://www.pexels.com/photo/a-man-sitting-at-a-table-with-a-piece-of-paper-6975207/)."
+      }
+    ],
+    "publishDate": "2026-12-08",
+    "draft": false,
+    "editorialPhoto": true,
+    "featuredImage": "/images/editorial/what-happens-to-your-will-if-you-separate-but-do-not-divorce.webp"
+  },
+  {
+    "slug": "can-two-siblings-share-responsibility-for-parents-finances",
+    "title": "Can Two Siblings Share Responsibility for Their Parent's Finances?",
+    "metaTitle": "Can Two Siblings Share a Financial LPA?",
+    "metaDescription": "Compare joint and joint-and-several attorneys, what happens if one can’t act, and how siblings can share the work without leaving bills unpaid.",
+    "category": "Lasting Power of Attorney",
+    "hub": "lasting-power-of-attorney-guide",
+    "excerpt": "One sibling lives nearby; the other is good with paperwork. How the LPA is signed determines whether they can act separately or need to agree every time.",
+    "featuredImageAlt": "Two adults review a document together",
+    "content": [
+      {
+        "type": "p",
+        "text": "You live near Dad and deal with the urgent calls. Your sister lives further away and keeps better records than either of you. He can name you both on a property and financial affairs lasting power of attorney (LPA) in England and Wales, provided he has capacity to make the LPA and freely chooses to do so. The decision is his. Being his children does not, on its own, give either of you authority over his money."
+      },
+      {
+        "type": "h2",
+        "text": "Choose how decisions are made, not just who makes them"
+      },
+      {
+        "type": "p",
+        "text": "[Section 10 of the Mental Capacity Act 2005](https://www.legislation.gov.uk/ukpga/2005/9/section/10) allows attorneys to be appointed jointly, jointly and severally, or jointly for some decisions and jointly and severally for others. The [Office of the Public Guardian’s guide](https://www.gov.uk/government/publications/lasting-power-of-attorney-forms/lp12-make-and-register-your-lasting-power-of-attorney-a-guide-web-version) explains how this works on the form."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Jointly:** all the attorneys appointed to act jointly have to agree and act together on the relevant decisions. This provides a second pair of eyes but can make routine decisions harder or leave nobody able to act if one attorney’s appointment ends.",
+          "**Jointly and severally:** an attorney can generally act alone, or the attorneys can act together. One can deal with a bill while the other is away. An informal agreement to speak first is not the same as a legal restriction on their authority.",
+          "**A mixture:** some decisions require everyone and others can be made individually. If your parent wants this option, make the distinction clear and get advice on the wording. A vague division between ‘important’ and ‘ordinary’ decisions is hard to apply."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Try it on a normal week"
+      },
+      {
+        "type": "p",
+        "text": "Say the energy bill must be paid today and the roof of Dad’s house needs a major repair. Under a joint-and-several appointment, one attorney may be able to pay the bill without waiting for the other, subject to what the LPA says. The siblings can still agree to talk about the repair and keep a shared log. Both remain responsible for acting within the LPA and in line with their legal duties. Share bank or account information securely, and keep Dad’s money separate from your own. See the [OPG’s financial attorney guide](https://www.gov.uk/government/publications/getting-started-as-an-attorney-property-and-financial-affairs/lp11-getting-started-as-an-attorney-property-and-financial-affairs-web-version)."
+      },
+      {
+        "type": "h2",
+        "text": "Plan for holidays, disagreements and someone stepping down"
+      },
+      {
+        "type": "p",
+        "text": "Discuss travel, illness, what happens if one sibling moves away, and how to record decisions or resolve disagreements. A jointly appointed attorney stepping down can affect the authority of the remaining attorneys for joint decisions. Check the form and any replacement appointments before assuming someone can continue. For an explanation of the difference between informal help and legal authority, see the [NHS guide to power of attorney](https://www.nhs.uk/social-care-and-support/making-decisions-for-someone-else/giving-someone-power-of-attorney/)."
+      },
+      {
+        "type": "p",
+        "text": "A financial LPA must be registered before use. While your parent has capacity, check whether and when they want you to act and what instructions the document sets. If your parent can no longer make the LPA, do not fill one in on their behalf. Read [our guide to LPAs and deputyship](/blog/lpa-versus-deputyship-london/) or [ask about an introduction for independent LPA help](/services/lasting-power-of-attorney/)."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative photo: [Mikhail Nilov / Pexels](https://www.pexels.com/photo/a-woman-showing-the-document-8101489/)."
+      }
+    ],
+    "publishDate": "2026-12-08",
+    "draft": false,
+    "editorialPhoto": true,
+    "featuredImage": "/images/editorial/can-two-siblings-share-responsibility-for-parents-finances.webp"
+  },
+  {
+    "slug": "should-you-tell-your-adult-children-what-they-will-inherit",
+    "title": "Should You Tell Your Adult Children What They're Going to Inherit?",
+    "metaTitle": "Should You Tell Adult Children What They’ll Inherit?",
+    "metaDescription": "Decide what to tell adult children about your will, without promising a sum or handing over a copy. Includes conversation starters and a practical checklist.",
+    "category": "Will Writing",
+    "hub": "how-to-write-a-will-in-london",
+    "excerpt": "You can explain the decisions that affect your family without reading your will aloud or promising an inheritance you might need in your lifetime.",
+    "featuredImageAlt": "Several generations of a family talking around a kitchen island",
+    "content": [
+      {
+        "type": "p",
+        "text": "One child assumes they’ll keep the family home. The other thinks it will be sold. You have never said either of those things. This is where a conversation can help, even if you don’t want to tell anyone an amount or give them a copy of your will."
+      },
+      {
+        "type": "h2",
+        "text": "Usually, share the decisions people need to plan around"
+      },
+      {
+        "type": "p",
+        "text": "I’d start with three things: who you’ve asked to act as executor, where the signed will is kept, and any decision that could come as a surprise or affect someone’s plans. You can say that you’ve tried to make fair provision without inviting everybody to negotiate the figures. [GOV.UK’s will-writing guide](https://www.gov.uk/make-will/writing-your-will) explains the choices the written will needs to cover, including what should happen if a beneficiary dies before you. [Citizens Advice’s wills guide](https://www.citizensadvice.org.uk/family/death-and-wills/wills/) explains why clear instructions matter."
+      },
+      {
+        "type": "p",
+        "text": "Start with the person you have asked to take responsibility, rather than the people who might receive something. Make sure your executor knows where to find the original and who to contact. [GOV.UK’s probate guidance](https://www.gov.uk/applying-for-probate/if-theres-a-will) explains that an original will is generally needed for probate. Knowing where it is avoids a search later without revealing what each person may receive."
+      },
+      {
+        "type": "h2",
+        "text": "Why I wouldn't promise a figure"
+      },
+      {
+        "type": "p",
+        "text": "A house can be sold while you’re alive, your priorities can change and you may need savings for your own care or other expenses. Suppose you intend to leave equal shares of the estate to two children. Telling each to expect £200,000 could influence a house purchase or retirement decision based on money they might never receive. Describe the intention rather than a sum they can budget around. [STEP’s guide to talking about wills](https://advisingfamilies.org/uk/information-portal/managing-money/how-to-talk-about-your-will/) suggests speaking about the reasons behind your choices where that would be useful."
+      },
+      {
+        "type": "h2",
+        "text": "When to explain less, or speak to someone privately first"
+      },
+      {
+        "type": "p",
+        "text": "If unequal shares reflect an earlier gift or one child’s particular support needs, an explanation may make the decision easier to understand. You do not need to disclose someone’s debts, health or other private information to explain the principle. If a child pressures you to change what you intend, or you are anxious about someone hearing it, speak to an independent adviser privately. A family conversation can clarify wishes, but it does not make a disputed decision legally safe."
+      },
+      {
+        "type": "ordered-list",
+        "items": [
+          "Start with a boundary: ‘I’d like you to know the general plan. I’m not promising exact sums or asking anybody’s permission.’",
+          "Tell anyone you’ve asked to take a role what it involves and let them tell you if they cannot do it.",
+          "Keep the signed document and any formal changes in order. A conversation or family group message is not a will update."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "See [our guide to keeping a will safe and findable](/blog/where-to-store-your-will-in-london/) and [what to check before signing it](/blog/what-to-check-before-signing-your-new-will/). If you want to make or review a will, we can [introduce you to an independent provider](/services/single-will/). This guide is general information for England and Wales."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative photo: [Askar Abayev / Pexels](https://www.pexels.com/photo/a-family-talking-while-standing-in-the-kitchen-5637911/)."
+      }
+    ],
+    "publishDate": "2026-12-08",
+    "draft": false,
+    "editorialPhoto": true,
+    "featuredImage": "/images/editorial/should-you-tell-your-adult-children-what-they-will-inherit.webp"
+  },
+  {
     "slug": "who-would-look-after-your-children-if-both-parents-died",
     "title": "Who Would Look After Your Children if Something Happened to Both Parents?",
     "metaTitle": "Who Looks After Children if Both Parents Die?",

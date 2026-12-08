@@ -34,7 +34,8 @@ export function generateStaticParams() {
   return AREA_HUBS.map(hub => ({ city: hub.slug }));
 }
 
-export function generateMetadata({ params }: { params: { city: string } }): Metadata {
+export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ city: string }> }): Promise<Metadata> {
+  const params = await paramsPromise;
   const hub = getAreaHubBySlug(params.city);
   if (!hub) return { title: 'Area not found' };
 
@@ -90,7 +91,8 @@ function buildFaqs(hubName: string) {
   ];
 }
 
-export default function CityPage({ params }: { params: { city: string } }) {
+export default async function CityPage({ params: paramsPromise }: { params: Promise<{ city: string }> }) {
+  const params = await paramsPromise;
   const hub = getAreaHubBySlug(params.city);
   if (!hub) notFound();
 

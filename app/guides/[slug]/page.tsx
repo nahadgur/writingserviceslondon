@@ -17,7 +17,8 @@ export function generateStaticParams() {
   return guides.map(g => ({ slug: g.slug }));
 }
 
-export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
+export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const params = await paramsPromise;
   const guide = getGuideBySlug(params.slug);
   if (!guide) return { title: 'Guide not found' };
   const url = `${siteConfig.url}/guides/${guide.slug}/`;
@@ -48,7 +49,8 @@ const serif = (size: number | string, extra?: React.CSSProperties): React.CSSPro
   color: 'var(--ink)', lineHeight: 1.15, ...extra,
 });
 
-export default function GuidePage({ params }: { params: { slug: string } }) {
+export default async function GuidePage({ params: paramsPromise }: { params: Promise<{ slug: string }> }) {
+  const params = await paramsPromise;
   const guide = getGuideBySlug(params.slug);
   if (!guide) notFound();
 

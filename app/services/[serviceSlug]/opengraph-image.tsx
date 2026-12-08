@@ -1,7 +1,6 @@
 import { ImageResponse } from 'next/og';
 import { services, getServiceBySlug } from '@/data/services';
 
-export const runtime = 'edge';
 export const alt = 'Will writing and estate planning services across London';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';

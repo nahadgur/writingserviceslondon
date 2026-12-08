@@ -3,7 +3,7 @@ import { useEffect, useRef, type ReactNode } from 'react';
 
 export function HomeDisclosure({ title, children, exclusive = false }: { title: string; children: ReactNode; exclusive?: boolean }) {
   const detail = useRef<HTMLDetailsElement>(null);
-  const timer = useRef<ReturnType<typeof setTimeout>>();
+  const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const cancelHover = () => clearTimeout(timer.current);
   useEffect(() => () => clearTimeout(timer.current), []);
   return <details ref={detail} onToggle={event => {

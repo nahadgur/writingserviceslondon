@@ -15,37 +15,39 @@ function fmt(n: number) {
 }
 
 function parse(s: string): number {
-  const n = parseFloat(s.replace(/[^0-9.]/g, ''));
-  return isNaN(n) ? 0 : n;
+  const value = s.trim().replace(/^£\s*/, '').replace(/,/g, '');
+  const parsed = /^(?:\d+|\d+\.\d{1,2})$/.test(value) ? Number(value) : NaN;
+  return Number.isFinite(parsed) ? parsed : 0;
 }
 
 interface Row { who: string; amount: string; warning?: boolean; safe?: boolean; }
 
 function calcOutcome(married: boolean, children: number, cohabiting: boolean, estateStr: string): Row[] {
   const estate = parse(estateStr);
+  const hasEstimate = estateStr.trim() !== '' && /^(?:\d+|\d+\.\d{1,2})$/.test(estateStr.trim().replace(/^£\s*/, '').replace(/,/g, '')) && Number.isFinite(Number(estateStr.trim().replace(/^£\s*/, '').replace(/,/g, '')));
   const rows: Row[] = [];
 
   if (married && children > 0) {
     const residue = Math.max(0, estate - STATUTORY_LEGACY);
-    const spouseShare = STATUTORY_LEGACY + residue / 2;
+    const spouseShare = Math.min(estate, STATUTORY_LEGACY) + residue / 2;
     const childShare  = residue / 2;
-    rows.push({ who: 'Spouse / civil partner', amount: estate > 0 ? fmt(spouseShare) : 'Statutory legacy + half residue', safe: true });
-    rows.push({ who: `Children (${children}) -- share equally`, amount: estate > 0 ? fmt(childShare) : 'Half residue above £322,000' });
+    rows.push({ who: 'Spouse / civil partner', amount: hasEstimate ? fmt(spouseShare) : 'Statutory legacy + half residue', safe: true });
+    rows.push({ who: `Children or their branches (${children} entered) — combined share`, amount: hasEstimate ? fmt(childShare) : 'Half residue above £322,000' });
     if (cohabiting) rows.push({ who: 'Cohabiting partner', amount: 'Nothing', warning: true });
   } else if (married && children === 0) {
-    rows.push({ who: 'Spouse / civil partner', amount: estate > 0 ? fmt(estate) : 'Entire estate', safe: true });
+    rows.push({ who: 'Spouse / civil partner', amount: hasEstimate ? fmt(estate) : 'Entire estate', safe: true });
     if (cohabiting) rows.push({ who: 'Cohabiting partner', amount: 'Nothing', warning: true });
     rows.push({ who: 'Parents / siblings', amount: 'Nothing' });
   } else if (!married && children > 0) {
-    rows.push({ who: `Children (${children}) -- share equally`, amount: estate > 0 ? fmt(estate) : 'Entire estate' });
+    rows.push({ who: `Children or their branches (${children} entered) — combined share`, amount: hasEstimate ? fmt(estate) : 'Entire estate' });
     if (cohabiting) rows.push({ who: 'Cohabiting partner', amount: 'Nothing', warning: true });
   } else {
     // No spouse, no children
     if (cohabiting) rows.push({ who: 'Cohabiting partner', amount: 'Nothing', warning: true });
-    rows.push({ who: 'Parents (if surviving)', amount: estate > 0 ? fmt(estate) : 'Entire estate' });
-    rows.push({ who: 'Siblings (if no parents)', amount: estate > 0 ? fmt(estate) : 'Entire estate' });
+    rows.push({ who: 'Parents (if surviving)', amount: hasEstimate ? fmt(estate) : 'Entire estate' });
+    rows.push({ who: 'Siblings (if no parents)', amount: hasEstimate ? fmt(estate) : 'Entire estate' });
     rows.push({ who: 'More distant relatives', amount: 'In descending priority' });
-    rows.push({ who: 'Crown (bona vacantia, if no relatives)', amount: estate > 0 ? fmt(estate) : 'Entire estate', warning: true });
+    rows.push({ who: 'Crown (bona vacantia, if no relatives)', amount: hasEstimate ? fmt(estate) : 'Entire estate', warning: true });
   }
 
   return rows;
@@ -115,8 +117,9 @@ export function IntestacyCalculator() {
       {/* Estate value */}
       {step >= 3 && (
         <div style={{ marginBottom: 20 }}>
-          <p style={{ fontFamily: 'var(--font-inter), Arial, sans-serif', fontSize: 11, fontWeight: 500, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--dust)', marginBottom: 8 }}>Estimated estate value (optional)</p>
-          <input aria-label="Estimated estate value (optional)" style={{ ...fieldStyle, width: 200 }} type="text" inputMode="decimal" placeholder="£ e.g. 750000" value={estate} onChange={e => setEstate(e.target.value)} />
+          <p style={{ fontFamily: 'var(--font-inter), Arial, sans-serif', fontSize: 11, fontWeight: 500, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--dust)', marginBottom: 8 }}>Net estate amount for this example (optional)</p>
+          <p className="body-sm" style={{marginBottom: 8}}>Enter the amount for this example after debts and costs. Where a spouse and descendants survive, set aside personal possessions passing to the spouse; this tool does not calculate interest on the statutory legacy. <a href="https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46">See the statutory rules</a>.</p>
+          <input aria-label="Net estate amount for this example (optional)" style={{ ...fieldStyle, width: 200 }} type="text" inputMode="decimal" placeholder="£ e.g. 750000" value={estate} onChange={e => setEstate(e.target.value)} />
         </div>
       )}
 

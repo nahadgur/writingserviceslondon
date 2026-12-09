@@ -160,7 +160,7 @@ export function BlogPostClient({ article, related = [], hub }: { article: BlogAr
             {article.featuredImage && <div className="edition-article-image">
               <Image src={article.featuredImage} alt={article.featuredImageAlt || article.title} fill priority sizes="(min-width: 1104px) 1024px, 100vw" className="object-cover" />
             </div>}
-            {article.editorialPhoto && <p className="edition-article-byline">AI-generated editorial image</p>}
+            {article.editorialPhoto && <p className="edition-article-byline">{article.editorialImageKind === 'licensed' ? 'Illustrative licensed photograph' : 'AI-generated editorial image'}</p>}
           </div>
         </section>
 

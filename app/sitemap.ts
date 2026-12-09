@@ -16,6 +16,7 @@ import { services } from '@/data/services';
 import { AREA_HUBS } from '@/data/locations';
 import { siteConfig } from '@/data/site';
 import { getPublishedArticles } from '@/data/blog';
+import { estateTools } from '@/data/estateTools';
 
 // Draft spokes are excluded from the sitemap until the publisher flips them live.
 const blogArticles = getPublishedArticles();
@@ -160,6 +161,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...guidePages,
     ...servicePages,
     ...blogPages,
+    { url: `${base}/tools/`, lastModified: newestOf('app/tools/page.tsx', 'data/estateTools.ts'), changeFrequency: 'monthly', priority: 0.7 },
+    ...Object.values(estateTools).map(t => ({
+      url: `${base}/tools/${t.slug}/`,
+      lastModified: newestOf('data/estateTools.ts', 'app/tools/[slug]/page.tsx'),
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    })),
     ...locationPages,
     ...legalPages,
   ];

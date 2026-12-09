@@ -23,27 +23,27 @@ const TRIGGERS = [
     id: 'marriage',
     label: 'Got married or formed a civil partnership',
     urgent: true,
-    reason: 'Marriage automatically revokes any existing will under s.18 Wills Act 1837. You are currently intestate even if you have a document.',
-    verdict: 'Your existing will is legally void',
-    detail: 'Marriage revokes a will in England and Wales as a matter of law. Your previous will has no legal effect. You need new mirror wills made immediately -- ideally with provisions that reflect your new family structure.',
-    cta: 'Make new mirror wills',
-    href: '/services/mirror-wills/',
+    reason: 'Marriage or civil partnership normally revokes an earlier will. An exception can apply if the will was made in expectation of that particular marriage or civil partnership.',
+    verdict: 'Check whether your existing will still applies',
+    detail: 'Check whether your will expressly contemplated this marriage or civil partnership, and get advice if you are unsure. This checker cannot determine whether the document is still effective.',
+    cta: 'Discuss a will review',
+    href: '/services/single-will/',
   },
   {
     id: 'divorce',
     label: 'Divorced or separated',
     urgent: true,
-    reason: 'Divorce removes your ex-spouse as beneficiary and executor under s.18A Wills Act 1837 -- but leaves gaps where their gifts were.',
-    verdict: 'Your will has critical gaps',
-    detail: 'Your ex-spouse is removed from your will automatically on divorce -- but nothing replaces their share. Gifts that were going to them may now fall into residue, or cause a partial intestacy. A full rewrite is needed.',
-    cta: 'Rewrite your will',
+    reason: 'Separation alone does not normally change a will. A final divorce or dissolution can change how gifts and appointments operate.',
+    verdict: 'Check gifts and appointments after a relationship change',
+    detail: 'After a final divorce or dissolution, the will generally treats the former spouse or civil partner as having died before you for relevant gifts and appointments unless the will shows a contrary intention. Check who would take their place. Do not assume an informal separation or a conditional order has the same effect.',
+    cta: 'Discuss your existing will',
     href: '/services/single-will/',
   },
   {
     id: 'bereavement',
     label: 'An executor or main beneficiary has died',
     urgent: true,
-    reason: 'A deceased executor cannot act and must be replaced. A deceased beneficiary\'s gift may lapse and pass to unintended recipients.',
+    reason: 'Check for a surviving or replacement executor and look at substitute gifts for anyone who has died.',
     verdict: 'Your will needs immediate updating',
     detail: 'If your named executor has died, your estate faces an administration problem at a difficult time. If a main beneficiary has died and there is no substitute gift clause, their share may go to the wrong people or trigger a partial intestacy.',
     cta: 'Update your will',
@@ -55,7 +55,7 @@ const TRIGGERS = [
     urgent: false,
     reason: 'A new child may not be named in your will. Guardianship and distribution provisions may need updating.',
     verdict: 'Your will should be reviewed now',
-    detail: 'A will that does not appoint a guardian for children under 18 leaves that decision to the courts. If your existing will names specific children only, new arrivals may not be adequately provided for. A review and update is advisable.',
+    detail: 'Check whether the will covers your new child, who would manage their inheritance, and whether guardian appointments still fit. A surviving parent with parental responsibility may affect when a guardian appointment takes effect.',
     cta: 'Review your will',
     href: '/services/estate-planning/',
   },
@@ -65,7 +65,7 @@ const TRIGGERS = [
     urgent: false,
     reason: 'A purchase may push your estate above the IHT threshold. A sale may make specific bequests in your will meaningless.',
     verdict: 'Your IHT position may have changed significantly',
-    detail: 'London property values mean a purchase can tip an estate from non-taxable to owing tens of thousands in inheritance tax. Use our IHT calculator to check your current position, then consider trust planning if your estate is now above the threshold.',
+    detail: 'Update the property and mortgage figures you use for planning, and check whether your will specifically names a property you no longer own.',
     cta: 'Check your IHT position',
     href: '/guides/inheritance-tax-guide-london/',
   },
@@ -105,7 +105,7 @@ const TRIGGERS = [
     urgent: false,
     reason: 'Tax law, thresholds, and family circumstances all change. A will written 5+ years ago may be missing planning opportunities that now exist.',
     verdict: 'A periodic review is overdue',
-    detail: 'The residence nil-rate band was introduced in 2017. Pension IHT rules change in 2027. If your will predates these changes, it may be missing £175,000 or more in available allowances. A review costs a fraction of what outdated provisions can cost your estate.',
+    detail: 'Read the will again and check the people, gifts and documents it names. A change in your circumstances is a stronger reason to arrange a review than the age of the document alone.',
     cta: 'Get a will review',
     href: '/services/estate-planning/',
   },
@@ -163,7 +163,7 @@ export function ReviewDateCalculator() {
 
       {selected.length === 0 && (
         <p style={{ fontFamily: 'var(--font-inter), Arial, sans-serif', fontSize: 14, fontWeight: 400, color: 'var(--dust)', textAlign: 'center' }}>
-          Tick any events above to see what action is needed.
+          Tick any events above to see what to discuss at a review.
         </p>
       )}
 

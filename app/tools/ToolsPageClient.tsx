@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
+import { estateTools } from '@/data/estateTools';
 import { IHTCalculator } from '@/components/tools/IHTCalculator';
 import { IntestacyCalculator } from '@/components/tools/IntestacyCalculator';
 import { LPAEstimator } from '@/components/tools/LPAEstimator';
@@ -77,9 +78,13 @@ export function ToolsPageClient() {
         <div className="container-width">
           <p className="eyebrow">Free tools</p>
           <h1>Estate planning calculators for London residents</h1>
-          <p className="body-lg">Six free tools covering inheritance tax, intestacy, LPA costs, probate fees, residential care funding, and will reviews.</p>
+          <p className="body-lg">Free calculators and checklists for wills, lasting powers of attorney, estate values, inheritance tax and probate.</p>
         </div>
       </section>
+      <nav className="container-width estate-tool-list" aria-label="Standalone estate planning tools">
+        <h2>Calculators and checklists</h2>
+        <ul>{Object.values(estateTools).map(t => <li key={t.slug}><Link href={`/tools/${t.slug}/`}>{t.title}</Link></li>)}</ul>
+      </nav>
       <div className="container-width tools-workspace">
         <div className="tools-picker">
           <label htmlFor="tools-picker">Free tools</label>

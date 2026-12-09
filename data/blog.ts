@@ -10,6 +10,7 @@ export interface BlogArticle {
   category: string; publishDate: string; featuredImage: string; excerpt: string;
   featuredImageAlt?: string;
   editorialPhoto?: boolean;
+  editorialImageKind?: "licensed";
   hub: string;
   draft: boolean;
   dateModified?: string;
@@ -18,6 +19,177 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    "slug": "another-child-after-writing-your-will",
+    "title": "What Happens if You Have Another Child After Writing Your Will?",
+    "metaTitle": "Had Another Child? When to Update Your Will",
+    "metaDescription": "A new baby does not automatically rewrite your will. Check who is included in gifts, guardianship and the arrangements for a child's inheritance.",
+    "category": "Will Writing",
+    "hub": "updating-your-will",
+    "excerpt": "A new baby is a reason to check your will. What matters is how each gift and guardian appointment is worded.",
+    "featuredImageAlt": "Parents sitting on a sofa with their baby",
+    "featuredImage": "/images/editorial/another-child-after-writing-your-will.webp",
+    "editorialPhoto": true,
+    "editorialImageKind": "licensed",
+    "publishDate": "2026-12-09",
+    "draft": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "Your eldest was only a few months old when you signed your will. Now you’re on the sofa with a second baby wondering whether you need to do the whole thing again. In England and Wales, having another child does not ordinarily revoke an existing will or rewrite its gifts. Whether the new child is covered depends on what the document actually says. A birth is a reason to read it, not a reason to panic. [GOV.UK: updating your will](https://www.gov.uk/make-will/updating-your-will) · [Myerson Solicitors: wills after having a baby](https://www.myerson.co.uk/news-insights-and-events/do-need-make-will-when-you-have-baby)"
+      },
+      {
+        "type": "h2",
+        "text": "Read the gift, then read the definitions"
+      },
+      {
+        "type": "p",
+        "text": "“£10,000 to my daughter Maya” and “the remainder of my estate to my children in equal shares” do different things. In this example, the first gift singles out Maya. The second may include a child born after the will was signed, subject to the definitions, conditions and fallback provisions in the document. A new child might be covered by one clause but not by another. Do not judge the entire will by who is named in its first paragraph."
+      },
+      {
+        "type": "p",
+        "text": "Read the clauses that distribute what remains after specific gifts. Check which people count as children for each clause, what happens if a child dies before you, and whether another person must first survive you. Tell the adviser if you are raising a stepchild or if there are adoption or parentage questions. A household relationship and a gift defined in a will are not always the same. [GOV.UK: what to put in a will](https://www.gov.uk/make-will/writing-your-will) · [Citizens Advice: making a will](https://www.citizensadvice.org.uk/family/death-and-wills/wills/)"
+      },
+      {
+        "type": "h2",
+        "text": "Check the people as well as the money"
+      },
+      {
+        "type": "p",
+        "text": "If you made guardian appointments for an older child, ask whether those appointments cover the new child and whether the person would still be willing and able to take the role. An eligible parent with parental responsibility can appoint a guardian, but when the appointment takes effect depends on the child’s legal and family circumstances. It does not automatically displace a surviving parent with parental responsibility. [Children Act 1989, section 5](https://www.legislation.gov.uk/ukpga/1989/41/section/5)"
+      },
+      {
+        "type": "p",
+        "text": "Look separately at who would manage the child’s inheritance. Ask when the child would be entitled to it, how trustees could meet needs before then, and whether the people named as trustees still make sense. The person you would trust to look after the children need not be the same person you would ask to manage the money."
+      },
+      {
+        "type": "h2",
+        "text": "Bring three things to a review"
+      },
+      {
+        "type": "p",
+        "text": "1. The signed will and any previous codicils.\n2. A list of the family members you intend to provide for, including children from previous relationships.\n3. Your intended fallback if an executor, trustee, guardian or beneficiary cannot take the role or gift."
+      },
+      {
+        "type": "p",
+        "text": "Do not write new instructions on the signed will. GOV.UK explains the formal routes: use a properly signed and witnessed codicil, or make a new will if the changes are substantial. Read [our will review guide](/guides/updating-your-will/) or [request an introduction to an independent provider](/services/single-will/). The provider can explain the scope and cost of reviewing your document."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative photo: [Helena Lopes / Pexels](https://www.pexels.com/photo/family-with-baby-on-couch-6957492/)."
+      }
+    ]
+  },
+  {
+    "slug": "can-an-attorney-make-gifts-to-family-members",
+    "title": "Can Your Attorney Make Gifts to Family Members on Your Behalf?",
+    "metaTitle": "Can an LPA Attorney Give Money to Family?",
+    "metaDescription": "Learn when a financial attorney in England and Wales can make a small gift, what to record, and when to apply to the Court of Protection.",
+    "category": "Lasting Power of Attorney",
+    "hub": "lasting-power-of-attorney-guide",
+    "excerpt": "When children ask for a birthday gift or a house deposit, a financial attorney must know where the law draws the line.",
+    "featuredImageAlt": "An older woman holding a wrapped gift",
+    "featuredImage": "/images/editorial/can-an-attorney-make-gifts-to-family-members.webp",
+    "editorialPhoto": true,
+    "editorialImageKind": "licensed",
+    "publishDate": "2026-12-09",
+    "draft": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "Dad always put something in the grandchildren’s birthday cards. Now that you manage his accounts, your sister asks whether he can also help with a house deposit. An attorney under a property and financial affairs lasting power of attorney (LPA) in England and Wales may be able to make a modest customary gift. The LPA is not general permission to give away Dad’s assets. A house-deposit gift typically falls outside that limited authority and should not be made without the right approval. [Mental Capacity Act 2005, section 12](https://www.legislation.gov.uk/ukpga/2005/9/section/12) · [Office of the Public Guardian: giving gifts](https://www.gov.uk/government/publications/giving-gifts/giving-gifts-web-version)"
+      },
+      {
+        "type": "h2",
+        "text": "Start with the person’s own decision"
+      },
+      {
+        "type": "p",
+        "text": "Capacity is about the particular decision at the time it needs to be made. The person may be able to decide what to give for a birthday even if they need support understanding a more complicated transfer. If they can make the decision, it is theirs to make. If they cannot, involve them as much as possible, check the terms of the LPA and apply the limits of the law rather than treating a family consensus as authorisation. An attorney for health and welfare only has no financial gifting power under that appointment. [Office of the Public Guardian: how to be a property and finances attorney](https://www.gov.uk/government/publications/how-to-be-an-attorney/how-to-be-an-attorney-property-and-financial-decisions)"
+      },
+      {
+        "type": "h2",
+        "text": "A birthday gift and a deposit are different decisions"
+      },
+      {
+        "type": "p",
+        "text": "The statutory allowance for a financial LPA covers gifts on customary occasions to people related to or connected with the donor, or gifts to a charity the donor supported or might have been expected to support. The value must not be unreasonable in the circumstances, particularly in relation to the donor’s estate. There is no universal pound limit that makes a gift safe. Consider foreseeable bills and care costs, what the person used to give, and any restrictions in the LPA."
+      },
+      {
+        "type": "p",
+        "text": "For example, a small customary birthday gift may be consistent with the person’s previous practice if they can still comfortably afford it. A large deposit for a relative’s property, a transfer of the donor’s home or a new pattern of substantial payments calls for specialist advice. Get approval from the Court of Protection before making a gift outside the attorney’s powers. Do not assume an inheritance tax exemption makes the gift lawful. [Ashfords: updated guidance on gifts by attorneys](https://www.ashfords.co.uk/insights/articles/opg-s-updated-guidance-on-gifts-by-attorneys)"
+      },
+      {
+        "type": "h2",
+        "text": "Record why you made the decision"
+      },
+      {
+        "type": "p",
+        "text": "Note the date, occasion, recipient, amount, affordability, the donor’s views and whether any attorney stands to benefit. Keep any bank evidence with the LPA records. If you cannot explain why the gift is both within your powers and in the person’s best interests, leave the money where it is while you get advice."
+      },
+      {
+        "type": "p",
+        "text": "See [our lasting power of attorney guide](/guides/lasting-power-of-attorney-guide/). If you are setting up an LPA, you can [ask for an introduction to an independent provider](/contact/#enquiry). For a substantial gift or a conflict of interest, speak to a solicitor experienced in Court of Protection work."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative photo: [olia danilevich / Pexels](https://www.pexels.com/photo/photo-of-an-elderly-woman-holding-a-gift-5729092/)."
+      }
+    ]
+  },
+  {
+    "slug": "what-happens-if-a-beneficiary-refuses-inheritance",
+    "title": "What Happens if a Beneficiary Refuses Their Inheritance?",
+    "metaTitle": "Can You Refuse an Inheritance in England and Wales?",
+    "metaDescription": "What a disclaimer does, why it cannot usually direct who inherits next, and what to check before accepting or refusing an inheritance.",
+    "category": "Probate",
+    "hub": "probate-guide-london",
+    "excerpt": "You may be able to refuse a gift under a will. That does not give you the right to choose who inherits instead.",
+    "featuredImageAlt": "One person handing documents to a woman",
+    "featuredImage": "/images/editorial/what-happens-if-a-beneficiary-refuses-inheritance.webp",
+    "editorialPhoto": true,
+    "editorialImageKind": "licensed",
+    "publishDate": "2026-12-09",
+    "draft": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "The executor writes to tell you a relative left you something. You would rather not accept it. In England and Wales you may be able to refuse an inheritance by disclaiming it, but act before you take a benefit from the gift. Tell the executor that you are considering your options and ask them not to distribute it to you while you get advice. [HMRC: disclaimers](https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm35161) · [The Gazette: how to disclaim an inheritance](https://www.thegazette.co.uk/all-notices/content/101535)"
+      },
+      {
+        "type": "h2",
+        "text": "Refusing a gift does not let you choose the next recipient"
+      },
+      {
+        "type": "p",
+        "text": "A disclaimer is the refusal of the interest. The will or the relevant succession rules determine what happens next. For example, if a will gives you a particular item and names a substitute beneficiary in terms that cover the refusal, the substitute provision may apply. In other cases, the item might fall into the residue, the part of the estate left after debts, costs and other gifts. The executor should check the actual wording, not assume it automatically goes to your children."
+      },
+      {
+        "type": "p",
+        "text": "A deed of variation is a different route and may let beneficiaries who are entitled to inherit redirect all or part of their entitlement. Other parties’ consent may be needed and the tax treatment has separate conditions. For example, the two-year window under [section 142 of the Inheritance Tax Act 1984](https://www.legislation.gov.uk/ukpga/1984/51/section/142) is part of the rules for particular inheritance-tax treatment; it is not a blanket rule that every refusal expires after two years. [The Gazette: deeds of variation](https://www.thegazette.co.uk/all-notices/content/100941)"
+      },
+      {
+        "type": "h2",
+        "text": "Don’t take a payment or use the asset while you decide"
+      },
+      {
+        "type": "p",
+        "text": "Before signing or accepting anything, find out exactly what the gift is and whether anything has already been transferred or used for your benefit. Acceptance can defeat a disclaimer. A person usually cannot refuse only the inconvenient part of one gift and keep the rest. Interests passing by survivorship and cases involving trusts, bankruptcy, means-tested benefits or a beneficiary who cannot give consent need specific advice."
+      },
+      {
+        "type": "p",
+        "text": "If you are the executor, record what the beneficiary has said and avoid redistributing the gift until you know what the will or rules require. If you want another relative to inherit, tell a private client solicitor that is your aim before you take any step. Do not assume a note to the executor reading “give it to my sister” has the same effect as a disclaimer or a valid variation."
+      },
+      {
+        "type": "p",
+        "text": "See [our probate guide](/guides/probate-guide-london/) for the executor’s wider responsibilities. This article is general information for England and Wales and does not determine what happens under a particular will."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative photo: [Pexels](https://www.pexels.com/photo/person-handing-the-papers-to-the-blonde-woman-9052587/)."
+      }
+    ]
+  },
   {
     "slug": "what-happens-to-your-will-if-you-separate-but-do-not-divorce",
     "title": "What Happens to Your Will if You Separate but Don't Divorce?",

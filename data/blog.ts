@@ -20,6 +20,122 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "what-if-your-childrens-guardian-dies-before-you",
+    "title": "What Happens if the Person You’ve Chosen as Your Children’s Guardian Dies?",
+    "metaTitle": "What if the Guardian Named in Your Will Dies?",
+    "metaDescription": "If the guardian named in your will dies before you, check for a substitute and update the appointment. A practical guide for parents in England and Wales.",
+    "category": "Will Writing",
+    "hub": "how-to-write-a-will-in-london",
+    "excerpt": "Check what your will says about a substitute before assuming someone else automatically takes over.",
+    "publishDate": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "featuredImage": "/images/editorial/what-if-your-childrens-guardian-dies-before-you.webp",
+    "featuredImageAlt": "A family sitting together around a table",
+    "editorialPhoto": true,
+    "editorialImageKind": "licensed",
+    "draft": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "You named your sister in your will years ago, and now she has died. It can feel unkind to go straight from grief to paperwork, but this is one clause worth finding. If your chosen guardian dies before you, they cannot take up the appointment. Check whether you named a substitute. A guardian’s partner, sibling or adult child does not take the role simply because they are related to them. This guide covers England and Wales. [Children Act 1989, section 5](https://www.legislation.gov.uk/ukpga/1989/41/section/5) · [Thomson & Bancks: guardianship](https://tbsolicitors.co.uk/individual-services/wills-inheritance-tax-planning/guardianship/)"
+      },
+      {
+        "type": "h2",
+        "text": "Read the fallback before making a new appointment"
+      },
+      {
+        "type": "p",
+        "text": "Find the signed will and any later codicils, then read the whole guardian clause. If it names two people, don’t assume that the second is a backup; they may have been appointed together. If it names a substitute, check the circumstances in which that substitute is meant to act, confirm that they are still willing, and ask a wills adviser to check the wording if it is unclear."
+      },
+      {
+        "type": "p",
+        "text": "For example, if the will expressly names your brother as substitute if your sister dies before you, that is different from naming your sister and her spouse in one sentence. In the second situation, have the clause checked rather than assuming the surviving appointee steps in on the same terms."
+      },
+      {
+        "type": "h2",
+        "text": "Update the document, not just the family WhatsApp"
+      },
+      {
+        "type": "p",
+        "text": "A parent with parental responsibility can make a written guardian appointment in accordance with section 5. If the appointment is in your will, ask whether a formally signed and witnessed codicil or a new will is the clearer route. Do not write a replacement name on the signed original. If there are separate appointments or another parent’s will, take those documents to the review too. [GOV.UK: how to update a will](https://www.gov.uk/make-will/updating-your-will)"
+      },
+      {
+        "type": "p",
+        "text": "The appointment does not normally displace a surviving parent who still has parental responsibility; exceptions apply, including certain child arrangements orders. If no effective appointment exists and a guardian is needed, the court can appoint one in the circumstances set out in section 5. If a guardian already acting for the child has died, or a child’s current care is uncertain, get family-law advice promptly rather than treating this as a routine will amendment."
+      },
+      {
+        "type": "h2",
+        "text": "Make sure the replacement plan works in real life"
+      },
+      {
+        "type": "p",
+        "text": "Ask the person first. Talk through where the child would live, school travel, siblings and who would look after any inheritance. Check that your emergency contact knows who could collect the children that day; that person is not necessarily the legal guardian. Keep the signed document findable and tell your executors where it is."
+      },
+      {
+        "type": "p",
+        "text": "Read [our guide to appointing a guardian](/blog/who-would-look-after-your-children-if-both-parents-died/) for the wider decision. If you want your appointment reviewed, you can [request an introduction to an independent provider](/services/single-will/), who will explain the work and their charges."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative licensed photograph: [Pexels](https://www.pexels.com/photo/a-family-sitting-at-the-table-8188693/)."
+      }
+    ]
+  },
+  {
+    "slug": "leaving-jewellery-and-family-heirlooms-in-your-will",
+    "title": "How to Include Valuable Jewellery and Family Heirlooms in Your Estate Planning",
+    "metaTitle": "Leaving Jewellery and Family Heirlooms in Your Will",
+    "metaDescription": "Make gifts of jewellery, watches and heirlooms easier for your executor to identify, value and pass on in England and Wales.",
+    "category": "Estate Planning",
+    "hub": "how-to-write-a-will-in-london",
+    "excerpt": "The item everyone calls Gran’s ring may not be as obvious to an executor as it is to you.",
+    "publishDate": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "featuredImage": "/images/editorial/leaving-jewellery-and-family-heirlooms-in-your-will.webp",
+    "featuredImageAlt": "An open ring box on a wooden table",
+    "editorialPhoto": true,
+    "editorialImageKind": "licensed",
+    "draft": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "Everyone in the family knows what you mean by “Gran’s ring”. Your executor may be looking at two rings, no receipts and three different versions of the story. If it matters who gets an item, ask for a clear gift in your will and leave practical records that make it easy to identify. A note to the family is useful, but don’t assume an informal list can override the will. This guide covers England and Wales. [Citizens Advice: making a will](https://www.citizensadvice.org.uk/family/death-and-wills/wills/) · [Kingsley Napley: personal possessions and death](https://www.kingsleynapley.co.uk/our-insights/articles/personal-possessions-and-death/)"
+      },
+      {
+        "type": "h2",
+        "text": "Identify the object and the person"
+      },
+      {
+        "type": "p",
+        "text": "List the item’s description, photograph, distinguishing marks or serial number, where it usually lives, and any paperwork that supports ownership or valuation. Tell the adviser who should get it and what you want to happen if that person dies before you. Keep security details and access codes out of the inventory you casually share with relatives. If an object is on loan or someone else owns a share, clarify ownership before promising it in your will."
+      },
+      {
+        "type": "p",
+        "text": "For example, “the gold signet ring with the initials TR and a repaired shank” is easier to distinguish than “my gold ring”. The photograph helps the executor identify it; the properly drafted gift is what directs where it goes. If you later sell or give away that exact item during your lifetime, review the will: a specific gift may fail if you no longer own the item when you die. [Fiona Bruce Solicitors: when a specific gift fails](https://www.fionabruce.co.uk/when-a-gift-in-your-will-fails-understanding-ademption/)"
+      },
+      {
+        "type": "h2",
+        "text": "Keep sentimental value separate from estate value"
+      },
+      {
+        "type": "p",
+        "text": "An insurance replacement figure is not automatically the estate valuation. The executor should follow GOV.UK’s valuation guidance and, where an item is valuable or unusual, consider a professional valuation. If you want one child to have a valuable watch and the others to receive roughly equal value, discuss how that would be worked out rather than leaving the executor to infer your intentions. [GOV.UK: estimating the value of someone’s estate](https://www.gov.uk/valuing-estate-of-someone-who-died/estimate-estate-value)"
+      },
+      {
+        "type": "h2",
+        "text": "Give your executor something they can use"
+      },
+      {
+        "type": "p",
+        "text": "Keep a dated inventory with the photos and valuations, plus a note saying where the signed will is stored. Review the list when items are sold, replaced or given away. If you change who should receive an item named in the will, don’t rely on crossing out a name: ask about a formal update. See the [will storage guide](/blog/where-to-store-your-will-in-london/) and [executor checklist](/tools/executor-checklist/). For help wording a gift or planning fallbacks, you can [request an introduction to an independent provider](/services/single-will/)."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative licensed photograph: [Pexels](https://www.pexels.com/photo/box-with-wedding-rings-on-wooden-table-28059313/)."
+      }
+    ]
+  },
+  {
     "slug": "another-child-after-writing-your-will",
     "title": "What Happens if You Have Another Child After Writing Your Will?",
     "metaTitle": "Had Another Child? When to Update Your Will",
@@ -9292,63 +9408,61 @@ export const blogArticles: BlogArticle[] = [
     ]
   },
   {
-    slug: 'where-to-store-your-will-in-london',
-    hub: 'how-to-write-a-will-in-london',
-    draft: false,
-    title: 'Where to Store Your Will in London Safely',
-    metaTitle: 'Where to Store Your Will Safely in London',
-    metaDescription: 'Where to store your will in London: home, your will writer, a bank, the Probate Service or a solicitor. How to keep the original safe, tell executors where it is, and avoid a lost will.',
-    category: 'Will Writing',
-    publishDate: '2026-06-25',
-    dateModified: '2026-06-25',
-    featuredImage: '/images/estate-planning.png',
-    excerpt: 'A will only works if your executors can find the signed original after you die. This guide explains where to store your will in London, from keeping it at home to lodging it with your will writer, a bank, a solicitor or the official storage service, and how to make sure the right people know where it is.',
-    content: [
-        {"type": "p", "text": "Writing a will is only half the job. The document has to be found, in its original signed form, when the time comes to apply for probate. A will that nobody can locate, or that turns up damaged or marked, can cause exactly the delay and dispute that [making a will in the first place](/guides/how-to-write-a-will-in-london/) was meant to prevent. This guide sets out where to store your will in London, the trade-offs of each option, and the simple steps that make sure your executors can act on it."},
-
-        {"type": "h2", "text": "Why the original document matters"},
-        {"type": "p", "text": "When someone dies, the executors named in the will apply to the Probate Registry for a grant of probate, and they normally have to send in the original will, not a photocopy. If only a copy can be found, the court may presume the original was deliberately destroyed and revoked, which can be hard to disprove. That presumption is why storage is not a minor administrative detail. Keeping the signed original safe, unmarked and findable is part of making the will effective at all."},
-        {"type": "p", "text": "Equally important is that the will is never altered after signing. Removing a staple, adding a paperclip, writing a note in the margin or letting the pages get water damaged can all raise questions about whether the document was tampered with. The safest approach is to leave the executed will exactly as it was when it was witnessed and store it somewhere it will not be handled."},
-
-        {"type": "h2", "text": "Keeping your will at home"},
-        {"type": "p", "text": "Many people simply keep the original at home, in a fireproof document box or a locked drawer with other important papers. This costs nothing and means the will is to hand if you want to review it. The drawbacks are real, though: fire, flood, theft, accidental disposal during a house clearance, or a relative removing a will they dislike. A home-stored will also has to be found by people who may be searching an unfamiliar house under stress."},
-        {"type": "p", "text": "If you do store your will at home, keep it flat, in a sealed and labelled envelope, away from damp, and make sure at least your executors know exactly where it is. Avoid a bank safety deposit box for the original, because the box itself is often sealed on death until probate is granted, creating a circular problem where the will is needed to obtain probate but cannot be reached without it."},
-
-        {"type": "h2", "text": "Storage with a will writer or solicitor"},
-        {"type": "p", "text": "Most professional will writers and solicitors in London offer to store the original for you, often free of charge or for a modest annual fee, and they keep a register so the document can be retrieved by your executors. This protects the will from the everyday risks of home storage and keeps it in professional custody. It is one reason people choosing a [will writing service in London](/blog/how-to-choose-a-will-writing-service-in-london/) ask about storage and retrieval terms up front, alongside the cost of [writing the will itself](/blog/will-writing-costs-in-london/)."},
-        {"type": "p", "text": "Two practical points are worth checking. First, what happens to your will if the firm closes, merges or is sold, since custody can pass to another business and you want to be able to trace it. Second, whether your executors can retrieve the original quickly and without an unexpected charge. A reputable provider will explain both clearly and give you a written note of where the will is held."},
-
-        {"type": "h2", "text": "The official will storage service"},
-        {"type": "p", "text": "England and Wales also has an official storage service run by the Probate Service, part of HM Courts and Tribunals Service, which lets you deposit your original will with the court during your lifetime. The will is kept securely and can be released to you, or after your death to your executors, when needed. There is a fee to deposit a will, and the service is national rather than London-specific, so anyone in the capital can use it. It is a useful, neutral option if you would rather not rely on a firm or on home storage."},
-        {"type": "p", "text": "Whichever route you choose, register the location in any national will register you or your will writer use, so that searchers can confirm a will exists and where it is held. A will that exists but cannot be found can leave an estate to be distributed under the intestacy rules instead, the very outcome the will was meant to override."},
-
-        {"type": "h2", "text": "Telling the right people"},
-        {"type": "p", "text": "Storage only works if your executors can act on it. Tell the people you have named as executors that they hold the role, and tell them where the original will is kept and how to retrieve it. You do not have to show them the contents. A short letter of instruction, kept with your other papers but separate from the will, can record the storage location, any reference number, and contact details for the firm or service holding it."},
-        {"type": "list", "items": [
-            "Keep the original signed will flat, unmarked and in a sealed labelled envelope.",
-            "Choose one secure location: home document box, your will writer or solicitor, or the official storage service.",
-            "Tell your executors the role they hold and exactly where the will is stored.",
-            "Record the location and any reference number in a separate letter of instruction.",
-            "Review the storage arrangement whenever you update the will or change provider."
-        ]},
-
-        {"type": "h2", "text": "Storage and updating your will"},
-        {"type": "p", "text": "Storage and updating go together. When you make a new will it should revoke the old one, and the superseded version should be destroyed so that only the current will can be found. If you store wills with a firm or the court, make sure the old one is withdrawn and the new one lodged, rather than leaving two conflicting documents in different places. Inheritance tax planning is a common reason to revisit a will, since the nil-rate band sits at [£325,000 with 40% charged above it](https://www.gov.uk/inheritance-tax), and the formalities for making and revoking a will are set out by [GOV.UK](https://www.gov.uk/make-will)."},
-        {"type": "p", "text": "We prepare wills for London families and will explain the storage and retrieval options, and make sure your executors know where to find the original. If you are unsure of your options, take advice from a qualified professional rather than risking a lost or invalid will."},
-
-        {"type": "cta", "text": "Ask us about will storage and retrieval"},
-
-        {"type": "h2", "text": "Frequently Asked Questions"},
-        {"type": "h3", "text": "Does the Probate Registry need the original will or a copy?"},
-        {"type": "p", "text": "Executors normally have to send the original signed will to the Probate Registry when they apply for a grant of probate. If only a copy survives, the court may presume the original was destroyed and revoked, which can be difficult and costly to challenge. This is why keeping the signed original safe and findable matters so much, and why a clearly marked, unaltered document is worth more than several photocopies."},
-        {"type": "h3", "text": "Can I keep my will in a bank safety deposit box?"},
-        {"type": "p", "text": "It is usually a poor choice for the original. A deposit box may be sealed on death until probate is granted, but the will inside is exactly what the executors need to obtain that grant, creating a deadlock. If you want professional custody, storage with your will writer or solicitor, or the official storage service, avoids this problem because the will can be released to your executors when required."},
-        {"type": "h3", "text": "How much does the official will storage service cost?"},
-        {"type": "p", "text": "The Probate Service charges a fee to deposit a will with the court for safekeeping during your lifetime. Fees are set nationally and can change, so check the current amount on GOV.UK before depositing. The service is open to anyone in England and Wales, including London residents, and keeps the will until you withdraw it or your executors retrieve it after your death."},
-        {"type": "h3", "text": "What happens if my will writer or solicitor closes down?"},
-        {"type": "p", "text": "Custody of stored wills usually passes to another firm that takes over the practice or its files, but it is worth asking your provider how they would notify you and how a will could be traced. Keeping your own written note of where the will is held, and recording it in a will register, means your executors can still locate the document even if the original firm no longer exists under the same name."},
-        {"type": "h3", "text": "Should my executors read my will before I die?"},
-        {"type": "p", "text": "They do not need to read the contents, but they should know they have been appointed and where the original is stored. Telling your executors in advance avoids a frantic search later and lets them act quickly. A short letter recording the storage location and any reference number, kept separately from the will itself, is usually enough to point them in the right direction."}
+    "slug": "where-to-store-your-will-in-london",
+    "title": "Should You Pay an Annual Fee to Have Your Will Stored?",
+    "metaTitle": "Will Storage Fees: Should You Pay Every Year?",
+    "metaDescription": "Compare annual will storage with HMCTS, solicitor storage and keeping the original at home. Know what to ask before paying.",
+    "category": "Will Writing",
+    "hub": "how-to-write-a-will-in-london",
+    "excerpt": "Pay for safe storage and reliable access if you need them. Don’t pay twice for a service you already have.",
+    "publishDate": "2026-06-25",
+    "dateModified": "2026-12-10",
+    "featuredImage": "/images/editorial/where-to-store-your-will-in-london.webp",
+    "featuredImageAlt": "A person looking through a folder of documents",
+    "editorialPhoto": true,
+    "editorialImageKind": "licensed",
+    "draft": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "You have signed your will, and a separate storage bill arrives. Before adding another direct debit, ask whether the fee covers something you actually need. In England and Wales you do not have to pay an annual fee to keep a will valid. What matters is that the signed original is safe and that your executors can find and obtain it when needed. [MoneyHelper: storing your will](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/storing-your-will-where-others-can-find-it)"
+      },
+      {
+        "type": "h2",
+        "text": "What the fee should buy"
+      },
+      {
+        "type": "p",
+        "text": "Ask where the original is kept, who holds it, and who can retrieve it while you are alive or after your death. Ask whether retrieval, returning the original, replacement storage after a rewrite, notifications or a separate registration entry cost extra. Get the answers in writing and check the terms if you cancel or the provider closes. A searchable register entry can help locate a will, but is not the same as physically storing the signed document. [CMA: questions to ask when buying will-writing services](https://www.gov.uk/government/publications/what-to-consider-when-buying-will-writing-services/what-to-consider-when-buying-will-writing-services)"
+      },
+      {
+        "type": "h2",
+        "text": "Compare it with the alternatives"
+      },
+      {
+        "type": "p",
+        "text": "Start with the adviser who wrote the will: storage may be included or priced separately. If you want official storage, HM Courts and Tribunals Service accepts wills and codicils by post and publishes its fee, forms and retrieval arrangements. Check the current cost and instructions before sending the document. At home, use a dry, secure and accessible place and make sure the relevant executor can find it without guessing a combination. [HMCTS: how to store a will](https://www.gov.uk/government/publications/store-a-will-with-the-probate-service/how-to-store-a-will-with-the-probate-service)"
+      },
+      {
+        "type": "p",
+        "text": "For a simple price comparison, write down what each option costs over five years, including any collection or closure fees. An illustrative £30 annual fee adds up to £150 in five years before extras. That calculation does not tell you which provider is safer or easier for the executor to deal with. A useful next test is: could the executor find, identify and request this exact original if you weren’t there to explain it?"
+      },
+      {
+        "type": "h2",
+        "text": "Before cancelling, get the signed original back"
+      },
+      {
+        "type": "p",
+        "text": "Confirm receipt of the original and any codicils before treating a storage move as complete. Record the new holder, the location and the retrieval reference separately. Tell the executors where it is, without feeling obliged to share the contents. If the provider has closed and you cannot establish who holds the original, see [our guide to finding a will when the provider closes](/blog/will-writing-company-closed-how-to-find-your-will/) and take advice before assuming a photocopy is sufficient."
+      },
+      {
+        "type": "p",
+        "text": "If the will itself needs work, check [what to look for before signing](/blog/what-to-check-before-signing-your-new-will/). You can also [request an introduction to an independent provider](/services/single-will/); ask separately about document fees, storage and retrieval."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative licensed photograph: [Pexels](https://www.pexels.com/photo/person-choosing-document-in-folder-4792285/)."
+      }
     ]
   },
   {
@@ -9671,10 +9785,6 @@ const liveFeaturedImages: Record<string, { src: string; alt: string }> = {
   'avoid-intestacy-london': {
     src: '/images/blog/avoid-intestacy-london.webp',
     alt: 'London resident arranging beneficiaries and family relationships to avoid intestacy',
-  },
-  'where-to-store-your-will-in-london': {
-    src: '/images/blog/where-to-store-your-will-in-london.webp',
-    alt: 'Original will being placed in secure fire-resistant document storage in London',
   },
   'lpa-versus-deputyship-london': {
     src: '/images/blog/lpa-versus-deputyship-london.webp',

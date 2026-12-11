@@ -20,6 +20,104 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "father-refuses-to-discuss-lasting-power-of-attorney",
+    "title": "My Father Refuses to Discuss Lasting Power of Attorney",
+    "metaTitle": "What if Dad Won’t Discuss Power of Attorney?",
+    "metaDescription": "What to say when a parent won’t discuss lasting power of attorney, what a refusal does and doesn’t mean, and when to ask for help.",
+    "category": "Lasting Power of Attorney",
+    "hub": "lasting-power-of-attorney-guide",
+    "excerpt": "How to reopen the conversation without making your parent feel that decisions are being taken away.",
+    "publishDate": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "featuredImage": "/images/editorial/father-refuses-to-discuss-lasting-power-of-attorney.webp",
+    "featuredImageAlt": "An older man and his adult daughter talking over tea at a kitchen table",
+    "editorialPhoto": true,
+    "draft": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "You mention power of attorney over tea and Dad changes the subject. Again. You can offer to explain it, but if he has capacity to decide whether to make a lasting power of attorney (LPA), the decision is his. You cannot make one for him. In England and Wales, needing help with paperwork, or making a choice you disagree with, does not by itself mean he lacks capacity. [Mental Capacity Act 2005, section 1](https://www.legislation.gov.uk/ukpga/2005/9/section/1) · [GOV.UK: lasting power of attorney](https://www.gov.uk/power-of-attorney)"
+      },
+      {
+        "type": "h2",
+        "text": "Find out what he is saying no to"
+      },
+      {
+        "type": "p",
+        "text": "He might think signing hands over his bank account, assume your mum can deal with everything automatically, or simply dislike being cornered. Pick a quiet moment. Try: “If you ever needed help sorting a bill, who would you want to ask? We don’t have to fill anything in.” If he says he’d rather leave it, leave it. Offer to come back to it rather than arranging a family meeting behind his back. [Office of the Public Guardian: starting the conversation](https://publicguardian.blog.gov.uk/2023/12/15/top-tips-on-starting-difficult-conversations-about-lpas/)"
+      },
+      {
+        "type": "h2",
+        "text": "Explain the two decisions separately"
+      },
+      {
+        "type": "p",
+        "text": "With a registered property and financial affairs LPA, Dad can allow an attorney to help while he can still make decisions, subject to the terms of the document. A health and welfare LPA can only be used for a decision he cannot make himself. He chooses who to appoint and can ask an independent adviser to explain the options in private. [Age UK: power of attorney](https://www.ageuk.org.uk/information-advice/money-legal/legal-issues/power-of-attorney/)"
+      },
+      {
+        "type": "h2",
+        "text": "If the worry is that he can no longer decide"
+      },
+      {
+        "type": "p",
+        "text": "A diagnosis alone is not an answer. Capacity is about this particular decision at the time it has to be made. Give him a chance to understand the options and communicate his choice, for example by talking when he is less tired or making sure he can hear properly. If there are real doubts, ask an appropriate clinician or legal adviser how to have his ability to make this decision assessed. If he cannot make an LPA and decisions need to be made, ask about the correct route for the specific issue; the Court of Protection can make a one-off decision or appoint a deputy in appropriate circumstances. [NHS: Mental Capacity Act](https://www.nhs.uk/social-care-and-support/making-decisions-for-someone-else/mental-capacity-act/) · [GOV.UK: deputies and other options](https://www.gov.uk/become-deputy)"
+      },
+      {
+        "type": "p",
+        "text": "If Dad wants to think it over, the [LPA services page](/services/lasting-power-of-attorney/) explains the two types and how to request an introduction. He can speak to the independent provider himself and decide whether he wants to go ahead."
+      }
+    ]
+  },
+  {
+    "slug": "should-you-explain-leaving-someone-out-of-your-will",
+    "title": "Should You Explain Your Reasons for Leaving Someone Out of Your Will?",
+    "metaTitle": "Should You Explain Leaving Someone Out of Your Will?",
+    "metaDescription": "When to record your reasons for excluding someone from a will, what to ask a solicitor, and why a letter can’t prevent a claim.",
+    "category": "Will Writing",
+    "hub": "how-to-write-a-will-in-london",
+    "excerpt": "Decide what needs recording, what can stay private, and what a separate note can and cannot do.",
+    "publishDate": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "featuredImage": "/images/editorial/should-you-explain-leaving-someone-out-of-your-will.webp",
+    "featuredImageAlt": "A woman closing a notebook beside a window",
+    "editorialPhoto": true,
+    "draft": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "You’ve decided not to leave someone an inheritance. The temptation is to put the whole story in the will so nobody can say you didn’t think about it. Before you do, ask a solicitor whether a separate, factual note would be more appropriate. A note can help explain the decision. It does not change the gifts in the will or stop someone who is eligible from applying to court. This guide covers England and Wales. [Jordan’s Solicitors: excluding someone from a will](https://www.jordanssolicitors.co.uk/insights/wills-trusts-and-probate/can-i-exclude-someone-from-my-will)"
+      },
+      {
+        "type": "h2",
+        "text": "What is worth recording?"
+      },
+      {
+        "type": "p",
+        "text": "Give your solicitor the full picture, including anything that cuts against your account. For example, if you are leaving more to a child who needs ongoing support, tell the solicitor what support is needed and what provision you intend to make. If you no longer speak to another child, say what you know and what you don’t. Keep dates and facts separate from assumptions. Ask whether the solicitor should record your instructions on file or help you write a separate note, and where it should be kept."
+      },
+      {
+        "type": "h2",
+        "text": "Don’t treat a separate note as a promise of secrecy"
+      },
+      {
+        "type": "p",
+        "text": "A will normally becomes public once probate is granted. Keeping your reasons in a separate note keeps them out of the will itself, but don’t assume the note can never be disclosed in a dispute. Ask your solicitor who may see it and whether mentioning sensitive details is necessary. Keep any instructions that actually distribute your estate in the properly drafted will, not in a note to your next of kin. [GOV.UK: searching probate records](https://www.gov.uk/search-will-probate) · [UK Supreme Court: Ilott v The Blue Cross and others](https://www.supremecourt.uk/cases/uksc-2015-0203)"
+      },
+      {
+        "type": "h2",
+        "text": "What a letter cannot do"
+      },
+      {
+        "type": "p",
+        "text": "The Inheritance (Provision for Family and Dependants) Act 1975 allows certain people, including a child of the deceased, to ask the court for reasonable financial provision if the statutory conditions apply. Being eligible to apply does not mean a person will succeed. The court looks at the circumstances and statutory factors. A note may help explain your thinking, but it cannot determine the outcome. [1975 Act: eligible applicants](https://www.legislation.gov.uk/ukpga/1975/63/section/1) · [1975 Act: factors the court considers](https://www.legislation.gov.uk/ukpga/1975/63/section/3)"
+      },
+      {
+        "type": "p",
+        "text": "If the person relies on you financially, lives in property you own or is likely to challenge the arrangements, speak to a private-client solicitor before signing. For the basic process, see [how to update a will](/guides/updating-your-will/). Will Writing Services London can [introduce you to an independent provider](/services/single-will/); check who will handle the work and what it will cost."
+      }
+    ]
+  },
+  {
     "slug": "what-if-your-childrens-guardian-dies-before-you",
     "title": "What Happens if the Person You’ve Chosen as Your Children’s Guardian Dies?",
     "metaTitle": "What if the Guardian Named in Your Will Dies?",
@@ -4613,404 +4711,60 @@ export const blogArticles: BlogArticle[] = [
     ]
   },
   {
-    slug: 'updating-or-changing-your-will-in-london-when-and-how',
-    hub: 'updating-your-will',
-    draft: false,
-    title: 'Life Events That Mean You Should Update Your Will',
-    metaTitle: 'Life Events That Should Trigger a Will Review',
-    metaDescription: 'Marriage, divorce, a new child or buying a home can leave a will out of date or even invalid. The life events that should trigger a review for London families.',
-    category: 'Will Writing',
-    publishDate: '2026-01-15',
-    featuredImage: '/images/estate-planning.png',
-    excerpt: 'Marriage, divorce, a new child or a property purchase can all leave a will out of date, or even revoke it entirely. These are the life events that should prompt a review.',
-    content: [
-        {
-            "type": "h2",
-            "text": "Understanding Wills in London"
-        },
-        {"type": "external-link", "href": "https://www.ageuk.org.uk/information-advice/money-legal/legal-issues/making-a-will/", "linkText": "Age UK: Making a will", "text": "Age UK provides practical guidance on reviewing and updating wills at different life stages."},
-        {
-            "type": "p",
-            "text": "In London, wills are governed by the Wills Act 1837, requiring testators to be 18+, of sound mind, and follow strict formalities including two independent witnesses. This law ensures will validity across England and Wales. London residents must meet these rules for their estate planning to hold up in court."
-        },
-        {
-            "type": "p",
-            "text": "The Principal Registry of the Family Division in London handles probate for most cases. This central office processes estate distribution and inheritance matters efficiently. For complex estates, seek STEP accredited solicitors who specialise in probate solicitor services."
-        },
-        {
-            "type": "p",
-            "text": "Life events often trigger the need to update your will in London, such as marriage, divorce, or birth of a child. A codicil to a will can make minor changes without drafting a new document. Always store your original will safely, perhaps at a will storage London facility or with a solicitor."
-        },
-        {
-            "type": "p",
-            "text": "Common issues include beneficiary changes after death of a named person or executor replacement. Consulting a London will lawyer prevents will disputes and ensures compliance with inheritance tax rules. Regular will reviews protect your family's future."
-        },
-        {
-            "type": "h3",
-            "text": "Legal Framework Under English Law"
-        },
-        {
-            "type": "p",
-            "text": "The Wills Act 1837 mandates that every will must be in writing, signed by the testator in the presence of two witnesses who also sign. These five formal requirements safeguard against fraud. Failure to comply can invalidate the entire document."
-        },
-        {
-            "type": "p",
-            "text": "Key rules include: the testator must be 18 years or older, have sound mind per the Banks v Goodfellow test, provide a clear signature, and use two independent witnesses. For example, in Marley v Rawlings [2014] UKSC 2, a witnessing error nullified the will despite good intentions. This case highlights the need for precise will execution formalities."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Written document to record intentions clearly.",
-                "Testator aged 18 or over with mental capacity.",
-                "Signature in presence of two witnesses needed.",
-                "Witnesses must be independent and sign simultaneously.",
-                "Date the will to establish its priority over prior versions."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "The golden rule applies to elderly testators, requiring medical evidence of capacity like a GP letter. This prevents undue influence claims or challenges to testamentary capacity. Professional advice from a solicitor consultation ensures your legal will change meets all standards."
-        },
-        {
-            "type": "h2",
-            "text": "When to Update Your Will"
-        },
-        {
-            "type": "p",
-            "text": "Review your will every 3-5 years or immediately after major life events, as wills can become outdated quickly. Life changes often require a will update to ensure your wishes are followed. In London, seek a probate solicitor for prompt changes."
-        },
-        {
-            "type": "p",
-            "text": "Common triggers include marriage, which auto-revokes prior wills under English law. Divorce makes spouse provisions fail, needing revision. The birth of a child calls for updates within six months to appoint guardians."
-        },
-        {
-            "type": "p",
-            "text": "Other reasons involve the death of a beneficiary or executor, prompting executor replacement. Significant asset changes over £50,000 or moving abroad also demand action. Use a will review checklist regularly."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Has a beneficiary died?",
-                "Have asset values changed by 25% or more?",
-                "Are there new dependents or family changes?"
-            ]
-        },
-        {
-            "type": "h3",
-            "text": "Major Life Events Triggering Changes"
-        },
-        {
-            "type": "p",
-            "text": "Marriage automatically revokes a prior will under English law unless expressly stated otherwise, requiring immediate update. Section 18 of the Wills Act 1837 confirms this effect. A new will in London prevents unintended intestacy rules."
-        },
-        {
-            "type": "p",
-            "text": "Divorce under section 18A causes spouse gifts to fail, but outdated wills may still direct assets to ex-spouses. For example, in Re Everall [2021], a divorced spouse inherited due to no update. Add a divorce will impact clause promptly."
-        },
-        {
-            "type": "p",
-            "text": "The birth of a child needs a guardian appointment and trust amendments. Beneficiary death activates the residuary clause, so name alternates. Follow this 30-day action plan: consult a solicitor day 1, draft changes by day 10, sign with two witnesses by day 25."
-        },
-        {
-            "type": "p",
-            "text": "Post-event, store the updated will securely in a will storage London facility. This avoids probate delay and disputes. London will lawyers offer quick consultations for these triggers."
-        },
-        {
-            "type": "h3",
-            "text": "Changes in Assets or Circumstances"
-        },
-        {
-            "type": "p",
-            "text": "Property value increases over £100,000 or inheritance tax threshold changes necessitate will review. The nil-rate band stands at £325,000 per person, frozen until 2028. Review for tax efficient will planning."
-        },
-        {
-            "type": "p",
-            "text": "Key triggers include property value up 25%, new business interests over £50,000, and pension nominations. Digital assets, like cryptocurrency holdings, require specific clauses amid growing UK markets. Update for asset reallocation."
-        },
-        {
-            "type": "list",
-            "items": [
-                "New business interests exceeding £50,000 value.",
-                "Changes to IHT nil-rate band or thresholds.",
-                "Pension nominations and digital assets.",
-                "Property ownership changes or inheritance.",
-                "Charity legacy changes or new priorities."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "For a married couple with a £1m estate, direct descendants clauses can optimise inheritance tax through spousal exemptions. HMRC guidance highlights such strategies. Engage a London will lawyer to amend via codicil or new will."
-        },
-        {
-            "type": "h2",
-            "text": "Reasons for Changing Your Will"
-        },
-        {
-            "type": "p",
-            "text": "Common reasons include replacing deceased executors and updating beneficiaries after family changes. Life events often trigger the need to update your will in London. Consulting a probate solicitor ensures smooth estate planning."
-        },
-        {
-            "type": "p",
-            "text": "Family changes, such as the arrival of new grandchildren, require beneficiary changes to reflect current relationships. This prevents unintended estate distribution under intestacy rules. Experts recommend reviewing your will after births or adoptions."
-        },
-        {
-            "type": "p",
-            "text": "If your executor becomes unavailable, name two or three alternates, such as siblings or a professional solicitor. For example, replace a sole executor with two siblings plus a solicitor. This avoids probate delays and ensures reliable executor replacement."
-        },
-        {
-            "type": "p",
-            "text": "Charity bequests may need adjustment to support causes like animal welfare. Many update legacies to organisations such as the RSPCA. Pet provisions, including pet trusts, protect beloved animals after your passing."
-        },
-        {
-            "type": "p",
-            "text": "A will revision process via codicil or new will in London keeps documents current. Regular checks with a London will lawyer help with inheritance updates. This minimises risks of will disputes."
-        },
-        {
-            "type": "h3",
-            "text": "Marriage, Divorce, or Civil Partnership"
-        },
-        {
-            "type": "p",
-            "text": "Under s.18 Wills Act 1837, marriage revokes all prior wills unless made in contemplation of marriage. This affects many couples planning their estate planning. Prompt action prevents unintended revoke testament."
-        },
-        {
-            "type": "p",
-            "text": "Divorce impacts spouse gifts and executor roles under s.18A, causing them to fail. Your ex-spouse does not automatically inherit, but old wills can lead to issues. Update within three months of the status change for clarity."
-        },
-        {
-            "type": "p",
-            "text": "Civil partnerships follow similar rules to marriage regarding revocation. Mirror wills for couples offer symmetry but remain revocable. They help align inheritance tax planning without binding commitments."
-        },
-        {
-            "type": "p",
-            "text": "In one case, Re James [2006], an ex-spouse inherited after divorce due to an outdated will. This highlights the need for legal will changes. Seek solicitor consultation to amend via codicil or new will."
-        },
-        {
-            "type": "h2",
-            "text": "Methods to Update Your Will"
-        },
-        {
-            "type": "p",
-            "text": "Choose between codicils for minor changes or new wills for major revisions based on amendment complexity and legal risks. A codicil works well for simple updates like a beneficiary change or executor replacement. In contrast, a new will suits extensive revisions such as asset reallocation or trust amendments."
-        },
-        {
-            "type": "p",
-            "text": "Codicils cost around £100-£250 and attach to your original will, making them cheaper for limited tweaks. A complete new will in London ranges from £300-£800 and fully revokes prior versions, ensuring clarity. Experts recommend limiting codicils to a maximum of three to avoid confusion during probate."
-        },
-        {
-            "type": "p",
-            "text": "Research suggests codicils can lead to interpretation disputes, so assess your needs carefully. For instance, if you face a property ownership change or divorce will impact, a new will prevents issues. Use this decision tree: minor change affecting fewer than three clauses? Opt for a codicil. Otherwise, draft a new will."
-        },
-        {
-            "type": "p",
-            "text": "Consult a probate solicitor in London for your will revision process. They help with will validity and witnessing requirements. This approach minimises risks like probate delay or disputes over estate distribution."
-        },
-        {
-            "type": "h3",
-            "text": "Codicils and Supplemental Documents"
-        },
-        {
-            "type": "p",
-            "text": "Codicils amend existing wills for simple changes like beneficiary updates but must follow identical witnessing formalities. They reference your original will and handle one purpose per document. This keeps your estate planning organised without a full rewrite."
-        },
-        {
-            "type": "p",
-            "text": "Follow these steps to create a codicil will: first, identify the exact change, such as an executor replacement. Next, note the date of your original will. Limit each codicil to a single purpose to maintain clarity."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Identify the change, e.g., appoint John Smith of 123 High St as executor in place of deceased Peter Jones.",
-                "Reference the original will's date and details.",
-                "Write the amendment clearly, using a template clause like: 'I appoint John Smith of 123 High St, executor in place of deceased Peter Jones.'",
-                "Sign in front of the same two independent witnesses required for the original.",
-                "Store the codicil with your original will in a safe place, such as a will storage London facility."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Warning: more than two codicils increases risks, so make a new will instead. Seek professional advice from a London will lawyer to ensure signing codicil complies with the Wills Act 1837. This avoids will dispute avoidance issues like ambiguous terms."
-        },
-        {
-            "type": "h2",
-            "text": "How to Make a New Will"
-        },
-        {
-            "type": "p",
-            "text": "Creating a new will revokes all prior versions and requires professional drafting for estates over £150,000 to minimise disputes. This process ensures your estate planning reflects current wishes, such as beneficiary changes after divorce or the birth of a child. Professional wills help avoid will disputes and probate delays."
-        },
-        {
-            "type": "p",
-            "text": "The process starts with an initial consultation lasting 30-60 minutes. Discuss your assets, family situation, and instructions with a London will lawyer. This sets the foundation for a valid legal will change."
-        },
-        {
-            "type": "p",
-            "text": "Next, gather details on assets and instructions. Your solicitor drafts the will, which you review within about 7 days. Make adjustments for items like digital assets or funeral wishes."
-        },
-        {
-            "type": "p",
-            "text": "Execution involves a formal ceremony with signing and witnesses. Store the original safely. Executors then handle duties like HMRC forms and probate applications."
-        },
-        {
-            "type": "p",
-            "text": "Here is an executor's duties checklist:"
-        },
-        {
-            "type": "list",
-            "items": [
-                "Register the death and obtain medical certificate.",
-                "Arrange funeral per will instructions.",
-                "Complete inheritance tax forms (IHT400 if needed).",
-                "Apply for probate at the probate registry.",
-                "Distribute estate to beneficiaries."
-            ]
-        },
-        {
-            "type": "h3",
-            "text": "Finding a London Solicitor"
-        },
-        {
-            "type": "p",
-            "text": "Search Law Society Find a Solicitor for STEP-accredited professionals in EC1/WC2 postcodes, ensuring professional indemnity insurance. These specialists offer will drafting services tailored to London clients. Many provide free initial consultations."
-        },
-        {
-            "type": "p",
-            "text": "Verification steps include checking the SRA number, reading client testimonials, and confirming will writing membership. Look for experience in probate solicitor roles and estate distribution. This reduces risks like will validity issues."
-        },
-        {
-            "type": "p",
-            "text": "Compare firms using this table for update will London options:"
-        },
-        {
-            "type": "p",
-            "text": "Choose based on needs like emergency will change or fixed fees. Firms with free will clinics suit simple inheritance updates."
-        },
-        {
-            "type": "h3",
-            "text": "Drafting and Execution Requirements"
-        },
-        {
-            "type": "p",
-            "text": "Execution requires the testator to sign in the presence of two independent witnesses, who then sign immediately. This follows the section 9 Wills Act 1837 formalities for will validity. Avoid errors like witnesses as beneficiaries, which voids gifts."
-        },
-        {
-            "type": "p",
-            "text": "Follow these numbered execution steps:"
-        },
-        {
-            "type": "list",
-            "items": [
-                "Solicitor reads will aloud to testator.",
-                "Testator confirms understanding and capacity.",
-                "Testator signs in witness presence (video OK for remote).",
-                "Two witnesses sign immediately after.",
-                "Date the will prominently."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "For the signing appointment, use this 6-point checklist: confirm both witnesses are over 18 and independent, gather everyone in the same room, check identities, watch the testator sign, have both witnesses sign the same document straight away, and store the original safely. This suits hospital will execution or home visits."
-        },
-        {
-            "type": "p",
-            "text": "Store the original in a solicitor safe or Certainty National Will Register for will storage London. A new will revokes old via express clause. Use codicils sparingly for minor will revisions, attaching to the original."
-        },
-        {
-            "type": "h2",
-            "text": "Costs and Practical Considerations"
-        },
-        {
-            "type": "p",
-            "text": "Will updates cost £100-£800 depending on complexity, with DIY options risky for estates over £50,000. Changing your will in London involves weighing upfront fees against long-term savings. Professional services often prove more cost-effective by avoiding disputes."
-        },
-        {
-            "type": "p",
-            "text": "A codicil will for simple changes like a beneficiary change starts low but rises with solicitor input. Online platforms offer quick will revision processes, while local probate solicitors provide tailored advice. Hidden costs, such as probate delays from invalid documents, can add months and stress."
-        },
-        {
-            "type": "p",
-            "text": "Consider events like divorce will impact or birth of a child that trigger updates. Free options exist through Free Wills Month in March or October at participating London clinics. These events allow basic inheritance updates without charge, ideal for straightforward needs."
-        },
-        {
-            "type": "p",
-            "text": "DIY saves initially but risks probate delays and dispute fees. Experts recommend solicitors for estates with property or business interests to ensure tax efficient wills."
-        },
-        {
-            "type": "h3",
-            "text": "DIY vs Professional Services"
-        },
-        {
-            "type": "p",
-            "text": "DIY wills using stationery store kits often fail will validity tests due to improper witnessing requirements. These kits lack personalised guidance on revoking previous wills or adding clauses. Many end up contested in London's Principal Registry."
-        },
-        {
-            "type": "p",
-            "text": "Professional services from SRA regulated solicitors include tax planning and estate distribution advice. They handle complexities like trust amendments or digital assets inclusion. Costs range from £250-£800 but reduce risks of undue influence claims."
-        },
-        {
-            "type": "list",
-            "items": [
-                "DIY risks: Holographic wills invalid without witnesses, ambiguity leads to court battles.",
-                "Professional benefits: Compliant with Wills Act 1837, includes sound mind checks.",
-                "Recommendation: For estates over £100k, solicitor mandatory to avoid intestacy rules."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "A case shows a £2m estate contested over DIY ambiguity in residuary estate terms, costing heirs dearly. Seek a London will lawyer for executor replacement or guardian appointments. This ensures smooth probate and family protection."
-        },
-        {
-            "type": "h2",
-            "text": "Frequently Asked Questions"
-        },
-        {
-            "type": "h3",
-            "text": "Updating or Changing Your Will in London – When and How: What situations require Updating or Changing Your Will in London?"
-        },
-        {
-            "type": "p",
-            "text": "Updating or Changing Your Will in London – When and How is essential after major life events like marriage, divorce, the birth of children, significant asset changes, or the death of a beneficiary. These events can alter your intentions, ensuring your estate is distributed as per your current wishes under London law."
-        },
-        {
-            "type": "h3",
-            "text": "Updating or Changing Your Will in London – When and How: Do I need a solicitor for Updating or Changing Your Will in London?"
-        },
-        {
-            "type": "p",
-            "text": "Whilst you can technically update your will yourself, it is highly recommended to use a solicitor experienced in Updating or Changing Your Will in London – When and How. They ensure compliance with UK laws, avoid errors, and make the will legally binding to prevent future disputes."
-        },
-        {
-            "type": "h3",
-            "text": "Updating or Changing Your Will in London – When and How: How do I go about Updating or Changing Your Will in London?"
-        },
-        {
-            "type": "p",
-            "text": "To update your will, contact a London solicitor who will review your current will, discuss changes, draft a codicil or new will, and arrange witnessing. For Updating or Changing Your Will in London – When and How, always destroy old versions to avoid confusion."
-        },
-        {
-            "type": "h3",
-            "text": "Updating or Changing Your Will in London – When and How: What's the difference between a codicil and a new will when Updating or Changing Your Will in London?"
-        },
-        {
-            "type": "p",
-            "text": "A codicil is a simple amendment for minor changes when Updating or Changing Your Will in London – When and How, whilst a new will replaces the old one entirely for major revisions. Solicitors in London advise based on the extent of changes to ensure validity."
-        },
-        {
-            "type": "h3",
-            "text": "Updating or Changing Your Will in London – When and How: How much does it cost to update my will in London?"
-        },
-        {
-            "type": "p",
-            "text": "Costs for Updating or Changing Your Will in London – When and How vary: a codicil might cost £50-£200, whilst a new will ranges from £150-£500 depending on complexity. London solicitors often offer fixed fees; shop around for transparent pricing."
-        },
-        {
-            "type": "h3",
-            "text": "Updating or Changing Your Will in London – When and How: How often should I consider Updating or Changing Your Will in London?"
-        },
-        {
-            "type": "p",
-            "text": "Review your will every 3-5 years or after life events for Updating or Changing Your Will in London – When and How. Regular checks ensure it reflects current circumstances, tax laws, and family dynamics specific to London probate processes."
-        }
+    "slug": "updating-or-changing-your-will-in-london-when-and-how",
+    "title": "Can You Change Your Will Without Paying to Rewrite the Whole Thing?",
+    "metaTitle": "Can You Change a Will Without Rewriting It?",
+    "metaDescription": "When a codicil may be enough, when a new will is clearer, and what to ask for before you pay for either in England and Wales.",
+    "category": "Will Writing",
+    "hub": "updating-your-will",
+    "excerpt": "A small change can sometimes be made with a codicil. Here’s how to decide what to ask for.",
+    "publishDate": "2026-01-15",
+    "dateModified": "2026-12-11",
+    "featuredImage": "/images/editorial/updating-or-changing-your-will-in-london-when-and-how.webp",
+    "featuredImageAlt": "A hand opening a document folder beside a cup of tea and a pen",
+    "editorialPhoto": true,
+    "draft": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "You want to replace one executor or change a single cash gift. Do you really have to pay for an entire new will? Not necessarily. In England and Wales, a codicil is a separate document that changes an existing will without replacing it. It has to be signed and witnessed in the same way as a will. Do not cross out the old wording or write a replacement in the margin. [GOV.UK: updating your will](https://www.gov.uk/make-will/updating-your-will) · [Wills Act 1837, section 9](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9)"
+      },
+      {
+        "type": "h2",
+        "text": "When one small change really is one small change"
+      },
+      {
+        "type": "p",
+        "text": "Suppose your cousin is named as executor and no longer wants the role. If the gifts still say exactly what you intended, a provider might be able to change the appointment with a codicil. Show them the whole will and any earlier codicils. The same name may appear elsewhere or may have been appointed as trustee as well. Ask what the amendment changes and what it leaves alone. [Citizens Advice: making or changing a will](https://www.citizensadvice.org.uk/family/death-and-wills/wills/)"
+      },
+      {
+        "type": "h2",
+        "text": "When to get a price for a fresh will instead"
+      },
+      {
+        "type": "p",
+        "text": "Ask for both options if the change affects several gifts, children from different relationships or who should inherit if someone dies before you. A fresh document may also be clearer if you already have several amendments. If you have a separate will covering overseas assets, tell the provider before anyone drafts a clause revoking earlier wills. Do not assume a new English will can safely cancel everything else. [MoneyHelper: when to update your will](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/changing-your-will)"
+      },
+      {
+        "type": "h2",
+        "text": "When a life change calls for more than an edit"
+      },
+      {
+        "type": "p",
+        "text": "Check the whole plan after a marriage, separation, divorce, birth or move. Marriage will usually revoke an earlier will unless an exception applies, such as a will made in contemplation of that particular marriage. A new child, a move or a separation is a reason to check the terms, not to assume that the will has revoked itself. See [what marriage can do to an existing will](/blog/why-getting-married-should-prompt-you-to-check-your-will/)."
+      },
+      {
+        "type": "h2",
+        "text": "Ask what the quote actually includes"
+      },
+      {
+        "type": "p",
+        "text": "Send the provider a short description of the change and ask for the cost of reviewing the existing documents, drafting the amendment or replacement, explaining signing and witnessing, and dealing with any storage. Ask them to confirm which route they recommend and why before you pay. A smaller document does not always mean a smaller overall bill."
+      },
+      {
+        "type": "p",
+        "text": "If a codicil is the right option, keep the signed documents together and let your executors know where to find the originals. If you need help deciding what to change, start with the [will review guide](/guides/updating-your-will/) or [request an introduction to an independent provider](/services/single-will/) who can give you a quote."
+      }
     ]
   },
   {
@@ -9737,10 +9491,6 @@ const liveFeaturedImages: Record<string, { src: string; alt: string }> = {
   'mirror-wills-and-joint-wills-for-couples-in-london': {
     src: '/images/blog/mirror-wills-and-joint-wills-for-couples-in-london.webp',
     alt: 'London couple signing separate mirror will documents with an independent witness',
-  },
-  'updating-or-changing-your-will-in-london-when-and-how': {
-    src: '/images/blog/updating-or-changing-your-will-in-london-when-and-how.webp',
-    alt: 'New parents updating guardianship provisions in their wills at home',
   },
   'lasting-power-of-attorney-and-will-writing-services-in-london': {
     src: '/images/blog/lasting-power-of-attorney-and-will-writing-services-in-london.webp',

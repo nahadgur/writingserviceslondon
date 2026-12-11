@@ -145,8 +145,8 @@ export const pageSeo: Record<string, { title: string; description: string }> = {
     "description": "Compare mirror wills and joint wills for London couples. Learn how they differ, what happens after a death and what to consider for a blended family."
   },
   "/blog/updating-or-changing-your-will-in-london-when-and-how/": {
-    "title": "Updating Your Will in London – When and How",
-    "description": "Marriage, divorce, a new child or buying a home can change what your will needs to do. Learn when London families should review and update their wishes."
+    "title": "Can You Change a Will Without Rewriting It?",
+    "description": "When a codicil may be enough, when a new will is clearer, and what to ask for before you pay for either in England and Wales."
   },
   "/blog/lasting-power-of-attorney-and-will-writing-services-in-london/": {
     "title": "Wills and LPAs in London – Why Plan Both Together?",

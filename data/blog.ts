@@ -1523,7 +1523,7 @@ export const blogArticles: BlogArticle[] = [
         },
         {
             "type": "p",
-            "text": "65% of contested wills fail due to improper witnessing; always use two independent witnesses present simultaneously. This error often leads to will disputes and costly contentious probate in London courts. Families risk intestacy rules taking over under UK inheritance laws."
+            "text": "For a will in England and Wales, sign or acknowledge your signature with both witnesses present together. Each witness must then sign or acknowledge their signature in your presence; the witnesses do not have to sign at the same time as each other. Follow the [government’s signing and witnessing guide](https://www.gov.uk/make-will/make-sure-your-will-is-legal)."
         },
         {
             "type": "p",
@@ -2665,7 +2665,7 @@ export const blogArticles: BlogArticle[] = [
         },
         {
             "type": "p",
-            "text": "The Wills Act 1837 mandates testator over 18, sound mind, voluntary intent, plus two independent witnesses present simultaneously for signature. These rules ensure your last will and testament holds up in court. Home visit will writing services in London help meet these standards during a convenient in-home will service."
+            "text": "Signing at home does not change the rules. In England and Wales, both witnesses must be present together when you sign or acknowledge your signature. Each witness signs or acknowledges their signature in your presence, though they need not sign together. Ask your independent provider who will be present and what they will supervise. See [section 9 of the Wills Act 1837](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9)."
         },
         {
             "type": "p",
@@ -4447,7 +4447,7 @@ export const blogArticles: BlogArticle[] = [
         {
             "type": "list",
             "items": [
-                "Simultaneous death: Wills Act 1837 presumes the elder dies first, affecting survivorship clauses.",
+                "Uncertain order of death: for property entitlement in England and Wales, [section 184 of the Law of Property Act 1925](https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/184) generally treats the younger person as surviving the older one if the order is unknown, subject to a court order. The wording of the wills, intestacy and tax rules can affect the outcome.",
                 "Remarriage risks: Mirror wills adapt easily; joint wills complicate new spouses' claims on residuary estates.",
                 "Family provision claims: Dependants challenge under Inheritance (Provision for Family and Dependants) Act 1975, higher risk in joint setups."
             ]

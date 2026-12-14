@@ -4298,416 +4298,92 @@ export const blogArticles: BlogArticle[] = [
     ]
   },
   {
-    slug: 'mirror-wills-and-joint-wills-for-couples-in-london',
-    hub: 'mirror-wills-guide',
-    draft: false,
-    title: 'Should London Couples Choose Mirror or Joint Wills?',
-    metaTitle: 'Mirror vs Joint Wills for London Couples',
-    metaDescription: 'Mirror wills and joint wills are not the same thing. How London couples can decide between them, the hidden risks of joint wills, and when each option fits.',
-    category: 'Will Writing',
-    publishDate: '2026-01-15',
-    featuredImage: '/images/mirror-wills.png',
-    excerpt: 'Mirror wills and joint wills are easily confused. Here is how London couples can decide which suits them, and why most specialists steer couples away from a joint will.',
-    content: [
-        {
-            "type": "h2",
-            "text": "What Are Mirror Wills?"
-        },
-        {"type": "external-link", "href": "https://www.gov.uk/make-will", "linkText": "GOV.UK: Making a will", "text": "GOV.UK sets out the legal requirements that apply to each partner's will individually."},
-        {
-            "type": "p",
-            "text": "Mirror wills are identical or 'mirrored' legal documents created by couples, typically spouses or civil partners, where each partner names the other as primary beneficiary and appoints the same executors, ensuring symmetrical estate distribution upon first death. They support simultaneous estate planning for married couples and civil partners in London. This approach reflects mutual testamentary intentions without binding the survivors."
-        },
-        {
-            "type": "p",
-            "text": "Unlike joint wills, which form a single document that becomes irrevocable after the first death, mirror wills remain separate. Each partner retains control over their own will. This distinction allows flexibility for changes like remarriage or divorce provisions."
-        },
-        {
-            "type": "p",
-            "text": "For example, John and Mary, a London couple, created mirror wills leaving everything to each other, then equally to their two children. Their setup protects residential property and investments under English law. It avoids intestacy rules for cohabiting couples or same-sex couples."
-        },
-        {
-            "type": "p",
-            "text": "London solicitors often recommend mirror wills for blended families or young families with minors. They include guardianship clauses and survivorship clauses. Professional advice ensures compliance with the Wills Act 1837 for legal validity."
-        },
-        {
-            "type": "h3",
-            "text": "Key Features for Couples"
-        },
-        {
-            "type": "p",
-            "text": "Couples benefit from specific features in mirror wills. These elements ensure smooth inheritance for spouses and partners. Consider a London couple with £800k property and £200k investments."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Mutual beneficiaries: Each partner inherits everything from the other first, then to children or trusts for minors.",
-                "Identical executors and guardians: Same individuals handle probate and care for children.",
-                "Separate documents: Allowing individual revocation without affecting the partner's will.",
-                "Survivorship clauses: Often a 28-day period to confirm simultaneous death scenarios.",
-                "Separate witnessing: Each will needs two witnesses at a signing ceremony for legal validity."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "These features support tax-efficient planning like spouse exemption and nil-rate band transfers. Executors manage assets from real estate to digital assets. Revocation clauses protect against remarriage risks."
-        },
-        {
-            "type": "p",
-            "text": "In practice, the couple stores wills in safe custody with solicitors. This prevents disputes in contentious probate. Periodic reviews keep them updated for life changes."
-        },
-        {
-            "type": "h3",
-            "text": "Benefits in London Context"
-        },
-        {
-            "type": "p",
-            "text": "London couples gain key advantages from mirror wills in estate planning. They maximise IHT spouse exemption and transferable nil-rate bands. This protects wealth for high-net-worth individuals."
-        },
-        {
-            "type": "p",
-            "text": "Property transfer efficiency saves on Stamp Duty for average London homes. Simultaneous drafting cuts time during will writing. It suits elderly couples or those with buy-to-let assets."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend mirror wills for LGBTQ+ couples and ethnic minorities facing complex estates. They include funeral wishes, lasting power of attorney links, and pet trusts. This covers pensions, ISAs, and business interests comprehensively."
-        },
-        {
-            "type": "p",
-            "text": "For blended families, discretionary trusts prevent family provision claims. Virtual consultations with London solicitors cover the instructions, though the will itself is signed in person. Overall, mirror wills offer practical end-of-life planning under UK law."
-        },
-        {
-            "type": "h2",
-            "text": "What Are Joint Wills?"
-        },
-        {
-            "type": "p",
-            "text": "Joint wills combine both partners' testamentary intentions into one legal document, executed once by both parties, typically used by couples wanting unbreakable mutual arrangements. Under the Wills Act 1837 s.18, this single instrument holds legal validity for multiple testators in England and Wales. London couples might choose this for estate planning with shared assets like residential property or investments."
-        },
-        {
-            "type": "p",
-            "text": "Unlike mirror wills, which create two separate but identical documents for spouses or civil partners, joint wills bind the survivor to the original terms. This makes them rare in modern will writing practice due to their inflexibility after one partner's death. For example, an elderly couple might use a joint will to make an unbreakable commitment to a charity, leaving their London flat and savings undivided."
-        },
-        {
-            "type": "p",
-            "text": "Revoking a joint will often requires mutual consent or court approval, raising risks of will disputes in blended families or after remarriage. Cohabiting couples or same-sex partners in Greater London should consider this against mutual wills, which offer similar reciprocity but more flexibility. Always consult London solicitors for professional advice on revocation clauses and probate implications."
-        },
-        {
-            "type": "p",
-            "text": "Joint wills suit couples with simple estates, like chattels and pensions, but experts recommend mirror wills for most to allow updates via codicils. This approach protects against simultaneous death scenarios and ensures smooth inheritance for beneficiaries. Safe custody with solicitors prevents issues during estate administration."
-        },
-        {
-            "type": "h3",
-            "text": "Key Features and Differences"
-        },
-        {
-            "type": "p",
-            "text": "Key differences include a single document for joint wills versus two separate ones for mirror wills, mutual consent required for changes in joint wills versus individual revocation in mirror wills, and one signing ceremony versus two. Joint wills carry higher dispute risk after the first death, especially in complex estates with business interests or real estate. London will writers often advise mirror wills for couples planning remarriage or divorce provisions."
-        },
-        {
-            "type": "p",
-            "text": "This table highlights why mirror wills suit young families in Central London with minors or guardianship needs, while joint wills fit elderly couples prioritising charitable bequests. Consider inheritance tax planning, like spouse exemption and nil-rate bands, in both. Solicitors offer fixed fee wills to compare options."
-        },
-        {
-            "type": "p",
-            "text": "For blended families, mirror wills reduce contentious probate risks by allowing periodic reviews. Joint wills demand clear executors and discretionary trusts for assets like cryptocurrencies or art collections. Virtual consultations with London solicitors simplify will drafting for busy professionals."
-        },
-        {
-            "type": "h2",
-            "text": "Mirror vs Joint Wills: Comparison"
-        },
-        {
-            "type": "p",
-            "text": "Mirror wills offer flexibility through independent revocation while joint wills create binding mutual obligations. Couples in London should choose based on trust level and life stage. These options suit married couples, civil partners, and cohabiting partners planning estate planning."
-        },
-        {
-            "type": "p",
-            "text": "Mirror wills act as reciprocal documents where spouses or partners outline similar testamentary intentions, such as leaving assets to each other then to children. Each remains a separate legal document, allowing updates without consent. This suits young families with minors needing guardianship provisions."
-        },
-        {
-            "type": "p",
-            "text": "Joint wills combine both parties' wishes into one document, often treated as mutual wills under English law. They bind the survivor to the agreed terms, limiting changes. Elderly couples favour them for straightforward inheritance to shared beneficiaries."
-        },
-        {
-            "type": "p",
-            "text": "London solicitors recommend assessing blended families or remarriage risks before deciding. Professional will drafting ensures legal validity with witnesses at a signing ceremony. Safe custody and periodic reviews protect against disputes."
-        },
-        {
-            "type": "h3",
-            "text": "Legal Implications for Couples"
-        },
-        {
-            "type": "p",
-            "text": "Mirror wills allow unilateral revocation without consent; joint wills bind survivors legally, risking costly High Court challenges. London couples must grasp these under UK law for sound will writing. Solicitors advise on probate and inheritance tax impacts."
-        },
-        {
-            "type": "p",
-            "text": "First, revocation rights differ sharply. With mirror wills, each party revokes freely, adding codicils or new wills for remarriage provisions. Joint wills may evolve into mutual wills, enforcing terms on the survivor per case law."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Uncertain order of death: for property entitlement in England and Wales, [section 184 of the Law of Property Act 1925](https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/184) generally treats the younger person as surviving the older one if the order is unknown, subject to a court order. The wording of the wills, intestacy and tax rules can affect the outcome.",
-                "Remarriage risks: Mirror wills adapt easily; joint wills complicate new spouses' claims on residuary estates.",
-                "Family provision claims: Dependants challenge under Inheritance (Provision for Family and Dependants) Act 1975, higher risk in joint setups."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "The precedent in Goodchild v Goodchild [1997] EWCA Civ 1651 shows courts upholding mutual obligations in joint wills. Couples with high-net-worth individuals or property in Greater London seek professional advice. Virtual consultations aid end-of-life planning amid incapacity risks."
-        },
-        {
-            "type": "h2",
-            "text": "Legal Requirements in London"
-        },
-        {
-            "type": "p",
-            "text": "Under Wills Act 1837, London wills require mental capacity, written format, two independent witnesses present at signing, and clear testamentary intention. These rules apply across England and Wales for mirror wills and joint wills used by couples. London sees over 15,000 grants of probate each year from HMCTS stats, highlighting the need for proper will drafting."
-        },
-        {
-            "type": "p",
-            "text": "For elderly testators, solicitors follow the golden rule: obtain a medical certificate confirming capacity before execution. This protects against later will disputes in Probate Registrys. Couples in London, including married couples and civil partners, benefit from this to secure their estate planning."
-        },
-        {
-            "type": "p",
-            "text": "Mirror wills for spouses or partners must mirror these requirements individually, while joint wills need careful handling to avoid revocation issues. Include provisions for inheritance tax, property, and guardianship of minors. London solicitors often advise on simultaneous death clauses for couples."
-        },
-        {
-            "type": "p",
-            "text": "Store wills in safe custody with solicitors or HMCTS to ensure accessibility during estate administration. Cohabiting couples and same-sex couples should seek professional advice to meet all criteria, avoiding intestacy rules."
-        },
-        {
-            "type": "h3",
-            "text": "Validity and Execution Rules"
-        },
-        {
-            "type": "p",
-            "text": "Execution checklist: 1) Testator signs in presence of 2+ witnesses; 2) Witnesses sign immediately; 3) No beneficiary/witness overlap; 4) Mental capacity evidenced. These steps ensure legal validity under English law for will writing in London. Couples creating reciprocal wills must follow them precisely."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Written document: All wills, including mirror wills for couples, must be in writing on paper or electronically if valid.",
-                "Age 18+: Testators for joint wills or individual ones need to be adults.",
-                "Sound mind: Meets the Banks v Goodfellow test, understanding assets, claims, and effects.",
-                "Two witnesses: Independent adults, not beneficiaries or spouses of beneficiaries.",
-                "Proper signing sequence: Testator signs first, then witnesses in mutual presence during the signing ceremony."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend a formal signing ceremony at a solicitor's office in Central London for complex estates or blended families. This records testamentary intentions and prevents contentious probate. Wherever the signing takes place, both witnesses must be physically present at the same time."
-        },
-        {
-            "type": "p",
-            "text": "Invalid wills lead to Court of Protection involvement or intestacy, especially risky for cohabiting couples without spouse exemption benefits. Include revocation clauses in mirror wills to address remarriage or divorce. London will writers offer fixed-fee services for compliant execution."
-        },
-        {
-            "type": "h2",
-            "text": "Advantages for Couples"
-        },
-        {
-            "type": "p",
-            "text": "Couples using mirror wills save 30-50% on legal fees (£400 vs £800+ individual) while doubling IHT nil-rate bands to £1.3m with residence nil-rate band. These joint wills for couples in London offer practical benefits for estate planning. They simplify will writing for spouses and partners."
-        },
-        {
-            "type": "p",
-            "text": "Saves £2,000-£4,000 vs individual wills through cost efficiency. One set of legal documents covers both parties' testamentary intentions. London solicitors often provide fixed fee wills for such arrangements."
-        },
-        {
-            "type": "p",
-            "text": "IHT optimization uses the HMRC £1.36m threshold for 2024, including transferable nil-rate bands and residence nil-rate band. This supports tax-efficient planning with spouse exemption. Couples protect assets like residential property and pensions."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Time savings: One consultation for will drafting instead of separate meetings.",
-                "Guardianship consistency: Ensures minors have unified care provisions.",
-                "Peace of mind: Aligns mutual wills for simultaneous death or survivorship clause scenarios."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "A London couple protected their £1.2m home + pensions using mirror wills. This real scenario avoided intestacy rules and family provision claims. Professional advice from will writers ensured legal validity with proper witnesses and signing ceremony."
-        },
-        {
-            "type": "h2",
-            "text": "Potential Risks and Limitations"
-        },
-        {
-            "type": "p",
-            "text": "Primary risks include unilateral revocation creating imbalance, no automatic divorce updates, blended families needing specific clauses, and IHT planning failing if assets exceed thresholds. Mirror wills and joint wills for couples in London carry these pitfalls that can disrupt testamentary intentions. Couples must understand them to protect their estate planning."
-        },
-        {
-            "type": "p",
-            "text": "Revocation disputes arise when one spouse revokes their mirror will without informing the other. This leaves the surviving partner with an outdated document, leading to unintended beneficiaries or probate complications. For example, if one partner drafts a new will favouring a child from a previous relationship, the original plan collapses."
-        },
-        {
-            "type": "p",
-            "text": "Another issue is ex-spouse inheritance risk without a divorce clause. Under UK law, an ex-spouse may claim under the Inheritance Act 1975 if not explicitly excluded. In one case, a London couple lost £300k to an ex-spouse through a family provision claim after the will failed to address the remarriage."
-        },
-        {
-            "type": "p",
-            "text": "Blended families face stepchild exclusion issues, where reciprocal wills overlook stepchildren, sparking will disputes. Unequal estates waste the nil-rate band, pushing assets over IHT thresholds. Regular life-stage reviews and professional advice from London solicitors mitigate these risks."
-        },
-        {
-            "type": "h3",
-            "text": "Revocation Disputes and Imbalance"
-        },
-        {
-            "type": "p",
-            "text": "Unilateral revocation of mirror wills by one spouse creates a major imbalance in couples' estate plans. The other partner's will remains tied to the original agreement, potentially directing assets to unintended heirs. This common problem affects married couples and civil partners in London."
-        },
-        {
-            "type": "p",
-            "text": "For instance, if a husband updates his will to include a new business interest without mirroring his wife's changes, her estate could pass to his outdated beneficiaries upon her death. Such mismatches lead to contentious probate and family disputes. Executors face challenges proving the couple's intentions."
-        },
-        {
-            "type": "p",
-            "text": "Solutions include adding mutual wills clauses to prevent unilateral changes, though these bind the survivor too. Experts recommend periodic reviews every five years or after life events like births or property purchases. Consult London will writers for bespoke safeguards."
-        },
-        {
-            "type": "h3",
-            "text": "Ex-Spouse Inheritance Without Divorce Clauses"
-        },
-        {
-            "type": "p",
-            "text": "Joint wills lack automatic updates for divorce, exposing estates to ex-spouse claims. Without a specific revocation clause, an ex may inherit as a named beneficiary under English law. This risk is high for remarried couples in Greater London."
-        },
-        {
-            "type": "p",
-            "text": "Consider a scenario where spouses divorce but delay new wills; the original document stands, allowing the ex to claim a share. The Inheritance Act 1975 enables family provision claims if needs arise. A real case saw £300k lost to an ex-spouse due to this oversight."
-        },
-        {
-            "type": "p",
-            "text": "Include explicit divorce provisions in will drafting, such as clauses revoking gifts to ex-partners. Pair this with lasting power of attorney updates. Seek fixed-fee wills from solicitors to embed these protections upfront."
-        },
-        {
-            "type": "h3",
-            "text": "Stepchild Exclusion in Blended Families"
-        },
-        {
-            "type": "p",
-            "text": "Blended families using reciprocal wills often exclude stepchildren unintentionally, leading to disputes. Mirror wills assume simple nuclear families, ignoring complex dynamics in modern London households. This sparks challenges from overlooked beneficiaries."
-        },
-        {
-            "type": "p",
-            "text": "For example, a will leaving everything to \"children\" may not clarify stepchildren, prompting Court of Protection intervention or intestacy rules. Same-sex couples and cohabiting partners face similar issues with guardianship of minors. Assets like residential property get tied up in probate."
-        },
-        {
-            "type": "p",
-            "text": "Draft specific clauses naming stepchildren or using discretionary trusts. Include survivorship clauses for simultaneous death scenarios. Professional advice ensures legal validity during signing ceremonies with witnesses."
-        },
-        {
-            "type": "h3",
-            "text": "Wasting Nil-Rate Band on Unequal Estates"
-        },
-        {
-            "type": "p",
-            "text": "Unequal estates in mirror wills waste the nil-rate band, triggering excess IHT. If one spouse's assets far exceed the threshold, the transferable nil-rate band goes unused without planning. High-net-worth individuals in Central London encounter this frequently."
-        },
-        {
-            "type": "p",
-            "text": "Suppose one partner owns buy-to-let properties while the other has modest savings; death order affects tax efficiency. Without spouse exemption tweaks, residence nil-rate band diminishes. This reduces wealth protection for surviving partners."
-        },
-        {
-            "type": "p",
-            "text": "Conduct life-stage reviews to align wills with assets like shares or pensions. Use tax-efficient planning via solicitors for trusts and charitable bequests. Virtual consultations help couples update for IHT optimisation."
-        },
-        {
-            "type": "h2",
-            "text": "How to Create Them in London"
-        },
-        {
-            "type": "p",
-            "text": "Recommended London providers: 1) Knights Solicitors (£395 mirror pair), 2) Lawhive online (£160), 3) Visit Legal (£299). Professional solicitor drafting ensures validity for mirror wills and joint wills, unlike £59 DIY risks that may fail under English law. Couples in London benefit from fixed-fee options tailored to estate planning needs."
-        },
-        {
-            "type": "p",
-            "text": "Start by selecting a provider based on your assets and complexity, such as property in Central London or inheritance tax concerns. Online services suit simple estates for married couples or civil partners, while solicitors handle blended families or business interests. The full process typically takes 7-14 days."
-        },
-        {
-            "type": "p",
-            "text": "Follow these numbered steps to create mirror wills or joint wills compliant with the Wills Act 1837."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Choose a provider: Compare London solicitors or online platforms for fixed-fee will writing. Knights Solicitors offers in-person advice for complex estates, while Lawhive provides quick online drafting.",
-                "Initial consultation: Discuss testamentary intentions, assets like residential property or shares, and inheritance tax planning. Include details on executors, beneficiaries, and provisions for minors or pets.",
-                "Drafting: Receive drafts in 2-5 days, customised with survivorship clauses, discretionary trusts, or funeral wishes. Ensure reciprocal provisions for spouses or cohabiting partners.",
-                "Review and signing: Check for accuracy, then sign with two witnesses present in the room. Evening and weekend appointments suit busy London couples.",
-                "Storage: Store in safe custody, such as London Courts at £30 per year, to protect against loss or disputes."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend periodic reviews every five years or after life events like remarriage. This protects against intestacy rules and family provision claims."
-        },
-        {
-            "type": "h3",
-            "text": "Comparing London Providers"
-        },
-        {
-            "type": "p",
-            "text": "London offers varied options for will drafting, from traditional solicitors to online platforms. Compare based on price, features, and suitability for couples' needs like IHT planning or guardianship for minors."
-        },
-        {
-            "type": "p",
-            "text": "Choose Knights for personalised service in Central London, ideal for real estate or business interests. Lawhive fits budget-conscious LGBTQ+ couples with straightforward needs. Always verify legal validity to avoid contentious probate."
-        },
-        {
-            "type": "h2",
-            "text": "Frequently Asked Questions"
-        },
-        {
-            "type": "h3",
-            "text": "What are Mirror Wills and Joint Wills for Couples in London?"
-        },
-        {
-            "type": "p",
-            "text": "Mirror Wills and Joint Wills for Couples in London are estate planning tools designed specifically for partners. Mirror Wills are two separate but identical wills where each partner leaves their estate to the other, with similar provisions for beneficiaries after both pass. Joint Wills are a single document signed by both partners, often with reciprocal provisions, making them efficient for couples in London seeking aligned inheritance plans."
-        },
-        {
-            "type": "h3",
-            "text": "What is the key difference between Mirror Wills and Joint Wills for Couples in London?"
-        },
-        {
-            "type": "p",
-            "text": "The main difference between Mirror Wills and Joint Wills for Couples in London lies in their structure: Mirror Wills consist of two individual documents that 'mirror' each other, allowing independent revocation, whereas Joint Wills are one shared document that's harder to change after one partner's death. Couples in London often choose based on flexibility needs."
-        },
-        {
-            "type": "h3",
-            "text": "Are Mirror Wills and Joint Wills for Couples in London legally binding in the UK?"
-        },
-        {
-            "type": "p",
-            "text": "Yes, Mirror Wills and Joint Wills for Couples in London are fully legally binding under UK law, including in England and Wales. They must comply with the Wills Act 1837, requiring proper witnessing. London solicitors ensure these wills are valid to protect couples' wishes against challenges."
-        },
-        {
-            "type": "h3",
-            "text": "Can one partner change a Mirror Will without the other's consent in London?"
-        },
-        {
-            "type": "p",
-            "text": "Yes, with Mirror Wills for Couples in London, each partner can generally revoke or amend their own will independently, even without the other's consent, as they are separate documents. This flexibility is a key advantage over Joint Wills, but couples should communicate to avoid disputes."
-        },
-        {
-            "type": "h3",
-            "text": "Why might couples in London prefer Mirror Wills over Joint Wills?"
-        },
-        {
-            "type": "p",
-            "text": "Couples in London might prefer Mirror Wills over Joint Wills for their simplicity and cost-effectiveness, but Mirror Wills offer more post-death flexibility. They mirror intentions like leaving everything to the surviving partner, then to children, ideal for remarriage concerns without rigid binding agreements."
-        },
-        {
-            "type": "h3",
-            "text": "How much do Mirror Wills and Joint Wills for Couples in London typically cost?"
-        },
-        {
-            "type": "p",
-            "text": "The cost of Mirror Wills and Joint Wills for Couples in London varies but typically ranges from £200-£500 for professional drafting by a solicitor. Mirror Wills often cost slightly more as two documents, while Joint Wills are cheaper as one. Prices depend on complexity, with London firms offering packages including storage and updates."
-        }
+    "slug": "mirror-wills-and-joint-wills-for-couples-in-london",
+    "hub": "mirror-wills-guide",
+    "draft": false,
+    "title": "Should London Couples Choose Mirror or Joint Wills?",
+    "metaTitle": "Mirror vs Joint Wills for London Couples",
+    "metaDescription": "Mirror, joint and mutual wills are different. Understand what can bind a surviving partner, what to ask about children’s inheritance and how to sign correctly.",
+    "category": "Will Writing",
+    "publishDate": "2026-01-15",
+    "dateModified": "2026-12-14",
+    "featuredImage": "/images/mirror-wills.png",
+    "excerpt": "What mirror, joint and mutual wills mean for London couples, and what to check before you sign.",
+    "content": [
+      {
+        "type": "h2",
+        "text": "Mirror, joint and mutual wills are not the same"
+      },
+      {
+        "type": "p",
+        "text": "If you and your partner want similar things, start by asking about two separate wills. Each of you can choose your own executors, make different gifts and decide what happens if the other dies first. The wording can match without creating an agreement to keep it the same."
+      },
+      {
+        "type": "p",
+        "text": "Mirror wills are two separate wills with similar terms. A joint will describes a single document; signing one document does not, by itself, settle whether the survivor is bound by an agreement. Mutual wills involve a separate, legally binding agreement. If you already have documents described as joint or mutual wills, ask an England and Wales private-client solicitor to review the actual wording and any related agreement before making changes."
+      },
+      {
+        "type": "external-link",
+        "text": "The Law Commission explains how to distinguish similar wills from an enforceable mutual wills arrangement.",
+        "href": "https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2025/05/Wills-Report-Volume-I-Report-Final.pdf#page=450",
+        "linkText": "Law Commission: mutual wills and the current law"
+      },
+      {
+        "type": "external-link",
+        "text": "HMRC’s manual also distinguishes wills on similar terms from a mutual wills agreement.",
+        "href": "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm12063",
+        "linkText": "HMRC: mutual wills"
+      },
+      {
+        "type": "h2",
+        "text": "What happens to the children's inheritance on the second death?"
+      },
+      {
+        "type": "p",
+        "text": "Imagine you each leave everything outright to the other, with a gift to your children if your partner dies first. After the first death, the survivor can ordinarily change their own mirror will. That does not rewrite the will of the person who died. It can change who inherits assets the survivor owns."
+      },
+      {
+        "type": "p",
+        "text": "If you want to provide for a partner while preserving something for children from an earlier relationship, tell the adviser both things at the outset. Ask what each person owns, what passes outside the will, and whether a trust would help. A trust is not the answer for every family; the terms, costs and tax consequences matter."
+      },
+      {
+        "type": "h2",
+        "text": "How to sign and witness each will"
+      },
+      {
+        "type": "p",
+        "text": "In England and Wales, the person making the will must sign or acknowledge their signature with both witnesses present together. Each witness then signs or acknowledges their own signature in the will-maker’s presence; the two witnesses do not have to do that in each other’s presence."
+      },
+      {
+        "type": "external-link",
+        "text": "The signing and witnessing rules come from section 9 of the Wills Act 1837.",
+        "href": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9",
+        "linkText": "Wills Act 1837: signing and witnessing"
+      },
+      {
+        "type": "p",
+        "text": "Choose witnesses who are not receiving a gift. A gift to an attesting witness or their spouse or civil partner can fail without invalidating the entire will. Do not assume that witnessing one partner’s signature covers both wills."
+      },
+      {
+        "type": "external-link",
+        "text": "Use the government’s practical guidance before arranging the signing.",
+        "href": "https://www.gov.uk/make-will/make-sure-your-will-is-legal",
+        "linkText": "GOV.UK: make sure your will is legal"
+      },
+      {
+        "type": "external-link",
+        "text": "Section 15 explains what happens to a gift to an attesting witness.",
+        "href": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/15",
+        "linkText": "Wills Act 1837: gifts to witnesses"
+      },
+      {
+        "type": "h2",
+        "text": "What to discuss before choosing"
+      },
+      {
+        "type": "p",
+        "text": "Bring any existing wills, a list of property you own together or separately, and your plans for children or other beneficiaries. If you need help getting started, [request an introduction to an independent will provider](/services/mirror-wills/). The provider drafts the documents and charges for their work; ask them to explain the options and quote before you decide."
+      }
     ]
   },
   {

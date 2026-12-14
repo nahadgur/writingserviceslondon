@@ -4385,7 +4385,7 @@ export const blogArticles: BlogArticle[] = [
         "text": "Bring any existing wills, a list of property you own together or separately, and your plans for children or other beneficiaries. If you need help getting started, [request an introduction to an independent will provider](/services/mirror-wills/). The provider drafts the documents and charges for their work; ask them to explain the options and quote before you decide."
       }
     ]
-  }
+  },
   {
     "slug": "updating-or-changing-your-will-in-london-when-and-how",
     "title": "Can You Change Your Will Without Paying to Rewrite the Whole Thing?",

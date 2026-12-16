@@ -227,8 +227,8 @@ export function BlogPostClient({ article, related = [], hub }: { article: BlogAr
                     rendered.push(
                       <aside key={'mid-cta-' + i} className="article-cta">
                         <p className="article-cta-kicker">Book a consultation</p>
-                        <p className="article-cta-title">Want a fixed-fee quote before you read on?</p>
-                        <p>We write wills across London and quote upfront, with no obligation and no cost to you.</p>
+                        <p className="article-cta-title">Would you like to discuss your options?</p>
+                        <p>We can introduce you to an independent provider. They draft the documents and confirm their own fees and terms.</p>
                         <button onClick={() => setModal(true)} className="btn-primary">Book a consultation</button>
                       </aside>
                     );

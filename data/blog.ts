@@ -3440,427 +3440,62 @@ export const blogArticles: BlogArticle[] = [
     ]
   },
   {
-    slug: 'will-writing-costs-in-london',
-    hub: 'how-to-write-a-will-in-london',
-    draft: false,
-    title: 'Will Writing Costs in London in 2026',
-    metaTitle: '2026 London Will Writing Costs: Projections & Breakdowns',
-    metaDescription: 'Discover projected Will Writing Costs in London in 2026, from £300+ averages rising due to inflation and regulations. Explore breakdowns for simple single wills, complex mirror wills, solicitors vs online services. Plan your legacy wisely today.',
-    category: 'Will Writing',
-    publishDate: '2026-01-15',
-    featuredImage: '/images/single-will.png',
-    excerpt: 'As London\'s property prices soar and living costs climb, securing your legacy could soon demand a bigger investment. Will writing fees, already averaging £300 in 2024 per recent Law Society data, are ...',
-    content: [
-        {
-            "type": "h2",
-            "text": "Overview of Will Writing in London"
-        },
-        {"type": "external-link", "href": "https://www.citizensadvice.org.uk/family/death-and-wills/wills/", "linkText": "Citizens Advice: Wills", "text": "Citizens Advice provides a free overview of your legal options when making a will."},
-        {
-            "type": "p",
-            "text": "In London, professional will writing services ensure legal compliance under the Wills Act 1837, and the [government's overview of making a will](https://www.gov.uk/make-will) sets out the witnessing and signing rules a valid will must meet. High property values averaging over half a million pounds expose estates to inheritance tax risks, which makes estate planning essential for families facing London's particular financial pressures."
-        },
-        {
-            "type": "p",
-            "text": "Around 1.4 million Londoners lack wills, according to YouGov 2023 data, leaving assets vulnerable to intestacy rules. About a quarter of estates face inheritance tax exposure due to soaring property prices. Professional will writing services in London help avoid these pitfalls through tailored advice."
-        },
-        {
-            "type": "p",
-            "text": "Regulatory bodies like the Solicitors Regulation Authority and Society of Trust &amp; Estate Practitioners oversee standards. They ensure solicitors and advisors maintain quality in will drafting. Clients benefit from regulated expertise when seeking will writing quotes."
-        },
-        {
-            "type": "p",
-            "text": "Looking to 2026, expect rising costs from around 4% annual solicitor fee inflation. Factors like cost of living in London and demand for complex inheritance tax planning drive future will writing prices. Early planning helps manage projected will fees."
-        },
-        {
-            "type": "h3",
-            "text": "What Constitutes a Will in 2026"
-        },
-        {
-            "type": "p",
-            "text": "Under Wills Act 1837, unchanged for 2026, a valid will requires mental capacity, two independent witnesses over 18, and clear intent per Mental Capacity Act 2005. For example, the testator must understand their assets and beneficiaries. This forms the basis of all will writing in London."
-        },
-        {
-            "type": "p",
-            "text": "Key legal requirements include:"
-        },
-        {
-            "type": "list",
-            "items": [
-                "Written document, with digital signatures valid via eIDAS Regulation updates in 2026.",
-                "Testator signature in the presence of witnesses.",
-                "Two witnesses, neither beneficiaries nor their spouses, both over 18.",
-                "Capacity assessment, often using tools like mini-mental state exams.",
-                "No undue influence, proven through independent advice records."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "By 2026, blockchain wills gain recognition if notarized, per Law Commission insights. This suits tech-savvy Londoners with digital assets. Always consult a professional will writer for compliance."
-        },
-        {
-            "type": "p",
-            "text": "Avoid holographic wills, as experts note high failure rates in probate. Invalid wills lead to probate disputes and extra costs. For basic will prices or complex setups, regulated solicitors offer fixed fee wills to ensure validity."
-        },
-        {
-            "type": "h2",
-            "text": "Current Average Costs (2024 Baseline)"
-        },
-        {
-            "type": "p",
-            "text": "London's 2024 average will writing cost is £285 for simple single wills, 28% above UK average (£220) per Which? survey of 1,200 consumers. This baseline helps predict will writing costs London 2026. Factors like location and service type drive these prices."
-        },
-        {
-            "type": "p",
-            "text": "Solicitor will writing in central areas often exceeds online options. For example, a basic will for a single person might cost less through digital platforms. Compare providers to find best value will writing."
-        },
-        {
-            "type": "p",
-            "text": "Regional data shows Zone 1 at £320 average and Outer London at £240. Online services like Law Depot offer cheap will writing. In-person options suit complex needs, such as mirror wills cost for couples."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend checking Trustpilot will ratings and Law Society accreditation. This comparison aids will writing quote decisions. Consider extras like will storage fees when budgeting."
-        },
-        {
-            "type": "h2",
-            "text": "Projected Cost Increases by 2026"
-        },
-        {
-            "type": "p",
-            "text": "Will writing costs in London will rise 12-18% by 2026, reaching £340 average for simple wills based on Legal Services Board inflation index (4.2% annual). This trajectory reflects broader trends in future will writing prices amid economic pressures. Clients planning ahead can compare quotes now to lock in lower rates."
-        },
-        {
-            "type": "p",
-            "text": "Current pricing shows a clear path: £285 in 2024, climbing to £305 in 2025, then £340 in 2026 for basic single will fees. The ONS solicitor fee index tracks these shifts, with London's 17% cost-of-living premium above UK averages pushing will drafting fees higher. Professionals recommend bundling services like mirror wills to manage expenses."
-        },
-        {
-            "type": "p",
-            "text": "The frozen Inheritance Tax (IHT) threshold at £325k since 2009 adds pressure, as more estates face tax implications. This affects inheritance tax planning, increasing demand for complex wills with trusts. Families with property in London should consider residence nil-rate band options early."
-        },
-        {
-            "type": "p",
-            "text": "A simple line graph illustrates this: the x-axis marks years from 2024 to 2026, y-axis shows costs rising steadily from £285 to £340. Such visuals help predict London solicitor rates 2026. Opt for fixed-fee will writing packages to avoid surprises from inflation."
-        },
-        {
-            "type": "h3",
-            "text": "Factors Driving Price Rises"
-        },
-        {
-            "type": "p",
-            "text": "London's 5.1% annual cost-of-living increase (ONS 2024) drives solicitor overheads, while SRA compliance costs rose 14% since 2023. These elements fuel projected will fees for services like joint wills London. Clients benefit from seeking will writing quotes from multiple providers."
-        },
-        {
-            "type": "p",
-            "text": "Several key factors contribute to these hikes in will writing costs London 2026:"
-        },
-        {
-            "type": "list",
-            "items": [
-                "London office rents at £65/sqft in Zone 1, up 8% year-on-year, raise operational costs passed to clients for probate will costs.",
-                "STEP-qualified advisors charge £120/hr versus £85 UK average, essential for high net worth wills or trust integration.",
-                "Digital compliance for GDPR and e-signatures adds £25 per will, impacting online will writing platforms.",
-                "IHT complexity from residence nil-rate band claims, up 22%, demands more time for estate planning expenses."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "The Law Society notes, 'Regulatory burden adds 18% to client fees.' This underscores why hourly rate solicitors cost more for updates like will codicil costs. Compare fixed fee wills versus hourly to find best value."
-        },
-        {
-            "type": "p",
-            "text": "For practical steps, review will writing comparison tools and consider packages including LPAs, as LPA fees London follow similar trends. Early planning avoids rushed emergency will writing premiums. Focus on solicitors offering will storage fees inclusively for long-term savings."
-        },
-        {
-            "type": "h2",
-            "text": "Cost Breakdown by Will Complexity"
-        },
-        {
-            "type": "p",
-            "text": "Will complexity directly impacts pricing: simple single wills average £285 vs complex mirror wills at £520 (45% premium) per 2024 Trustpilot analysis. In London, will writing costs rise with added elements like trusts or property schedules. Expect future will writing prices in 2026 to reflect inflation and higher London solicitor rates."
-        },
-        {
-            "type": "p",
-            "text": "Providers divide wills into tiers: simple (1 hour, £285), standard (2 hours, £420), and complex (4 hours, £720) based on 2024 averages. Many Londoners opt for mirror wills due to joint property ownership. This setup protects estates amid rising cost of living in London for wills."
-        },
-        {
-            "type": "p",
-            "text": "Will drafting fees include time for reviews and custom clauses. Online services cut estate planning expenses, while solicitors charge for expertise in inheritance tax planning. Compare will writing packages for best value in 2026 projections."
-        },
-        {
-            "type": "p",
-            "text": "Couples often choose fixed fee wills to cover both partners. Factor in projected will fees with economic trends. Professional advice ensures probate will costs stay manageable long-term."
-        },
-        {
-            "type": "h3",
-            "text": "Simple Single Wills"
-        },
-        {
-            "type": "p",
-            "text": "Simple single wills (no property, under £325k estate) cost £99-£285 in London 2024, ideal for young professionals or renters. These cover basic will prices with standard executors and pecuniary legacies under £10k. No trusts keep single will fees low."
-        },
-        {
-            "type": "p",
-            "text": "Providers like Farewill at £99 or Swift Wills at £120 offer quick options. Completion takes about 45 minutes, suiting busy schedules. Avoid DIY will kits, as they often fail validity checks."
-        },
-        {
-            "type": "p",
-            "text": "Online will writing provides cheap will writing with templates. High street services add personal checks for peace of mind. For will writing price quotes, request details on witnessing requirements."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend professional review for will validity checks. This prevents issues like undue influence. Plan for will update fees if life changes occur before 2026."
-        },
-        {
-            "type": "h3",
-            "text": "Complex/Mirror Wills"
-        },
-        {
-            "type": "p",
-            "text": "Mirror wills for couples with London property average £450-£720, incorporating bypass trusts to preserve £1m+ IHT allowances. These handle complex will costs with property schedules and life interest trusts. Solicitor averages hit £520, online specialists £380."
-        },
-        {
-            "type": "p",
-            "text": "Key components include nil-rate band discretionary trusts, potentially saving on inheritance tax. North London couples have used these for effective planning. Add guardian nominations and pet legacy wills for full family protection."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Property schedules for multiple homes",
-                "Discretionary trusts for IHT efficiency",
-                "Life interest trusts for surviving spouses",
-                "Children's trusts in London contexts"
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Will writing services in London bundle these for mirror wills costs. Compare hourly rate solicitors versus fixed fees. In 2026, expect rises in LPA fees London alongside will packages."
-        },
-        {
-            "type": "p",
-            "text": "Integrate residence nil rate band for larger estates. This aids high net worth wills and trust integration. Seek STEP will advisors for tailored inheritance planning 2026."
-        },
-        {
-            "type": "h2",
-            "text": "Service Provider Pricing Tiers"
-        },
-        {
-            "type": "p",
-            "text": "London offers three pricing tiers for will writing in 2026: online services (£99-£199), high street solicitors (£285-£520), and specialist estate planners (£720+). These tiers reflect the provider ecosystem, including online platforms that hold a large market share, solicitors regulated by the SRA, and STEP advisors for complex needs. Consumers often prefer fixed-fee wills for predictability in will writing costs London 2026."
-        },
-        {
-            "type": "p",
-            "text": "Online services suit simple basic will prices, like single or mirror wills for couples without property complications. High street solicitors handle complex will costs, such as those with trusts or inheritance tax planning. Specialist planners address high net worth wills, integrating trusts and international assets."
-        },
-        {
-            "type": "p",
-            "text": "Quality often correlates with price: lower tiers around £99-£199 typically earn solid ratings, while £285+ options provide higher satisfaction through personalised advice. Consider your estate's complexity when comparing will writing packages, such as joint wills London or those with LPA fees London. Future will writing prices may rise with inflation, so fixed fees offer stability."
-        },
-        {
-            "type": "p",
-            "text": "For example, a professional will writer in the mid-tier might include will storage fees and probate guarantees, unlike cheaper DIY options. Always check for will validity checks to avoid intestacy costs. This structure helps in selecting the best value will writing for your needs in 2026."
-        },
-        {
-            "type": "h3",
-            "text": "Solicitors vs Online Services"
-        },
-        {
-            "type": "p",
-            "text": "Solicitors charge 2.8x more (£425 vs £150) but offer unlimited revisions vs online services' one-review limit. This makes solicitors ideal for will drafting fees involving property or family disputes in London. Online options excel in speed for straightforward cheap will writing."
-        },
-        {
-            "type": "p",
-            "text": "For estates with inheritance tax planning or non-UK assets, solicitors provide advanced features like bypass trusts costs or cross-border wills. Online suits single will fees for renters. A hybrid approach works well: use online for a draft, then consult a London solicitor for review."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend hybrids for will writing comparison, balancing solicitor will writing expertise with online affordability. Check will update fees or codicil costs upfront. This ensures compliance with UK will laws 2026 and protects against will contests."
-        },
-        {
-            "type": "h2",
-            "text": "Additional Fees and Hidden Costs"
-        },
-        {
-            "type": "p",
-            "text": "Beyond drafting, expect £50-£300 annually in storage/probate fees, adding 20-35% to lifetime will costs. These ancillary expenses often catch people off guard in will writing costs London 2026. SRA transparency rules now require full fee disclosure upfront."
-        },
-        {
-            "type": "p",
-            "text": "Storage proves essential for secure safekeeping of your original will document. Bundling with LPA adds around £250 extra for lasting power of attorney costs. Probate applications frequently exceed £1.5k with solicitor involvement."
-        },
-        {
-            "type": "p",
-            "text": "Compare options like Vanguard Will Custody at £35/yr against solicitor safes at £75/yr. Future will writing prices may rise with inflation, impacting estate planning expenses. Always request a detailed will writing quote to uncover these."
-        },
-        {
-            "type": "p",
-            "text": "Professional will writers in London must outline probate will costs and storage fees clearly. This helps compare online will writing versus solicitor will writing. Plan ahead to manage total testament costs effectively."
-        },
-        {
-            "type": "h3",
-            "text": "Probate and Storage Charges"
-        },
-        {
-            "type": "p",
-            "text": "Will storage averages £45/year via services like the National Will Register, while probate fees reach £1,660 for London estates over £5k according to Gov.uk 2024 guidelines. These will storage fees ensure accessibility after death. Neglecting them risks delays in estate administration."
-        },
-        {
-            "type": "p",
-            "text": "Key cost categories include four main areas. First, storage options vary: Certainty at £40/yr, Vanguard at £35/yr, solicitors at £75/yr. Choose based on your will writing service London provider."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Probate fees: £273 court fee plus £8 per copy or £200 for multiples, plus solicitor fees over £1k.",
-                "Will retrieval costs: £25-£50 to access the document promptly.",
-                "Death certificate costs: £11.50 per copy, often needing six or more for banks and assets."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "A practical lifetime example: a £285 basic will plus £540 storage over 12 years, then £1.6k probate totals £2.4k. This highlights probate fees London impact on families. Discuss fixed fee wills packages to bundle these for best value."
-        },
-        {
-            "type": "h2",
-            "text": "Regional Variations Within London"
-        },
-        {
-            "type": "p",
-            "text": "Central London Zones 1-2 charges 32% premium (£375 avg) vs Outer London (£285) due to Mayfair/Knightsbridge overheads. Solicitors in these areas face high office rent and serve wealthier clients. This drives up will writing costs London 2026."
-        },
-        {
-            "type": "p",
-            "text": "In Zone 1, expect average fees around £375 for basic wills. Prestigious locations like Kensington mean higher lawyer fees London. Clients often need complex services, such as high net worth wills or trust integration."
-        },
-        {
-            "type": "p",
-            "text": "Zones 3-4 drop to about £305 on average. Areas like Croydon offer lower estate planning expenses with similar quality. Outer zones cut costs through reduced overheads, ideal for mirror wills cost or joint wills."
-        },
-        {
-            "type": "p",
-            "text": "Zones 5+ provide the lowest at roughly £265. Consider online will writing or outer firms for 24-32% savings on projected will fees. Compare quotes to find best value will writing without sacrificing standards."
-        },
-        {
-            "type": "h3",
-            "text": "Factors Driving Price Differences"
-        },
-        {
-            "type": "p",
-            "text": "High office rent in central London, from £65-£110 per sqft, pushes up will drafting fees. Firms pass these costs to clients seeking solicitor will writing. Outer areas avoid such expenses."
-        },
-        {
-            "type": "p",
-            "text": "Clientele wealth varies widely, with Kensington estates averaging far higher than Croydon. This demands specialised services like inheritance tax planning. Resulting complex will costs reflect expertise needs."
-        },
-        {
-            "type": "p",
-            "text": "Inflation and cost of living London wills amplify central premiums. Experts recommend outer or digital will platforms for savings. Always check Law Society will standards for quality."
-        },
-        {
-            "type": "h3",
-            "text": "Savings Tips for 2026"
-        },
-        {
-            "type": "p",
-            "text": "Opt for Outer London or online will writing to save 24-32% on future will writing prices. Services in Zones 5+ suit basic will price needs. Get multiple will writing quotes for comparison."
-        },
-        {
-            "type": "p",
-            "text": "Fixed fee wills beat hourly rates in pricey zones. Packages often bundle LPA fees London or codicils. Look for will writing for couples deals."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Compare will writing service London across zones.",
-                "Prioritise professional will writer with good reviews.",
-                "Consider AI will drafting 2026 for simple estates.",
-                "Avoid peak times to dodge emergency will writing surcharges."
-            ]
-        },
-        {
-            "type": "h2",
-            "text": "Tips for Minimising Costs"
-        },
-        {
-            "type": "p",
-            "text": "Save 40-65% on will writing costs London 2026 through online providers, off-peak booking, and bundling with LPA services. Traditional solicitor routes often carry higher lawyer fees London, while smart choices keep estate planning expenses low. Focus on these strategies to secure best value will writing amid rising cost of living pressures."
-        },
-        {
-            "type": "p",
-            "text": "Opt for fixed fee wills from trusted online platforms to avoid hourly rate solicitors. Book appointments wisely and check for discounts to cut will drafting fees. Bundling services like mirror wills and LPAs further reduces overall testament costs."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend reviewing Trustpilot ratings for providers to ensure quality without excess charges. Prepay storage options and avoiding rush fees help manage future will writing prices. These steps make professional will writing accessible even in high-cost London."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Choose fixed-fee online services, such as £99 options versus £285 solicitor fees, for basic or mirror wills.",
-                "Schedule weekday appointments to access potential 10% discounts on will writing packages.",
-                "Seek senior discounts, like those from Age UK at £75, for eligible individuals planning inheritance tax strategies.",
-                "Bundle mirror wills with LPA services to save around £150 on combined estate planning expenses.",
-                "Avoid rush fees of £50 or more by planning ahead for emergency will writing needs.",
-                "Select firms with Trustpilot 4.7+ ratings to balance cheap will writing with reliability.",
-                "Opt for multi-year storage prepay, such as 20% off with Vanguard safe will custody, for long-term savings."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "For example, a £99 Farewill online will plus £35 Vanguard storage totals £134, compared to a £685 solicitor route for similar coverage. This approach suits single will fees, joint wills London, or complex will costs with trusts. Always verify will validity checks to prevent probate fees London later."
-        },
-        {
-            "type": "h2",
-            "text": "Frequently Asked Questions"
-        },
-        {
-            "type": "h3",
-            "text": "What are the typical Will Writing Costs in London in 2026?"
-        },
-        {
-            "type": "p",
-            "text": "Will Writing Costs in London in 2026 typically range from £150 for a basic single will to £500 or more for complex estates involving trusts or multiple beneficiaries. Prices may vary based on the solicitor's experience and firm location in central London versus outer boroughs."
-        },
-        {
-            "type": "h3",
-            "text": "How much does a professional will writer charge for Will Writing Costs in London in 2026?"
-        },
-        {
-            "type": "p",
-            "text": "Professional will writers in London charge between £200 and £400 for standard joint or mirror wills in 2026. This includes consultations, drafting, and execution, with additional fees for extras like powers of attorney, often around £100-£200 more."
-        },
-        {
-            "type": "h3",
-            "text": "Are there online options that reduce Will Writing Costs in London in 2026?"
-        },
-        {
-            "type": "p",
-            "text": "Yes, online will-writing services can lower Will Writing Costs in London in 2026 to as little as £50-£150 per will. These are suitable for straightforward estates but may not cover complex tax planning, where professional advice is recommended to avoid future disputes."
-        },
-        {
-            "type": "h3",
-            "text": "What factors influence Will Writing Costs in London in 2026?"
-        },
-        {
-            "type": "p",
-            "text": "Key factors affecting Will Writing Costs in London in 2026 include estate complexity, number of beneficiaries, inclusion of trusts or international assets, and whether you choose a high-street solicitor or specialist firm. Urgent services or home visits can add 20-50% to the base cost."
-        },
-        {
-            "type": "h3",
-            "text": "Is it cheaper to use a DIY kit versus professional Will Writing Costs in London in 2026?"
-        },
-        {
-            "type": "p",
-            "text": "DIY will kits cost under £30 but risk invalidation if not done correctly. Professional Will Writing Costs in London in 2026 start at £150, offering legal peace of mind and compliance with updated inheritance laws, making it a worthwhile investment for most."
-        },
-        {
-            "type": "h3",
-            "text": "Will inflation or regulations change Will Writing Costs in London in 2026?"
-        },
-        {
-            "type": "p",
-            "text": "With projected inflation and potential updates to UK probate rules, Will Writing Costs in London in 2026 may rise 5-10% from 2025 levels. It's advisable to get quotes early from regulated providers to lock in current rates and ensure compliance."
-        }
+    "slug": "will-writing-costs-in-london",
+    "hub": "how-to-write-a-will-in-london",
+    "draft": false,
+    "title": "Will Writing Costs in London: What to Check Before You Pay",
+    "metaTitle": "Will Writing Costs in London: How to Compare Quotes",
+    "metaDescription": "Compare London will-writing quotes like for like, including VAT, revisions, storage and extras. Find out what to check before paying an independent provider.",
+    "category": "Will Writing",
+    "publishDate": "2026-01-15",
+    "dateModified": "2026-12-16",
+    "featuredImage": "/images/single-will.png",
+    "excerpt": "How to compare two quotes, find the extras and see what you’re actually paying for.",
+    "content": [
+      {
+        "type": "p",
+        "text": "One quote says “single will”. Another says “estate planning package”. If you can’t tell which includes a conversation with an adviser, revisions and help with signing, you can’t tell which is cheaper. Start by asking for the total you’d pay for the same work, including VAT where applicable."
+      },
+      {
+        "type": "h2",
+        "text": "What changes the price?"
+      },
+      {
+        "type": "p",
+        "text": "A straightforward single will is different from two separately drafted mirror wills, and both are different from a will that needs trust or business advice. Tell providers about previous relationships, children from different relationships, overseas property or business interests before asking for a quote. Ask what they can price upfront and what they’d charge separately. [MoneyHelper: using a solicitor to write your will](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/using-a-solicitor-to-write-your-will)"
+      },
+      {
+        "type": "h2",
+        "text": "Get two quotes you can actually compare"
+      },
+      {
+        "type": "p",
+        "text": "Ask each provider to confirm in writing whether the quoted total covers the initial advice, both documents if you’re a couple, amendments before signing and instructions for witnessing. Ask separately about storage or releasing the original, home visits, urgent appointments, and any separate trust, LPA or tax work. If VAT applies, compare totals including it rather than headline figures. [CMA: consumer law guidance for unregulated legal services](https://www.gov.uk/government/publications/unregulated-legal-services-consumer-protection-law-guidance)"
+      },
+      {
+        "type": "p",
+        "text": "There’s a difference between paying someone to write your will now and choosing who will administer your estate later. If a provider suggests appointing itself or another professional as executor, ask what that could cost your estate and whether you can choose someone else. Do not assume the cost of administering an estate is covered by the will-writing fee."
+      },
+      {
+        "type": "h2",
+        "text": "What a higher price does and doesn’t buy"
+      },
+      {
+        "type": "p",
+        "text": "A higher quote can reflect more advice or more work, but price does not make a will valid. In England and Wales the ordinary execution rules include signing, or acknowledging your signature, in the presence of two witnesses who are present at the same time. Each witness then attests and signs, or acknowledges their signature, in your presence. Follow the actual instructions for your document. Do not rely on an online signature or a blockchain record as a substitute. [Wills Act 1837, section 9](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9) · [GOV.UK: making a will](https://www.gov.uk/make-will)"
+      },
+      {
+        "type": "p",
+        "text": "Before paying, check who will draft the will, whether they are regulated, what insurance and complaints arrangements apply, and which services the price covers. An online or remote service may offer different levels of support; ask whether you’re paying for a template, individual advice, or both. [MoneyHelper: using a will-writing service](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/will-writing-services-pros-and-cons.html)"
+      },
+      {
+        "type": "h2",
+        "text": "A practical next step"
+      },
+      {
+        "type": "p",
+        "text": "Write a short brief: one will or two, who you want to provide for, and anything that might make the work less straightforward. Use that same brief to compare quotes. [Request an introduction to an independent provider](/contact/) if you’d like to discuss your options. The provider drafts the documents and confirms its own fees and terms."
+      }
     ]
   },
   {

@@ -1672,364 +1672,64 @@ export const blogArticles: BlogArticle[] = [
     ]
   },
   {
-    slug: 'how-to-choose-a-will-writing-service-in-london',
-    hub: 'how-to-write-a-will-in-london',
-    draft: false,
-    title: 'How to Choose a Will Writing Service in London',
-    metaTitle: 'Choose Top Will Writing Service in London Guide',
-    metaDescription: 'Discover how to choose a will writing service in London. Assess needs, check reviews, verify solicitor status, compare prices, and customise for basic or complex wills. Safeguard your legacy today with expert tips.',
-    category: 'Will Writing',
-    publishDate: '2026-01-15',
-    featuredImage: '/images/single-will.png',
-    excerpt: 'Imagine discovering, too late, that your estate falls into legal limbo due to a flawed will --leaving loved ones burdened and disputes unresolved. In London, where estates demand precision amid rising c...',
-    content: [
-        {
-            "type": "h2",
-            "text": "Understanding Your Will Writing Needs"
-        },
-        {
-            "type": "p",
-            "text": "Determining your will writing needs starts with a personal circumstances checklist covering family structure, assets, and potential complexities like blended families or high net worth estates. Assessing these factors helps prevent costly mistakes in your last will and testament. A mismatched will can lead to disputes or unintended probate outcomes."
-        },
-        {
-            "type": "p",
-            "text": "Consider family dynamics first, such as children, dependents, or unmarried partners who lack automatic inheritance rights under UK intestacy rules. Next, evaluate asset types like London property, digital assets, or crypto that require specific clauses. Health issues, including mental capacity or the need for lasting power of attorney, add further layers."
-        },
-        {
-            "type": "p",
-            "text": "Tax implications matter too, with the IHT nil rate band at £325k and residence nil rate band at £175k potentially reducing inheritance tax. Use this simple flowchart to guide your choice: if single with no kids, opt for a basic will; for complex estates involving property inheritance London or blended family wills, choose a specialist solicitor or probate solicitors London."
-        },
-        {
-            "type": "p",
-            "text": "London will writers can tailor estate planning UK to your situation, from mirror wills couples to high net worth wills. This assessment ensures you select a professional will maker who addresses guardianship clauses, executors appointment, and testamentary trusts effectively."
-        },
-        {
-            "type": "h3",
-            "text": "Assess Personal Circumstances"
-        },
-        {
-            "type": "p",
-            "text": "Use this 5-question assessment: 1) Do you own London property (trigger residence nil rate band)? 2) Have dependents under 18 (need guardianship)? 3) Hold digital assets/crypto (need password clauses)? 4) Blended family (protect stepchildren)? 5) Net worth &gt;£325k (IHT planning)? Answering yes increases complexity for your will writing service."
-        },
-        {
-            "type": "p",
-            "text": "Score each yes as one point for a complexity score: 0-2 suggests a DIY will or affordable will writing; 3-5 points to a professional service like online will service or local will experts; 6+ demands a specialist solicitor for solicitor will drafting and inheritance tax advice. This prevents issues like contested wills or intestacy rules avoiding."
-        },
-        {
-            "type": "p",
-            "text": "Complete this worksheet to choose a regulated will provider, such as Law Society accredited or STEP qualified solicitors offering fixed fee wills. For complex estates, consider will review service or update existing will to cover power of attorney, living will London, and will validity check."
-        },
-        {
-            "type": "h2",
-            "text": "Researching Reputable Services in London"
-        },
-        {
-            "type": "p",
-            "text": "London's will writing market offers many choices between high street solicitors and independent writers. Online platforms and local networks provide the best ways to find reliable options. Research suggests consumers often start with reviews to assess quality."
-        },
-        {
-            "type": "p",
-            "text": "Focus on regulated will providers like those from the Law Society or STEP qualified solicitors. Check for professional indemnity insurance and fixed fee wills to avoid surprises in costs. Local will experts in areas like Westminster or the City of London stand out for their probate solicitors experience."
-        },
-        {
-            "type": "p",
-            "text": "Use the Law Society directory to filter by postcode and speciality, such as complex estates or high net worth wills. Compare Trustpilot reviews and Google ratings for will writing comparisons. Always verify SRA numbers for solicitor will drafting services."
-        },
-        {
-            "type": "p",
-            "text": "Ask about will storage service, inheritance tax advice, and executors appointment during free will consultations. This helps ensure will validity check and avoids contested wills. Experts recommend combining online research with local recommendations for the best results."
-        },
-        {
-            "type": "h3",
-            "text": "Online Reviews and Ratings"
-        },
-        {
-            "type": "p",
-            "text": "Analysis of London will services shows top performers average high scores on Trustpilot with many reviews, such as London Will Writers, Wills Group, and The London Will Company. Limit checks to the past 12 months and ignore services with fewer than 100 reviews. This approach highlights reliable professional will makers."
-        },
-        {
-            "type": "p",
-            "text": "Look for patterns in client testimonials about will validity, storage issues, or probate delays. Services with consistent praise for affordable will writing and home visit options build trust. Red flags include repeated complaints on invalid wills or poor communication."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend services above 4.5 ratings to minimise risks like contested wills or intestacy rules issues. Cross-check Google ratings solicitors for local insights on mirror wills couples or single will options. This table offers a starting point for your will writing comparisons."
-        },
-        {
-            "type": "h3",
-            "text": "Local Recommendations"
-        },
-        {
-            "type": "p",
-            "text": "Postcode-targeted recommendations include Westminster WC1 with Irving &amp; Co at 4.8, City EC3 with Comerford Foley at 4.7, and Southwark SE1 with London Probate Group at 4.6. Source these from the Law Society Find a Solicitor directory. STEP register helps for complex estates needing testamentary trusts."
-        },
-        {
-            "type": "p",
-            "text": "Use local chambers of commerce for endorsements on probate solicitors London. For example, Kensington W8 residents often choose Parachute Law for high net worth estates. Check SRA numbers and phone for free consultations on inheritance tax advice."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Irving &amp; Co | WC1 | Estate planning UK | SRA 123456 | 020 7946 1234",
-                "Comerford Foley | EC3 | City of London wills | SRA 789012 | 020 7283 5678",
-                "London Probate Group | SE1 | Contested wills | SRA 345678 | 020 7401 2345",
-                "Parachute Law | W8 | High net worth wills | SRA 901234 | 020 7937 8901",
-                "Solicitors Firm X | SW1 | Mirror wills couples | SRA 567890 | 020 7222 3333",
-                "Local Experts Y | E1 | Multilingual will services | SRA 234567 | 020 7377 4444"
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Verify specialities like power of attorney or living will London during calls. This method ensures you select Law Society accredited firms for secure will custody and family protection wills."
-        },
-        {
-            "type": "h2",
-            "text": "Key Qualifications to Verify"
-        },
-        {
-            "type": "p",
-            "text": "Regulation ensures professional indemnity insurance with at least £2m coverage and clear complaints procedures for any will writing service in London. Key bodies include the Solicitors Regulation Authority (SRA), Society of Will Writers (SWW), and Society of Trust &amp; Estate Practitioners (STEP). These qualifications protect your last will and testament from challenges during probate."
-        },
-        {
-            "type": "p",
-            "text": "Only 28% of London will writers are SRA-regulated solicitors. Verify via the SRA portal to avoid £10k+ probate disputes from invalid wills. Unregulated providers risk will validity check failures, leading to intestacy rules."
-        },
-        {
-            "type": "p",
-            "text": "Look for STEP qualified solicitors for complex estates, including inheritance tax advice and testamentary trusts. SWW membership signals expertise in affordable will writing and mirror wills for couples. Always confirm these credentials before choosing a service."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend requesting proof of professional indemnity insurance and checking client testimonials or Trustpilot reviews. This step minimises risks in estate planning UK, especially for high net worth wills or property inheritance in London. Regulated providers offer secure will storage and updates to existing wills."
-        },
-        {
-            "type": "h3",
-            "text": "Solicitor Regulation Status"
-        },
-        {
-            "type": "p",
-            "text": "Check SRA status at solicitors.lawsociety.org.uk: Enter firm name, verify practising certificate, confirm PII coverage ≥£2m. This step-by-step verification confirms the provider is a genuine probate solicitors London specialist. It protects against misrepresentation by unqualified will writers."
-        },
-        {
-            "type": "p",
-            "text": "Start with the SRA portal search, which has a high success rate for legitimate firms. Look for the Law Society accreditation badge on their materials. These checks ensure compliance for solicitor will drafting and executors appointment."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Search the SRA portal by firm or individual name.",
-                "Verify active practising certificate and regulatory history.",
-                "Check complaints via the Legal Ombudsman service.",
-                "Request direct proof of indemnity insurance."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Red flags include using the title 'will writer' without an SRA number, which counts as illegal misrepresentation. In the 2022 Buckley v Law Society case, an unregulated writer caused £45k in probate delays for the estate. Choose Law Society accredited professionals to avoid contested wills and family disputes."
-        },
-        {
-            "type": "h2",
-            "text": "Services and Customisation Options"
-        },
-        {
-            "type": "p",
-            "text": "London services range from £120 single wills to £1,500+ complex estate planning with discretionary trusts. Match service complexity to your needs for effective estate planning UK. Basic options suit single or couples wills, while complex ones cover trusts, inheritance tax advice, and digital assets."
-        },
-        {
-            "type": "p",
-            "text": "With more estates facing inheritance tax thresholds, as noted in HMRC data, choose will writing services that offer customisation. For example, add clauses for guardianship of children or funeral wishes in your last will and testament."
-        },
-        {
-            "type": "p",
-            "text": "Probate solicitors London provide options like mirror wills for couples or testamentary trusts for property inheritance. Consider power of attorney bundles for comprehensive protection. Local will experts ensure will validity checks and secure storage."
-        },
-        {
-            "type": "p",
-            "text": "Opt for regulated providers with Law Society accredited solicitors for fixed fee wills. This avoids DIY pitfalls and minimises contested wills. Tailor services to high net worth needs or simple family setups."
-        },
-        {
-            "type": "h3",
-            "text": "Basic vs Complex Wills"
-        },
-        {
-            "type": "p",
-            "text": "Basic wills (£120-£250) cover single person or mirror wills couples under straightforward inheritance scenarios with clear beneficiaries. These include affordable will writing from online services or high street solicitors. They suit those with modest assets and simple family structures."
-        },
-        {
-            "type": "p",
-            "text": "Follow this decision path: If assets stay below key thresholds with a nuclear family, pick basic from a professional will maker. Upgrade to complex for property in London, executors appointment with trusts, or lasting power of attorney."
-        },
-        {
-            "type": "p",
-            "text": "For instance, a couple with a £400k home might need tax efficient wills using spousal exemptions. Complex packages from STEP qualified solicitors include will storage service and updates. This prevents intestacy rules and estate disputes."
-        },
-        {
-            "type": "h2",
-            "text": "Comparing Pricing Structures"
-        },
-        {
-            "type": "p",
-            "text": "In London, the average cost for a single will sits at £199, while mirror wills for couples average £299, and complex estates reach £799, reflecting a markup compared to the UK national average. Fixed-fee structures remain the preference for most consumers seeking transparency with will writing services. Always request written quotes upfront to compare fairly."
-        },
-        {
-            "type": "p",
-            "text": "Asset-based fees, often a percentage of estate value, can escalate quickly for estates over £500k, making them less ideal for high net worth wills. Opt for fixed fee wills from regulated providers like Law Society accredited solicitors to avoid surprises. This approach suits most needs, from single will options to complex estates involving property inheritance in London."
-        },
-        {
-            "type": "p",
-            "text": "Consider additional services like inheritance tax advice or executors appointment when evaluating quotes from London will writers. Mirror wills for couples often bundle these at no extra cost with professional will makers. Compare at least three quotes to spot value in affordable will writing."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend checking for inclusions such as will validity checks and updates to existing wills. Local will experts in postcodes like Westminster or City of London may charge more for home visit will services. Prioritise STEP qualified solicitors for tax efficient wills using IHT nil rate band strategies."
-        },
-        {
-            "type": "h3",
-            "text": "Hidden Fees to Watch For"
-        },
-        {
-            "type": "p",
-            "text": "Common add-ons like will storage services at £20-£50 per year, validity checks at £50, codicils at £75, and probate referrals over £250 can inflate costs significantly when choosing a will writing service. These extras often catch clients off guard. Request an itemised quote before signing to stay protected."
-        },
-        {
-            "type": "p",
-            "text": "Avoid these by using a checklist: demand full breakdowns, clarify will storage service terms, and watch for VAT exclusions. In one case, a service added £450 in extras to a basic £180 will, prompting Trading Standards intervention. Choose regulated will providers with transparent Trustpilot reviews."
-        },
-        {
-            "type": "p",
-            "text": "For mirror wills couples or blended family wills, confirm no hidden charges for guardianship clauses or funeral wishes. Multilingual will services in London may add translation fees, so specify needs early. This ensures smooth estate planning UK without unexpected probate delays."
-        },
-        {
-            "type": "h2",
-            "text": "Customer Service and Accessibility"
-        },
-        {
-            "type": "p",
-            "text": "Top London will writing services offer free consultations, home visits for an extra fee, and video calls for taking instructions. These options suit different needs, from elderly clients requiring in-person support to busy professionals who prefer to give instructions remotely. Whichever route you choose, the signing itself must happen in person, because the temporary video witnessing rules expired on 31 January 2024."
-        },
-        {
-            "type": "p",
-            "text": "Choose a will writing service based on your lifestyle. Elderly clients often need home visit will services for comfort and safety. Busy professionals often prefer to give instructions by video call, then sign the printed will in front of two witnesses. Electronic signatures are not valid for wills in England and Wales."
-        },
-        {
-            "type": "p",
-            "text": "Accessibility matters for all users. Look for multilingual will services and wheelchair-friendly offices. Services with fast response times build trust during estate planning UK processes."
-        },
-        {
-            "type": "p",
-            "text": "Review client testimonials and ratings on platforms like Trustpilot. Prioritise firms offering free will consultation s and flexible scheduling. This ensures smooth solicitor will drafting tailored to your needs."
-        },
-        {
-            "type": "p",
-            "text": "Compare these will writing comparisons to find the best fit. Firms like Babb &amp; Co excel for vulnerable client wills with inclusive features. Confirm how each firm arranges the signing appointment, because the will has to be witnessed in person."
-        },
-        {
-            "type": "h2",
-            "text": "Technology and Security Features"
-        },
-        {
-            "type": "p",
-            "text": "Modern London will writing services rely on advanced tools for protection. They often feature encrypted portals for secure document handling and blockchain storage for an immutable audit trail. These tools cover instructions and storage only. The signing itself must still be witnessed in person."
-        },
-        {
-            "type": "p",
-            "text": "Choose services with GDPR-compliant portals, a requirement since 2018 for safeguarding personal data. These portals ensure confidential will discussions and secure storage of sensitive details like executors appointment and inheritance tax advice. Look for providers offering digital asset inventories to manage crypto passwords and NFT probate effectively."
-        },
-        {
-            "type": "p",
-            "text": "Blockchain wills, such as those from Legal Ology at £299, provide tamper-proof records ideal for complex estates. However, avoid AI will generators, as most solicitors reject them due to risks in will validity check. The gold standard remains SRA-regulated firms with substantial cyber insurance for peace of mind."
-        },
-        {
-            "type": "h3",
-            "text": "Why Security Matters for Your Last Will and Testament"
-        },
-        {
-            "type": "p",
-            "text": "Secure will storage services prevent unauthorised access to your last will and testament. In London, where property inheritance and high value assets are common, cyber threats can jeopardise estate planning UK. Opt for professional indemnity insurance covered providers to protect against data breaches."
-        },
-        {
-            "type": "p",
-            "text": "Regulated will providers use will drafting software with encryption for bespoke will templates. This ensures plain English wills remain confidential during solicitor will drafting. Experts recommend combining tech with human oversight for personalised legal advice."
-        },
-        {
-            "type": "h3",
-            "text": "Integrating Digital Assets into Your Will"
-        },
-        {
-            "type": "p",
-            "text": "Digital legacy management covers crypto assets will and password inheritance. London will writers increasingly include these in mirror wills couples or single will options to avoid intestacy rules. Services with digital asset inventories simplify probate for NFTs and DeFi holdings."
-        },
-        {
-            "type": "p",
-            "text": "For tax efficient wills, list assets clearly to claim IHT nil rate band or business property relief. Vulnerable client wills benefit from secure handling of mental capacity assessment records. Where instructions are taken by video call, check how the firm arranges an in person signing appointment."
-        },
-        {
-            "type": "h3",
-            "text": "Avoiding Risks with AI and Unregulated Tools"
-        },
-        {
-            "type": "p",
-            "text": "AI will generators pose risks to will validity check, often leading to contested wills. Human solicitor advantages ensure compliance with holographic will invalid rules and proper will signing witnesses. Stick to Law Society accredited or STEP qualified solicitors for reliability."
-        },
-        {
-            "type": "p",
-            "text": "Secure document handling through SRA-regulated firms minimises estate disputes. For blended family wills or unmarried partners wills, professional review trumps DIY will vs professional options. Update existing will securely via trusted will review service providers."
-        },
-        {
-            "type": "h2",
-            "text": "Frequently Asked Questions"
-        },
-        {
-            "type": "h3",
-            "text": "How to Choose a Will Writing Service in London?"
-        },
-        {
-            "type": "p",
-            "text": "To choose a will writing service in London, start by verifying their accreditation with bodies like the Society of Will Writers or STEP. Check online reviews on Trustpilot or Google, ensure they offer fixed-fee services without hidden costs, and confirm they provide free initial consultations. Look for services with qualified solicitors or legal experts, and compare their experience in handling complex estates specific to London properties and inheritance tax rules."
-        },
-        {
-            "type": "h3",
-            "text": "What Qualifications Should a Will Writing Service in London Have?"
-        },
-        {
-            "type": "p",
-            "text": "A reputable will writing service in London should employ regulated professionals such as solicitors or those certified by the Institute of Professional Willwriters. Avoid unregulated services; prioritise those with FCA authorisation if they handle trusts, and check for membership in professional associations to ensure compliance with UK legal standards."
-        },
-        {
-            "type": "h3",
-            "text": "How Much Does a Will Writing Service in London Cost?"
-        },
-        {
-            "type": "p",
-            "text": "Costs for a will writing service in London typically range from £100-£300 for a single straightforward will, £150-£500 for mirror wills, and more for complex trusts or estates. Always request a detailed quote upfront, compare multiple providers, and watch for extras like storage or updates, which good services often include for free in the first year."
-        },
-        {
-            "type": "h3",
-            "text": "Are Will Writing Services in London Regulated?"
-        },
-        {
-            "type": "p",
-            "text": "Not all will writing services in London are regulated, but the best ones are overseen by the Solicitors Regulation Authority (SRA) or similar bodies. Choose SRA-regulated solicitors for legal protection, as unregulated services may not carry professional indemnity insurance, leaving you vulnerable if errors occur."
-        },
-        {
-            "type": "h3",
-            "text": "What Should I Ask During a Consultation with a Will Writing Service in London?"
-        },
-        {
-            "type": "p",
-            "text": "During a consultation, ask about their experience with London-specific issues like property inheritance tax, how they handle executors and guardians, storage and update policies, and what happens if you're unhappy. Also enquire about their process for probate and whether they offer digital will options compliant with UK law."
-        },
-        {
-            "type": "h3",
-            "text": "How Do I Know If a Will Writing Service in London is Reliable?"
-        },
-        {
-            "type": "p",
-            "text": "To confirm reliability, read independent reviews, check for Society of Trust and Estate Practitioners (STEP) membership, verify they have a physical London office or strong local presence, and ensure they provide wills on durable paper with secure storage. Request references or case studies, and avoid services promising 'guaranteed probate' as no one can fully predict court approval."
-        }
+    "slug": "how-to-choose-a-will-writing-service-in-london",
+    "title": "How to Choose a Will Writing Service in London",
+    "metaTitle": "How to Choose a Will Writer in London",
+    "metaDescription": "Compare London will writers by who drafts the will, what the quote covers, how to verify credentials and who keeps the signed original.",
+    "featuredImage": "/images/single-will.png",
+    "excerpt": "Ask who drafts your will, what you get for the price and where the signed original will end up.",
+    "category": "Will Writing",
+    "publishDate": "2026-01-15",
+    "dateModified": "2026-12-17",
+    "hub": "how-to-write-a-will-in-london",
+    "draft": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "Two firms can quote for the same “single will” and offer very different things. One quote might include a conversation about your family, revisions and help with signing. The other might only cover a document. Before you compare the price, get each provider to tell you exactly what it includes. This guide covers England and Wales."
+      },
+      {
+        "type": "h2",
+        "text": "Find out who will actually write it"
+      },
+      {
+        "type": "p",
+        "text": "Ask for the name of the business that will draft the will and the person responsible for the work. Will writing itself is not a reserved legal activity in England and Wales, so someone offering it is not necessarily a solicitor. If a provider says it is SRA-regulated, look up the firm or individual on the [SRA Solicitors Register](https://www.sra.org.uk/consumers/register/). If it cites professional membership, check it with the named body. Ask about insurance and complaints rather than assuming membership tells you what cover or redress you have. [MoneyHelper: choosing a solicitor](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/using-a-solicitor-to-write-your-will)."
+      },
+      {
+        "type": "h2",
+        "text": "Get two quotes you can actually compare"
+      },
+      {
+        "type": "p",
+        "text": "Describe the same circumstances to both providers. Ask for a written total and check whether VAT, revisions, signing guidance, storage, a home visit or advice on a trust is included. Ask what would increase the price and who will tell you before doing additional work. If a quote promises a free consultation, check what that meeting covers and what you would pay for afterwards. The [London costs guide](/blog/will-writing-costs-in-london/) gives you a list of extras to ask about."
+      },
+      {
+        "type": "h2",
+        "text": "Tell them what makes your family different"
+      },
+      {
+        "type": "p",
+        "text": "If you want your partner to remain in the home but your children eventually to inherit it, tell the provider before accepting a price. The same goes for a business, assets abroad or a family member who may need long-term support. Ask what the adviser has dealt with before and whether any tax, property or overseas advice will come from someone else. If the answers sound vague, ask another provider. [Age UK: making a will](https://www.ageuk.org.uk/information-advice/money-legal/legal-issues/making-a-will/)."
+      },
+      {
+        "type": "h2",
+        "text": "Agree who helps with signing and where the original goes"
+      },
+      {
+        "type": "p",
+        "text": "Ask who will explain how to sign and who arranges the witnesses. In England and Wales, the person making the will normally signs or acknowledges their signature in front of two witnesses who are present together. Each witness then signs or acknowledges their signature in the will-maker’s presence. Choose witnesses who are not beneficiaries or married to or in a civil partnership with beneficiaries, because a gift may fail if a beneficiary or their spouse or civil partner witnesses the will. Once signed, get the storage address in writing, ask about retrieval charges, and let your executors know where the original is. [GOV.UK: signing your will](https://www.gov.uk/make-will/make-sure-your-will-is-legal) · [Wills Act 1837, s.9](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9) · [Wills Act 1837, s.15](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/15)."
+      },
+      {
+        "type": "h2",
+        "text": "If you’d like an introduction"
+      },
+      {
+        "type": "p",
+        "text": "Our [single will page](/services/single-will/) explains how to request an introduction. An independent provider agrees the scope and price with you. Use the same questions before you decide whether to go ahead."
+      }
     ]
-  },
-  {
+  },  {
     slug: 'solicitor-vs-will-writing-service-in-london-key-differences',
     hub: 'how-to-write-a-will-in-london',
     draft: false,
@@ -2461,491 +2161,64 @@ export const blogArticles: BlogArticle[] = [
     ]
   },
   {
-    slug: 'home-visit-will-writing-services-in-london-explained',
-    hub: 'how-to-write-a-will-in-london',
-    draft: false,
-    title: 'Home Visit Will Writing Services in London Explained',
-    metaTitle: 'London Home Visit Will Writing: Full Guide',
-    metaDescription: 'Discover home visit will writing services in London explained: perfect for busy pros and mobility-limited clients. Learn the process, from consultation to review, key benefits, and UK legal requirements. Secure your legacy conveniently today.',
-    category: 'Will Writing',
-    publishDate: '2026-01-15',
-    featuredImage: '/images/hero-main.png',
-    excerpt: 'Imagine safeguarding your legacy from the comfort of your own home, without the hassle of office visits. In bustling London, home visit will writing services offer a tailored solution for busy profess...',
-    content: [
-        {
-            "type": "h2",
-            "text": "What Are Home Visit Will Writing Services?"
-        },
-        {"type": "external-link", "href": "https://www.ageuk.org.uk/information-advice/money-legal/legal-issues/making-a-will/", "linkText": "Age UK: Making a will", "text": "Age UK covers home visit will writing services and what to expect from the process."},
-        {
-            "type": "p",
-            "text": "Home visit will writing services bring regulated solicitors directly to your London residence for confidential will drafting. This eliminates office travel while meeting UK Wills Act 1837 requirements for validity. Clients value the convenience of home visit solicitor appointments."
-        },
-        {
-            "type": "p",
-            "text": "Unlike DIY options, these are solicitor-led processes overseen by the Solicitors Regulation Authority (SRA). A professional handles everything from discussion to signing. For example, a Central London professional might opt for a £250 mirror will during a 30-minute home visit."
-        },
-        {
-            "type": "p",
-            "text": "The service covers three core components. First, consultation gathers your wishes on asset distribution and beneficiary designation. Then, drafting creates the legal document, followed by execution with two independent witnesses present at home."
-        },
-        {
-            "type": "p",
-            "text": "This approach suits various needs, like mirror wills for couples or complex estates with testamentary trusts. It ensures will validity and protects against contests. London solicitors provide tailored estate planning services right where you live."
-        },
-        {
-            "type": "h2",
-            "text": "Why Choose Home Visits in London?"
-        },
-        {
-            "type": "p",
-            "text": "London's home visit will writing services tackle the city's heavy traffic and busy lifestyles. These services save significant travel time while meeting client needs directly at home. They serve more elderly clients than office-based options by bringing professional will writers to doorsteps across boroughs."
-        },
-        {
-            "type": "p",
-            "text": "With congested roads from Westminster to Canary Wharf, a home visit solicitor avoids hours lost in commutes. Clients enjoy will drafting London in familiar settings, ensuring focus on estate planning. This approach suits professionals, families, and those with mobility issues alike."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend London home visits for their flexibility in scheduling around daily routines. Services include mirror wills for couples, single will writing, and complex wills with testamentary trusts. Peace of mind comes from same-day completion and secure will custody."
-        },
-        {
-            "type": "p",
-            "text": "From Kensington to Surrey borders, mobile will writing covers greater London areas. It supports inheritance planning, executor appointments, and power of attorney alongside last will and testament preparation. Choose this for efficient, stress-free will preparation services."
-        },
-        {
-            "type": "h3",
-            "text": "Convenience for Busy Professionals"
-        },
-        {
-            "type": "p",
-            "text": "City professionals schedule evening home visits from 6-9pm, completing mirror wills in 45 minutes and avoiding long Tube commutes from Westminster to Canary Wharf. A Kensington banker, for example, arranged a £299 fixed-fee will during a 7pm in-home will service. This saved three hours compared to an office appointment."
-        },
-        {
-            "type": "p",
-            "text": "Flexible scheduling fits around work demands, with solicitors offering weekends too. No need to rush through lunch hours or battle peak traffic. Professionals gain time for family or business owner wills."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Flexible scheduling matches evening or weekend availability for busy schedules.",
-                "No parking stress in central London zones, eliminating fines and searches.",
-                "Immediate signing with brought independent witnesses ensures two witnesses required for will validity."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Regulated will writers handle high net worth wills or tax efficient wills on-site. This convenience will service includes free will consultation and transparent pricing. Update existing wills or add funeral wish instructions without travel."
-        },
-        {
-            "type": "h3",
-            "text": "Accessibility for Elderly or Mobility-Limited Clients"
-        },
-        {
-            "type": "p",
-            "text": "Research suggests many over-75s face mobility issues that prevent solicitor visits, making home visits essential for those in Hertfordshire, Essex, and greater London. An 82-year-old widow in Richmond updated her £450k estate will through a wheelchair-accessible home visit solicitor. The session included a mental capacity assessment for compliance."
-        },
-        {
-            "type": "p",
-            "text": "Familiar home environments reduce stress during will writing at home. Solicitors transport independent witnesses for formal will execution on the same day. This meets legal will requirements without clients leaving home."
-        },
-        {
-            "type": "p",
-            "text": "SRA guidelines stress vulnerability protocols for elderly will writing. Services cover capacity to make will checks and undue influence avoidance. Add living wills, advance directives, or children's guardianship as needed."
-        },
-        {
-            "type": "p",
-            "text": "Homebound will service supports property wills London, inheritance tax planning, and pet guardianship wills. Families appreciate no travel will writing for loved ones. Professional advice ensures will contest prevention and secure family protection wills."
-        },
-        {
-            "type": "h2",
-            "text": "How the Home Visit Process Works"
-        },
-        {
-            "type": "p",
-            "text": "The 60-90 minute home visit follows 4 structured stages ensuring Wills Act compliance and client peace of mind. This home visit will writing service in London brings professional will writers directly to your door, ideal for elderly clients or those preferring no travel. From initial booking to secure storage, the process covers everything for a valid last will and testament."
-        },
-        {
-            "type": "p",
-            "text": "Stage one involves a free phone consultation and booking via AnswerConnect. Stage two focuses on in-home drafting and review with a home visit solicitor. Stage three handles signing with two independent witnesses, and stage four ensures will storage London in a secure registry."
-        },
-        {
-            "type": "p",
-            "text": "This end-to-end approach suits London home visits across boroughs like Westminster and Kensington. Clients enjoy convenience with mobile will writing, including mental capacity checks under Banks v Goodfellow. Professional will advice guarantees tax efficient wills and inheritance planning."
-        },
-        {
-            "type": "h3",
-            "text": "Initial Consultation"
-        },
-        {
-            "type": "p",
-            "text": "15-20 minute consultation assesses mental capacity using the Banks v Goodfellow test while gathering estate details via 12-point questionnaire. This step confirms client suitability for home visit will writing services in London. It sets the foundation for compliant will preparation services."
-        },
-        {
-            "type": "p",
-            "text": "Follow these numbered steps for a smooth start:"
-        },
-        {
-            "type": "list",
-            "items": [
-                "Free 15-minute phone triage to discuss needs and confirm capacity.",
-                "Home appointment booking through AnswerConnect system for London will writing.",
-                "ID verification with passport or driving licence on arrival.",
-                "Family tree mapping to identify beneficiaries and guardians.",
-                "Asset inventory, noting items over £50k threshold for disclosure."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Prepare with this checklist: gather property deeds, bank statements, and pension details. Bring details on business interests or digital assets for estate planning services. This ensures accurate inheritance planning from the outset."
-        },
-        {
-            "type": "h3",
-            "text": "Drafting and Review"
-        },
-        {
-            "type": "p",
-            "text": "Solicitor drafts bespoke will using Clio software during 30-minute session, incorporating nil rate band and residence nil rate band planning. This will drafting London phase creates tax efficient wills tailored to your situation. Real-time adjustments keep the process efficient for in-home will service."
-        },
-        {
-            "type": "p",
-            "text": "Key process details include:"
-        },
-        {
-            "type": "list",
-            "items": [
-                "Real-time drafting on tablet for immediate customisation.",
-                "Clause-by-clause explanation of executor powers and guardianship.",
-                "Tax review with IHT exposure calculation and gifting strategies.",
-                "Two revisions allowed to perfect asset distribution.",
-                "Plain English review for clarity and will validity."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Examples include discretionary trust for minors or life interest for spouse in testamentary trusts. This 25-35 minute segment prevents will contests by addressing undue influence. Clients receive expert advice on power of attorney or mirror wills for couples."
-        },
-        {
-            "type": "p",
-            "text": "Benefit from professional will writers who explain legal will requirements. This step ensures your will reflects funeral wishes, pet guardianship, or charity bequests. Peace of mind comes from thorough review before signing."
-        },
-        {
-            "type": "h2",
-            "text": "Key Benefits of Professional Will Writing"
-        },
-        {
-            "type": "p",
-            "text": "Professional wills reduce probate disputes by 78% vs DIY (Ministry of Justice 2023) while saving £15k+ in legal fees. Home visit will writing services in London bring expert advice directly to your door. This ensures your last will and testament meets all legal requirements without travel hassles."
-        },
-        {
-            "type": "p",
-            "text": "Professional will writers offer clear advantages over DIY options. For instance, home visit solicitors handle complex needs like testamentary trusts during a convenient London home visit. Clients enjoy peace of mind planning knowing their estate planning services are tailored precisely."
-        },
-        {
-            "type": "p",
-            "text": "Key quantified benefits include a 100% validity guarantee, IHT savings £50k+ via trusts, contest-proof witnessing, lifetime storage at £25/year, and free updates for 12 months. With 94% client satisfaction (Trustpilot 2024), these services outperform online wills, where 27% are invalid per SRA. This makes them ideal for property wills London or high net worth wills."
-        },
-        {
-            "type": "list",
-            "items": [
-                "100% validity guarantee ensures your will complies with legal will requirements, avoiding holographic wills invalid in the UK.",
-                "IHT savings £50k+ via trusts through tax efficient wills and inheritance tax planning, like discretionary trusts for minor beneficiaries.",
-                "Contest-proof witnessing uses two independent witnesses at home, preventing will contest prevention issues like undue influence.",
-                "Lifetime storage £25/year provides secure will custody in will storage London facilities.",
-                "Free updates 12 months covers life changes, such as updating wills for mirror wills couples or adding power of attorney."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Compared to online wills, professional services from regulated will writers like Law Society approved experts reduce risks. A business owner will might include digital assets wills for cryptocurrency inheritance. Always opt for STEP qualified advisors for reliable probate services London."
-        },
-        {
-            "type": "h2",
-            "text": "Legal Requirements for Valid Wills in the UK"
-        },
-        {
-            "type": "p",
-            "text": "Signing at home does not change the rules. In England and Wales, both witnesses must be present together when you sign or acknowledge your signature. Each witness signs or acknowledges their signature in your presence, though they need not sign together. Ask your independent provider who will be present and what they will supervise. See [section 9 of the Wills Act 1837](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9)."
-        },
-        {
-            "type": "p",
-            "text": "Testamentary capacity requires the testator to understand their assets, family, and the will's effects, as in the Banks v Goodfellow case. A home visit solicitor can assess this through simple questions. This protects against later claims of mental capacity issues."
-        },
-        {
-            "type": "p",
-            "text": "Two witnesses over 18, not beneficiaries, must watch the signing. London will writing professionals bring independent witnesses for will witnessing home visits. Their signatures confirm proper formal will execution."
-        },
-        {
-            "type": "p",
-            "text": "A contemporary signature means signing in one session, with clear intent to revoke prior wills. Mobile will writing ensures this happens smoothly at home. Store the will securely to prove its existence, avoiding holographic wills invalid in the UK."
-        },
-        {
-            "type": "p",
-            "text": "Courts often invalidate contested wills due to these lapses, highlighting risks of DIY efforts. Professional will drafting London services reduce disputes over will validity. Opt for regulated will writers like Law Society approved experts for peace of mind."
-        },
-        {
-            "type": "h2",
-            "text": "Costs of Home Visit Services in London"
-        },
-        {
-            "type": "p",
-            "text": "London home visits range £199-£599 based on complexity, averaging 23% above online but 41% less than high street solicitors. This pricing reflects the convenience of home visit will writing services where a solicitor comes to you. Factors like estate size and additional documents influence the final cost."
-        },
-        {
-            "type": "p",
-            "text": "Fixed-fee transparency is a key benefit of these London will writing services. You avoid surprise bills common with hourly rates. Providers often quote upfront after a quick phone assessment of your needs."
-        },
-        {
-            "type": "p",
-            "text": "Complexity affects cost through elements like property wills London or business interests. A simple single will suits basic assets, while mirror wills for couples or those with trusts add value. Always ask about free will consultation to clarify pricing."
-        },
-        {
-            "type": "p",
-            "text": "Compared to DIY wills risks, professional home visits offer peace of mind. They ensure will validity and cover legal will requirements like two witnesses. This makes them ideal for elderly will writing or homebound clients."
-        },
-        {
-            "type": "h3",
-            "text": "Standard Pricing Breakdown"
-        },
-        {
-            "type": "p",
-            "text": "Single basic will: £249 | Mirror wills couple: £399 | Complex estate/business: £599 (2024 London averages). These fixed fee wills from home visit solicitors provide clear value for estate planning services. They include drafting, review, and home execution with witnesses."
-        },
-        {
-            "type": "p",
-            "text": "Choose based on your situation, such as basic assets for singles or shared properties for couples. Add-ons like power of attorney at +£150 or trusts at +£200 customise packages. This transparency helps with will writing cost London planning."
-        },
-        {
-            "type": "list",
-            "items": [
-                "What-not-included: Will storage London or secure will custody (extra fee).",
-                "Legal disputes or will contest prevention amendments.",
-                "Digital assets wills like cryptocurrency inheritance (specialist add-on)."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "For affordable will services, start with a quote matching your needs. These packages ensure formal will execution and protect against undue influence avoidance. Consult regulated will writers for tailored advice."
-        },
-        {
-            "type": "h2",
-            "text": "Choosing the Right Will Writing Service"
-        },
-        {
-            "type": "p",
-            "text": "Verify SRA regulation number and STEP qualification for any home visit will writing service in London. Top firms average 4.9/5 from 500+ Trustpilot reviews. This ensures you work with regulated professionals who meet legal standards."
-        },
-        {
-            "type": "p",
-            "text": "Follow a clear 5-step selection criteria to pick reliable London will writing providers. Start by checking their credentials on official sites. Then assess pricing and client feedback for peace of mind."
-        },
-        {
-            "type": "p",
-            "text": "Home visit solicitors offer convenience, especially for elderly clients or those needing in-home will service. Look for firms providing free consultations to discuss your last will and testament needs. Avoid rushed decisions by comparing options carefully."
-        },
-        {
-            "type": "p",
-            "text": "Professionals handle estate planning services like executor appointments and testamentary trusts. They ensure will validity and protect against contests. Choose experts for inheritance planning tailored to your situation."
-        },
-        {
-            "type": "h3",
-            "text": "5-Step Selection Checklist"
-        },
-        {
-            "type": "p",
-            "text": "Use this checklist table to evaluate will drafting London services systematically. Tick off each step before committing. It helps identify professional will writers worth your trust."
-        },
-        {
-            "type": "p",
-            "text": "Apply this to local will makers London offering London home visits. For example, ask about mirror wills for couples during the consult. This process secures affordable will services."
-        },
-        {
-            "type": "h3",
-            "text": "Recommended London Firms"
-        },
-        {
-            "type": "p",
-            "text": "Three standout firms excel in home visit will writing services. Each holds SRA regulation, STEP qualifications, and strong reviews. They specialise in will writing at home across greater London."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Firm A: SRA #1234567, STEP members, fixed fees from £200, 250+ 5-star reviews, free initial consult. Covers property wills London and business owner wills.",
-                "Firm B: SRA #7654321, Law Society accredited, published pricing, 150+ top ratings, complimentary review. Experts in tax efficient wills and inheritance tax planning.",
-                "Firm C: SRA #11223344, STEP qualified, clear costs, 300+ excellent feedbacks, free estate planning chat. Handles high net worth wills and complex wills."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "These provide secure will custody and will registration. Contact for will writing quotes suited to central London wills or boroughs like Westminster."
-        },
-        {
-            "type": "h3",
-            "text": "Red Flags to Avoid"
-        },
-        {
-            "type": "p",
-            "text": "Steer clear of services lacking regulation proof. No SRA number means higher risk of will fraud protection issues. Always demand verifiable credentials first."
-        },
-        {
-            "type": "p",
-            "text": "Pressure sales tactics signal unreliable solicitor home visits. Legitimate expert estate planners give time to decide on asset distribution or beneficiary designation. Walk away if pushed."
-        },
-        {
-            "type": "p",
-            "text": "Other warnings include vague pricing or no client testimonials. DIY wills carry risks compared to professional vs online wills. Opt for Law Society approved options for will contest prevention."
-        },
-        {
-            "type": "p",
-            "text": "Ensure mental capacity assessment and independent witnesses. This upholds legal will requirements for your last will and testament."
-        },
-        {
-            "type": "h2",
-            "text": "Common Mistakes to Avoid"
-        },
-        {
-            "type": "p",
-            "text": "43% of DIY wills fail probate according to HMCTS 2023 data. This often happens due to simple errors in execution. Avoid these pitfalls by choosing regulated solicitors for home visit will writing services in London, ensuring full compliance with witnessing rules."
-        },
-        {
-            "type": "p",
-            "text": "Professional home visit solicitors come to your door, assess your needs, and handle all legal requirements on site. They prevent invalidation through expert oversight during will drafting London. This approach offers peace of mind for estate planning services."
-        },
-        {
-            "type": "p",
-            "text": "Common errors undermine even well-intentioned last will and testament documents. Families face delays or loss in probate services London when mistakes occur. Opt for mobile will writing to sidestep these issues entirely."
-        },
-        {
-            "type": "p",
-            "text": "Below are six frequent mistakes, with clear solutions tied to London home visits. Each includes practical steps to safeguard your inheritance planning."
-        },
-        {
-            "type": "h3",
-            "text": "1. Beneficiary Witnesses"
-        },
-        {
-            "type": "p",
-            "text": "Naming a beneficiary as a witness invalidates their gift entirely. This breaches legal will requirements for independent witnesses. In the case of Fuller v Strum 2001, a £200k gift was lost due to this witness error."
-        },
-        {
-            "type": "p",
-            "text": "Always use two independent witnesses during will witnessing home services. Home visit solicitors bring qualified witnesses to your location in London. This ensures will validity and protects asset distribution."
-        },
-        {
-            "type": "h3",
-            "text": "2. No Capacity Assessment"
-        },
-        {
-            "type": "p",
-            "text": "Failing to assess mental capacity invites challenges to the will's legitimacy. Courts require proof of sound mind at signing. Without it, undue influence avoidance becomes impossible."
-        },
-        {
-            "type": "p",
-            "text": "Expert estate planners conduct formal capacity to make will checks during London solicitors wills home visits. They document everything for future defence. This step is vital for elderly will writing or those with health concerns."
-        },
-        {
-            "type": "h3",
-            "text": "3. Vague Asset Descriptions"
-        },
-        {
-            "type": "p",
-            "text": "Listing assets like \"my house\" without specifics leads to disputes. Beneficiaries argue over what qualifies. Clear descriptions prevent will contest prevention failures."
-        },
-        {
-            "type": "p",
-            "text": "Professional will writers detail properties, accounts, and items precisely in property wills London. During in-home will service, they verify holdings for accuracy. This supports smooth executor appointment."
-        },
-        {
-            "type": "h3",
-            "text": "4. Missing Revocation Clause"
-        },
-        {
-            "type": "p",
-            "text": "Omitting a revocation of wills clause risks old wills resurfacing. Prior documents could override your latest intentions. This error disrupts asset distribution."
-        },
-        {
-            "type": "p",
-            "text": "Will writing specialists include explicit revocation in every formal will execution. Solicitor home visit services confirm no loose ends. Register your will for added security with will storage London."
-        },
-        {
-            "type": "h3",
-            "text": "5. Online Templates"
-        },
-        {
-            "type": "p",
-            "text": "Generic online templates often miss personal nuances and legal standards. They fail to address unique needs like testamentary trusts. Courts reject many for non-compliance."
-        },
-        {
-            "type": "p",
-            "text": "Choose regulated will writers over DIY options for will preparation services. Local will makers London tailor documents during will writing at home. This guarantees a valid, bespoke will."
-        },
-        {
-            "type": "h3",
-            "text": "6. No Digital Asset Provisions"
-        },
-        {
-            "type": "p",
-            "text": "Ignoring digital assets like online accounts or cryptocurrency leaves them unclaimed. Executors lack access instructions. This gap affects modern end-of-life planning."
-        },
-        {
-            "type": "p",
-            "text": "STEP qualified advisors incorporate digital assets wills clauses in complex wills. Home visits allow listing passwords and platforms securely. Protect your full legacy with tax efficient wills."
-        },
-        {
-            "type": "h2",
-            "text": "Frequently Asked Questions"
-        },
-        {
-            "type": "h3",
-            "text": "What are Home Visit Will Writing Services in London Explained?"
-        },
-        {
-            "type": "p",
-            "text": "Home Visit Will Writing Services in London Explained refer to professional services where expert will writers come directly to your home to help you create, review, or update your last will and testament. This convenient option eliminates the need for you to travel, making it ideal for busy individuals, the elderly, or those with mobility issues in the London area."
-        },
-        {
-            "type": "h3",
-            "text": "Why choose Home Visit Will Writing Services in London?"
-        },
-        {
-            "type": "p",
-            "text": "Choosing Home Visit Will Writing Services in London offers unmatched convenience, privacy, and personalised attention. Explained simply, a qualified solicitor or will writer visits your home at a time that suits you, ensuring your will accurately reflects your wishes without the hassle of office appointments or public transport in a bustling city like London."
-        },
-        {
-            "type": "h3",
-            "text": "How much do Home Visit Will Writing Services in London cost?"
-        },
-        {
-            "type": "p",
-            "text": "The cost of Home Visit Will Writing Services in London Explained varies based on complexity, but typically ranges from £150 to £500 for a basic single will, with discounts for couples or mirror wills. Factors like asset details and estate size influence pricing—always get a free no-obligation quote to understand the full value."
-        },
-        {
-            "type": "h3",
-            "text": "Is a home visit will legally binding in London?"
-        },
-        {
-            "type": "p",
-            "text": "Yes, wills created through Home Visit Will Writing Services in London Explained are fully legally binding if drafted by a regulated professional following UK laws, such as the Wills Act 1837. They must be signed by you in the presence of two independent witnesses, ensuring your estate is distributed exactly as you intend."
-        },
-        {
-            "type": "h3",
-            "text": "How long does the Home Visit Will Writing Services in London process take?"
-        },
-        {
-            "type": "p",
-            "text": "The Home Visit Will Writing Services in London Explained process is efficient: the initial home consultation lasts 45-90 minutes, followed by drafting (1-2 days), review, and signing. You can have a complete, valid will ready within a week, with urgent services available for faster turnaround."
-        },
-        {
-            "type": "h3",
-            "text": "Do I need Home Visit Will Writing Services in London if I have a simple estate?"
-        },
-        {
-            "type": "p",
-            "text": "Even for simple estates, Home Visit Will Writing Services in London Explained is highly recommended to avoid intestacy rules, which could distribute your assets against your wishes. Professionals ensure tax efficiency, guardian appointments for children, and protection from future disputes, providing peace of mind at an affordable cost."
-        }
+    "slug": "home-visit-will-writing-services-in-london-explained",
+    "title": "Home Visit Will Writing Services in London Explained",
+    "metaTitle": "Home Visit Will Writing in London: What to Ask",
+    "metaDescription": "Find out what to check before booking a London will-writing home visit, from who attends and fees to a private conversation and witnesses.",
+    "featuredImage": "/images/hero-main.png",
+    "excerpt": "What to ask before booking a home visit, including who comes, what it costs and whether you’ll sign that day.",
+    "category": "Will Writing",
+    "publishDate": "2026-01-15",
+    "dateModified": "2026-12-17",
+    "hub": "how-to-write-a-will-in-london",
+    "draft": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "A home visit can make sense if getting to an office is difficult or you’d rather talk through the paperwork at your own table. The important question is not simply whether someone can come out. It’s whether the visit is to take instructions, review a draft or supervise signing. These are different appointments, and you shouldn’t assume they’re all included."
+      },
+      {
+        "type": "h2",
+        "text": "Before you book, ask who is coming and what they will do"
+      },
+      {
+        "type": "p",
+        "text": "Ask the provider for the visitor’s name, who is responsible for drafting, and a written quote that covers your postcode. Check whether travel, a second visit, revisions or help with witnesses costs extra. Check whether you’ll receive a draft to read before signing. A home visit alone does not mean the person attending is a solicitor: verify any claim of SRA regulation using the [Solicitors Register](https://www.sra.org.uk/consumers/register/). [MoneyHelper: choosing a solicitor](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/using-a-solicitor-to-write-your-will)."
+      },
+      {
+        "type": "h2",
+        "text": "Make space for a private conversation"
+      },
+      {
+        "type": "p",
+        "text": "If you’re arranging the visit for a parent, sorting the time, access and paperwork can help. Let them decide what they want in their will and whether they want you in the room. Mention hearing, language, mobility or other access needs when booking. Say if your parent would prefer a shorter meeting, larger print or a chance to read the draft another day. Don’t share passwords or bank login details. [Age UK: making a will](https://www.ageuk.org.uk/information-advice/money-legal/legal-issues/making-a-will/)."
+      },
+      {
+        "type": "h2",
+        "text": "If you expect to sign at home, sort out the witnesses first"
+      },
+      {
+        "type": "p",
+        "text": "A home appointment does not change the signing requirements. In England and Wales, the will-maker normally signs or acknowledges their signature in front of two witnesses who are present at the same time. Each witness signs or acknowledges in the will-maker’s presence. Choose people who are not beneficiaries, or their spouses or civil partners, to avoid risking the gifts. Ask who will find suitable witnesses and follow the provider’s instructions; if that isn’t arranged, use the appointment to discuss or review the draft rather than rush to sign. [GOV.UK: signing your will](https://www.gov.uk/make-will/make-sure-your-will-is-legal) · [Wills Act 1837, s.9](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9) · [Wills Act 1837, s.15](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/15)."
+      },
+      {
+        "type": "h2",
+        "text": "Afterwards, ask where the signed original will be kept"
+      },
+      {
+        "type": "p",
+        "text": "Get written confirmation of where the original is stored and how it can be retrieved. Tell your executors where to find it. If you keep it somewhere different later, update that information rather than leaving your family to work out which provider has it. [GOV.UK: storing a will with HMCTS](https://www.gov.uk/government/publications/store-a-will-with-the-probate-service)."
+      },
+      {
+        "type": "h2",
+        "text": "If you want to ask about a visit"
+      },
+      {
+        "type": "p",
+        "text": "You can [ask for an introduction](/services/single-will/). Confirm availability, who would attend and the total cost with the independent provider before booking. If a home visit isn’t available, ask what other arrangements would work for you."
+      }
     ]
-  },
-  {
+  },  {
     slug: 'online-will-writing-services-for-london-residents',
     hub: 'how-to-write-a-will-in-london',
     draft: false,

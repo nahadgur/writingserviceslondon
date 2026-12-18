@@ -3352,461 +3352,62 @@ export const blogArticles: BlogArticle[] = [
     ]
   },
   {
-    slug: 'lasting-power-of-attorney-and-will-writing-services-in-london',
-    hub: 'lasting-power-of-attorney-guide',
-    draft: false,
-    title: 'Why Pair a Lasting Power of Attorney With Your Will',
-    metaTitle: 'Pairing an LPA With Your Will: Why It Matters',
-    metaDescription: 'A will takes effect after death; a lasting power of attorney protects you while you are alive. Why London families set up both together, and the gap an LPA fills.',
-    category: 'Will Writing',
-    publishDate: '2026-01-15',
-    featuredImage: '/images/lasting-power-of-attorney.png',
-    excerpt: 'A will only takes effect after death. A lasting power of attorney covers the years before, when you may be unable to make your own decisions. Here is why London families set up both.',
-    content: [
-        {
-            "type": "h2",
-            "text": "Understanding Lasting Power of Attorney (LPA)"
-        },
-        {"type": "external-link", "href": "https://www.gov.uk/power-of-attorney", "linkText": "GOV.UK: Lasting power of attorney", "text": "The full registration process and official forms are available on GOV.UK."},
-        {
-            "type": "p",
-            "text": "A Lasting Power of Attorney (LPA) is a legal document under the Mental Capacity Act 2005 allowing you to appoint trusted individuals to manage your financial affairs, property, or health and welfare decisions if you lose mental capacity."
-        },
-        {
-            "type": "p",
-            "text": "This gives you control over future estate planning in London. You name a donor as yourself, the person granting powers. An attorney acts on your behalf, while a certificate provider confirms you understand the process."
-        },
-        {
-            "type": "p",
-            "text": "Consider a 68-year-old Londoner planning for dementia. She appoints her daughter as attorney for property and financial affairs LPA and health decisions. This avoids court involvement later."
-        },
-        {
-            "type": "p",
-            "text": "Register your LPA with the Office of the Public Guardian (OPG). It ensures smooth handling of bills, property sales, or medical choices. Early setup protects your family from delays in end of life planning."
-        },
-        {
-            "type": "h3",
-            "text": "Types of LPA"
-        },
-        {
-            "type": "p",
-            "text": "There are two main types of Lasting Power of Attorney: Property and Financial Affairs LPA (LP1F) for managing bank accounts, property sales, and bills; and Health and Welfare LPA (LP1H) for medical treatment and care decisions."
-        },
-        {
-            "type": "p",
-            "text": "Choose based on your needs in London estate planning. A Property LPA helps sell a flat during incapacity. Health LPA guides care home choices or treatments."
-        },
-        {
-            "type": "p",
-            "text": "Many opt for both types together. This covers financial affairs and health welfare fully. Consult a London solicitor for tailored advice on forms and registration."
-        },
-        {
-            "type": "h3",
-            "text": "When LPA is Essential"
-        },
-        {
-            "type": "p",
-            "text": "LPAs become essential when mental capacity declines due to dementia, stroke, or accidents, preventing Court of Protection applications that involve high costs and delays."
-        },
-        {
-            "type": "p",
-            "text": "Key triggers include a dementia diagnosis, stroke recovery, brain injury from accidents, pre-surgery planning, or reaching age 70 for proactive steps. The MCA 2005 Code of Practice stresses early preparation. This follows Mental Capacity Act principles."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Dementia planning to appoint attorneys for daily finances.",
-                "Stroke recovery to handle property affairs without court.",
-                "Brain injury cases for health welfare decisions.",
-                "Pre-surgery setup for temporary incapacity.",
-                "Age 70+ reviews for family protection."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "One London couple protected their £800,000 home with an LPA, avoiding £20,000 in deputyship fees. Without it, courts appoint deputies, slowing asset protection. Pair LPA with will writing services for full succession planning."
-        },
-        {
-            "type": "h2",
-            "text": "Will Writing Essentials"
-        },
-        {
-            "type": "p",
-            "text": "A professionally drafted will ensures your assets are distributed exactly as intended, avoiding intestacy rules that give 50% to spouse and split remainder among children regardless of your wishes. In will writing services in London, experts help appoint executors, name beneficiaries, and create trusts for smooth estate planning. This protects your inheritance from disputes."
-        },
-        {
-            "type": "p",
-            "text": "Many UK adults die without a will, facing harsh intestacy rules that ignore personal choices. A simple will suits estates under £150K with straightforward assets, while a complex will handles trusts, business assets, and IHT planning beyond the £325K nil rate band. London solicitors offer tailored will drafting to match your needs."
-        },
-        {
-            "type": "p",
-            "text": "Consider pairing your will with a lasting power of attorney for full end of life planning. This covers property and financial affairs plus health and welfare decisions. Professional will writers in central London ensure compliance with current laws."
-        },
-        {
-            "type": "p",
-            "text": "For cohabiting couples or unmarried partners, a will clarifies succession, as intestacy excludes them. Include funeral wishes and guardianship to safeguard family. Fixed fee services make affordable wills accessible without compromise."
-        },
-        {
-            "type": "h3",
-            "text": "Key Components of a Will"
-        },
-        {
-            "type": "p",
-            "text": "Every valid will must include: 1) Executor appointment (handles probate); 2) Specific legacies (£10K to charity); 3) Residuary estate distribution; 4) Guardianship clause for minors; 5) Funeral wishes. These elements form the core of will writing under the Wills Act 1837. London will lawyers ensure all parts meet legal standards."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Testator declaration: Confirms you are of sound mind and over 18, upholding mental capacity per Mental Capacity Act 2005.",
-                "Revocation clause: Cancels prior wills, preventing conflicts in estate administration.",
-                "Executor(s): Name primary and alternates, e.g., I appoint John Smith of 123 London SW1 as Executor, with powers for probate tasks."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Store your will in safe custody with a London solicitor. Add a codicil for minor changes, or revoke via new will. This structure supports succession planning effectively."
-        },
-        {
-            "type": "h3",
-            "text": "Common Will Mistakes to Avoid"
-        },
-        {
-            "type": "p",
-            "text": "DIY wills often lead to costly probate disputes, with errors causing delays in grant of probate or letters of administration. Seek professional will writers in London to sidestep these pitfalls. Expert legal advice ensures your testament holds up."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Ambiguous wording: Avoid to my children; specify names and shares to prevent contested wills.",
-                "No witness signatures: Wills without two witnesses are invalid, triggering court of protection involvement.",
-                "Outdated addresses: Update executor details to avoid tracing issues in estate administration."
-            ]
-        },
-        {
-            "type": "list",
-            "items": [
-                "No residuary clause: Leaves part of estate under intestacy rules, unfair to beneficiaries.",
-                "Joint wills: Inflexible for survivors; opt for mirror wills instead for couples.",
-                "No capacity statement: Include declaration to counter lack of capacity claims or undue influence."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "A Chelsea estate case saw family contest a will over alleged undue influence, leading to prolonged High Court battle. Use a certificate provider like in LPAs for proof. London probate solicitors review drafts to protect against will disputes, caveats, or fraudulent calumny."
-        },
-        {
-            "type": "h2",
-            "text": "Our Services in London"
-        },
-        {
-            "type": "p",
-            "text": "We provide complete LPA registration and professional will drafting services throughout London, including home visits in Westminster, Kensington, and City areas. Our fixed-fee structure covers LPA registration with OPG, professional will drafting, mirror wills, trusts, and probate applications. We serve Central, West, and North London with free initial consultations and home visits available for £50 extra."
-        },
-        {
-            "type": "p",
-            "text": "London clients benefit from our expertise in estate planning, including property and financial LPA, health and welfare LPA, and tax-efficient wills. We handle everything from inheritance tax planning to asset protection for families and vulnerable adults. Our solicitors ensure compliance with the Mental Capacity Act 2005 and OPG requirements."
-        },
-        {
-            "type": "p",
-            "text": "For will writing services in London, we offer simple wills, complex wills with discretionary trusts, and mirror wills for couples. Probate applications and estate administration complete our range, protecting beneficiaries from intestacy rules. Home visits make it easy for elderly clients in central London."
-        },
-        {
-            "type": "p",
-            "text": "Our London solicitor team provides practical advice on end-of-life planning, funeral wishes, and digital legacy management. We store wills in fireproof vaults and issue executor packs. Fixed prices mean no surprises for affordable wills and LPA services."
-        },
-        {
-            "type": "h3",
-            "text": "LPA Registration Process"
-        },
-        {
-            "type": "p",
-            "text": "The Office of the Public Guardian charges £92 to register an LPA. GOV.UK estimates 8 to 10 weeks for an error-free application. See the official registration guidance at https://www.gov.uk/power-of-attorney/register."
-        },
-        {
-            "type": "p",
-            "text": "Our lasting power of attorney service starts with a 60-minute client consultation to discuss scope of authority, preferences, and instructions. We assess mental capacity under MCA 2005, then complete LP1F for finances or LP1H for health. A professional certificate provider verifies capacity."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Client consultation (60 mins) to outline needs.",
-                "Capacity assessment per Mental Capacity Act.",
-                "Form completion using LP1F or LP1H.",
-                "Certificate provider signature (professional recommended).",
-                "Attorney acceptance forms signed.",
-                "Send original plus copies to OPG with fee.",
-                "Allow 8 to 10 weeks for an error-free application.",
-                "OPG issues reference number.",
-                "Store digital copies securely.",
-                "Provide activation instructions to donor."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Examples include appointing family for property affairs or a solicitor for business LPA. We offer severable LPA options and revocation advice. Fixed-fee LPA services ensure smooth registration for London clients."
-        },
-        {
-            "type": "h3",
-            "text": "Professional Will Drafting"
-        },
-        {
-            "type": "p",
-            "text": "Our professional will drafting service creates bulletproof legal documents compliant with Wills Act 1837, including tax-efficient trusts and IHT planning up to £500K nil rate band plus £175K residence nil rate band. Pricing starts at £250 for a simple will and £650 for complex wills, with £25/year storage. We tailor wills for cohabiting couples, unmarried partners, and business owners."
-        },
-        {
-            "type": "p",
-            "text": "The process begins with a discovery meeting to list assets, liabilities, beneficiaries, and executors. We calculate IHT using the £325K nil rate band and advise on gifting strategies. Trust selection follows, such as discretionary trusts for family protection or protective trusts against care fees."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Discovery meeting on assets and liabilities.",
-                "IHT calculation with £325K NRB.",
-                "Trust selection like discretionary or protective.",
-                "Draft review over 2 rounds.",
-                "Witnessed execution per Wills Act.",
-                "Secure storage in fireproof vault.",
-                "Executor pack with instructions."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "For mirror wills, couples align inheritance while retaining individual control. We include guardianship for minors, funeral wishes, and digital assets like crypto. Professional will writers ensure no contested will risks from lack of capacity or undue influence."
-        },
-        {
-            "type": "h2",
-            "text": "Why Choose London-Based Experts"
-        },
-        {
-            "type": "p",
-            "text": "London-based solicitors understand local property law, Land Registry procedures, and HMRC IHT rules specific to high-value estates in Westminster, Kensington, and Chelsea. They handle complexities like Kensington mews houses with unique title issues. This expertise ensures smooth estate planning and will drafting."
-        },
-        {
-            "type": "p",
-            "text": "Choosing experts close to home offers clear advantages in lasting power of attorney and will writing services. Local knowledge speeds up processes tied to London specifics. Here are five key benefits."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Local knowledge of London property title complexities, such as leasehold restrictions and Land Registry filings in dense urban areas.",
-                "Faster OPG and probate handling through established relationships with local agents at the Office of the Public Guardian.",
-                "Home visits tailored to Central London traffic, allowing flexible scheduling for LPA registration discussions.",
-                "Proximity to the Court of Protection for urgent matters like appointing deputies under the Mental Capacity Act 2005.",
-                "Extensive experience with high-value estates exceeding £1M, including IHT planning and trust setups."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "One client shared, \"Saved £45K IHT on Kensington mews house\" thanks to targeted tax planning. STEP accredited solicitors provide this level of precision in probate and succession planning."
-        },
-        {
-            "type": "p",
-            "text": "London solicitors excel in property and financial LPA for asset protection. They navigate inheritance tax rules for family protection and end-of-life planning effectively."
-        },
-        {
-            "type": "h2",
-            "text": "Legal Requirements and Compliance"
-        },
-        {
-            "type": "p",
-            "text": "LPAs require mental capacity assessment under MCA 2005 Section 9. Wills need testamentary capacity per Banks v Goodfellow (1870) and two independent witnesses per Wills Act 1837. These rules ensure valid lasting power of attorney and will writing in London."
-        },
-        {
-            "type": "p",
-            "text": "Under the MCA 2005 capacity test, donors must understand and retain information about their decisions. They need to weigh risks and appreciate consequences, especially for property and financial LPA or health and welfare LPA. Solicitors in London assess this during consultations to avoid later challenges."
-        },
-        {
-            "type": "p",
-            "text": "A LPA certificate provider must know the donor for two or more years. The Office of the Public Guardian rejects applications if this rule fails, as seen when a family member acted as provider in one case, leading to LPA rejection. Choose an impartial professional for compliance."
-        },
-        {
-            "type": "p",
-            "text": "Wills require two independent witnesses who are non-beneficiaries. OPG registration for LPAs involves submitting forms like LP1, LP1F, and LP1H after signing. London solicitors guide clients through these steps for smooth estate planning."
-        },
-        {
-            "type": "h3",
-            "text": "MCA 2005 Capacity Test"
-        },
-        {
-            "type": "p",
-            "text": "The MCA 2005 capacity test checks if donors can understand relevant information. They must retain it long enough to decide on lasting power of attorney matters. London solicitors apply this test during will drafting or LPA creation."
-        },
-        {
-            "type": "p",
-            "text": "For property and financial affairs, grasp assets, debts, and attorney powers. In health and welfare, understand care options and end-of-life preferences. Failures often stem from conditions like dementia, prompting Court of Protection involvement."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend documenting capacity assessments. Use the Mental Capacity Act Code of Practice for guidance. This protects against contested wills or LPA disputes in probate."
-        },
-        {
-            "type": "p",
-            "text": "Practical advice: Schedule assessments early in estate planning London. If capacity fluctuates, consider advance decisions alongside LPAs for vulnerable adults."
-        },
-        {
-            "type": "h3",
-            "text": "LPA Certificate Provider Rules"
-        },
-        {
-            "type": "p",
-            "text": "The LPA certificate provider must confirm the donor's capacity and lack of undue influence. They need to know the donor for two or more years. This prevents fraud in power of attorney setups."
-        },
-        {
-            "type": "p",
-            "text": "Family members often err by signing as providers, causing OPG rejections. In one case, a sibling's involvement led to a failed lasting power of attorney, delaying care arrangements. Select a friend or professional instead."
-        },
-        {
-            "type": "p",
-            "text": "Providers review forms and discuss donor intentions. Their statement goes on LP1 forms before signing. London will writing services help identify suitable providers."
-        },
-        {
-            "type": "p",
-            "text": "Actionable step: List potential providers during initial solicitor meetings. This ensures quick LPA registration with the Office of the Public Guardian."
-        },
-        {
-            "type": "h3",
-            "text": "Will Witnesses and Independence"
-        },
-        {
-            "type": "p",
-            "text": "Wills demand two independent witnesses present at signing, per Wills Act 1837. Witnesses must not be beneficiaries or spouses to avoid invalidation. This safeguards inheritance for London families."
-        },
-        {
-            "type": "p",
-            "text": "Examples include neighbours or work colleagues acting as witnesses. Beneficiaries signing nullify gifts, leading to intestacy rules application. Solicitors explain this in will writing London sessions."
-        },
-        {
-            "type": "p",
-            "text": "Witnesses attest the testator signed willingly and appeared capacitated. Store the will in safe custody post-witnessing. Digital photos of the process aid probate later."
-        },
-        {
-            "type": "p",
-            "text": "Tip: Organise witnessing at home visits in central London. This complies fully for complex wills with trusts or tax planning."
-        },
-        {
-            "type": "h3",
-            "text": "OPG Registration Process"
-        },
-        {
-            "type": "p",
-            "text": "OPG registration follows LPA execution for activation. Submit to the Office of the Public Guardian with fees and forms. Processing takes weeks, so plan ahead for emergency LPA needs."
-        },
-        {
-            "type": "p",
-            "text": "Common pitfalls include incomplete certificate provider sections or capacity doubts. Rejections occur if rules like the two-year knowledge aren't met. London solicitors resubmit corrected versions efficiently."
-        },
-        {
-            "type": "p",
-            "text": "Track status online after submission. Attorneys cannot act until registered. Pair with will storage for complete end-of-life planning."
-        },
-        {
-            "type": "p",
-            "text": "Advice: Use fixed-fee LPA services in London for hassle-free registration. This covers financial affairs and health welfare seamlessly."
-        },
-        {
-            "type": "h2",
-            "text": "Costs and Pricing Transparency"
-        },
-        {
-            "type": "p",
-            "text": "The Office of the Public Guardian registration fee is £92 per LPA. Ask for a current written quote for any preparation or other professional work, including what is included and whether VAT applies."
-        },
-        {
-            "type": "p",
-            "text": "These fixed fee LPA and will writing services in London ensure you know costs upfront. No surprises arise during estate planning. Clients appreciate this clarity for property and financial LPA or health and welfare LPA."
-        },
-        {
-            "type": "p",
-            "text": "Our no hidden fees policy covers everything from drafting to OPG registration. For example, a single LPA includes unlimited revisions and all paperwork. This approach suits busy Londoners handling financial affairs or end of life planning."
-        },
-        {
-            "type": "p",
-            "text": "Compared to solicitors charging £800+ for a basic LPA, our prices offer value. A free 30-minute consultation helps assess needs like mirror wills or probate. Transparency builds trust in will drafting and LPA London services."
-        },
-        {
-            "type": "h3",
-            "text": "Why Choose Fixed Fee Services in London"
-        },
-        {
-            "type": "p",
-            "text": "Fixed price services eliminate hourly billing surprises common with traditional solicitors. For a complex will with trusts, you pay £650 upfront, covering tax planning and guardianship clauses. This suits London clients focused on family protection."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend fixed fees for affordable wills and LPAs, especially amid rising care fees planning concerns. Our model includes home visits London or virtual consultations at no extra cost. It simplifies succession planning for unmarried partners or business owners."
-        },
-        {
-            "type": "p",
-            "text": "Avoid disputes over contested will costs by choosing transparent pricing. For instance, probate starts at £2,500 + VAT, handling letters of administration if needed. This protects assets from intestacy rules."
-        },
-        {
-            "type": "h3",
-            "text": "Free Consultation and No Hidden Fees"
-        },
-        {
-            "type": "p",
-            "text": "Start with a free initial consultation to discuss your lasting power of attorney needs. Cover topics like scope of authority, certificate provider, or revocation processes. No obligation follows this 30-minute session."
-        },
-        {
-            "type": "p",
-            "text": "Our no hidden fees policy means OPG fees and VAT are clearly stated. Unlike some online will services, we include professional reviews under MCA 2005 guidelines. This ensures mental capacity compliance for donors and attorneys."
-        },
-        {
-            "type": "p",
-            "text": "London solicitors often add charges for extras like will storage. We bundle these into fixed fees, supporting digital legacy planning for crypto assets or social media. Peace of mind comes standard."
-        },
-        {
-            "type": "h2",
-            "text": "Frequently Asked Questions"
-        },
-        {
-            "type": "h3",
-            "text": "What are Lasting Power of Attorney and Will Writing Services in London?"
-        },
-        {
-            "type": "p",
-            "text": "Lasting Power of Attorney (LPA) and Will Writing Services in London help individuals plan for the future by creating legal documents that ensure their wishes are respected. An LPA allows you to appoint someone to make decisions on your behalf if you lose mental capacity, while a will outlines how your assets should be distributed after your death. Professional services in London ensure these documents are tailored to your needs and comply with UK law."
-        },
-        {
-            "type": "h3",
-            "text": "How much do Lasting Power of Attorney and Will Writing Services in London cost?"
-        },
-        {
-            "type": "p",
-            "text": "The cost of Lasting Power of Attorney and Will Writing Services in London varies depending on the provider and complexity, typically ranging from £200-£500 for a basic will and £300-£600 per LPA (property/financial and health/welfare). Many London firms offer bundled packages for both services starting around £800, with fixed fees to avoid surprises. Always compare quotes from regulated solicitors."
-        },
-        {
-            "type": "h3",
-            "text": "Why choose professional Lasting Power of Attorney and Will Writing Services in London?"
-        },
-        {
-            "type": "p",
-            "text": "Professional Lasting Power of Attorney and Will Writing Services in London are provided by qualified solicitors who ensure your documents are legally valid, up-to-date, and personalised. DIY options risk errors that could lead to disputes or invalidation, especially with London's high property values and complex family dynamics. Experts also advise on tax efficiency and inheritance issues specific to the area."
-        },
-        {
-            "type": "h3",
-            "text": "How long does it take to set up Lasting Power of Attorney and Will Writing Services in London?"
-        },
-        {
-            "type": "p",
-            "text": "Allow 8 to 10 weeks for LPA registration if there are no mistakes in the application, according to GOV.UK. Ask separately about preparation time; it is not part of the stated registration period."
-        },
-        {
-            "type": "h3",
-            "text": "Do I need both a Lasting Power of Attorney and a Will from services in London?"
-        },
-        {
-            "type": "p",
-            "text": "Yes, Lasting Power of Attorney and Will Writing Services in London complement each other: an LPA covers decisions during your lifetime if incapacitated, while a will handles your estate after death. Without an LPA, the Court of Protection may intervene, which is costly. London providers recommend both for comprehensive planning, especially for property owners in the capital."
-        },
-        {
-            "type": "h3",
-            "text": "Can I update my Lasting Power of Attorney or Will using London services?"
-        },
-        {
-            "type": "p",
-            "text": "Yes, you can update or revoke a Lasting Power of Attorney or Will through specialist Will Writing Services in London. Wills are easily amended via codicils or new versions, while LPAs require notifying the OPG and attorneys. London's professional services handle revisions efficiently, ensuring changes reflect life events like marriage, divorce, or new assets."
-        }
+    "slug": "lasting-power-of-attorney-and-will-writing-services-in-london",
+    "hub": "lasting-power-of-attorney-guide",
+    "draft": false,
+    "title": "Why Pair a Lasting Power of Attorney With Your Will",
+    "metaTitle": "A Will and a Lasting Power of Attorney: Do You Need Both?",
+    "metaDescription": "A will deals with what happens after your death. A lasting power of attorney lets someone help while you’re alive. See what each does in England and Wales.",
+    "category": "Will Writing",
+    "publishDate": "2026-01-15",
+    "dateModified": "2026-12-18",
+    "featuredImage": "/images/lasting-power-of-attorney.png",
+    "excerpt": "A will and a lasting power of attorney answer different questions. Here is how to decide which documents you need and what to check before paying for help.",
+    "content": [
+      {
+        "type": "p",
+        "text": "If you name your daughter as executor in your will, that does not let her pay your bills if you are alive but unable to manage them. And naming her as your attorney does not put her in charge of your estate when you die. In England and Wales, a will and a lasting power of attorney (LPA) do two different jobs. [GOV.UK: making a will](https://www.gov.uk/make-will) · [GOV.UK: lasting power of attorney](https://www.gov.uk/power-of-attorney)"
+      },
+      {
+        "type": "h2",
+        "text": "While you’re alive: choose who can help"
+      },
+      {
+        "type": "p",
+        "text": "A registered property and financial affairs LPA can cover bills, banking and property. Depending on the instructions you set, your attorney can help before you lose capacity if you give permission. A health and welfare LPA is separate: it can only be used for decisions you cannot make yourself. The authority over life-sustaining treatment depends on the option you choose in the form. [Mental Capacity Act 2005, sections 9 and 11](https://www.legislation.gov.uk/ukpga/2005/9/section/11) · [Office of the Public Guardian: guide to making and registering an LPA](https://www.gov.uk/government/publications/lasting-power-of-attorney-forms/lp12-make-and-register-your-lasting-power-of-attorney-a-guide-web-version)"
+      },
+      {
+        "type": "p",
+        "text": "For example, you might trust your brother to deal with the bank and prefer someone else to speak about your care. You can consider different attorneys for the two roles and name replacements. If you already have an LPA, check which type it is and who can actually act. [Age UK: power of attorney](https://www.ageuk.org.uk/information-advice/money-legal/legal-issues/power-of-attorney/)"
+      },
+      {
+        "type": "h2",
+        "text": "After your death: say who gets what"
+      },
+      {
+        "type": "p",
+        "text": "A will lets you say who you want to inherit and name someone to administer your estate. It has to meet the legal requirements for making a valid will. In England and Wales, the signing and witnessing rules are set out in section 9 of the Wills Act 1837. If you die without a valid will, the intestacy rules apply to property that falls into your estate; there is no universal rule that a spouse simply gets half. [Wills Act 1837, section 9](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9) · [GOV.UK: who inherits if someone dies without a will](https://www.gov.uk/inherits-someone-dies-without-will)"
+      },
+      {
+        "type": "p",
+        "text": "If you live together but are not married or in a civil partnership, a partner does not inherit under the intestacy rules just because you live together. Also check how your home is owned: a share held as beneficial joint tenants normally passes to the survivor rather than under the will. [GOV.UK: joint property ownership](https://www.gov.uk/joint-property-ownership) · [Our guide for unmarried couples](/guides/will-for-unmarried-couples/)"
+      },
+      {
+        "type": "h2",
+        "text": "What to check before paying for either"
+      },
+      {
+        "type": "p",
+        "text": "You do not have to buy a will and two LPAs as a package. Ask for an itemised quote showing drafting, revisions and signing support, who will submit any LPA, and what you pay separately. The standard Office of the Public Guardian fee is £92 per LPA, or £184 for both types before any reduction or exemption. GOV.UK estimates eight to ten weeks for registration if the application has no mistakes. [GOV.UK: LPA registration and fees](https://www.gov.uk/power-of-attorney/register) · [Public Guardian fees amendment](https://www.legislation.gov.uk/uksi/2025/1126/made)"
+      },
+      {
+        "type": "p",
+        "text": "If someone already lacks capacity to make an LPA, a relative cannot sign one for them. The Court of Protection can in appropriate cases make a specific decision or appoint a deputy. The right route depends on the decision that needs making. [Mental Capacity Act 2005, section 16](https://www.legislation.gov.uk/ukpga/2005/9/section/16) · [GOV.UK: deputyship](https://www.gov.uk/become-deputy)"
+      },
+      {
+        "type": "p",
+        "text": "Start with our [lasting power of attorney guide](/guides/lasting-power-of-attorney-guide/) or [ask for an introduction](/services/lasting-power-of-attorney/). The independent provider explains what they can prepare and gives you their own terms and quote."
+      }
     ]
   },
   {

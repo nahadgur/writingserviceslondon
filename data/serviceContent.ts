@@ -58,31 +58,54 @@ export const serviceContent: Record<string, {
     ],
   },
   "lasting-power-of-attorney": {
-    intro: [
-      "A Lasting Power of Attorney (LPA) is a legal document that allows you to appoint one or more trusted people — your attorneys — to make decisions on your behalf if you lose mental capacity. Without an LPA in place, your family has no legal authority to manage your affairs, regardless of your relationship. They would need to apply to the Court of Protection — a lengthy, expensive, and distressing process.",
-      "There are two types of LPA: a Property and Financial Affairs LPA, which covers bank accounts, property, investments, and financial decisions; and a Health and Welfare LPA, which covers medical treatment, care arrangements, and daily living decisions. Both types are essential — a financial attorney has no authority over health decisions and vice versa.",
-      "LPAs must be signed while you have mental capacity and registered with the Office of the Public Guardian — a process that currently takes approximately 20 weeks. This means starting early is essential. Our specialists ensure your LPAs are drafted correctly, executed properly, and registered efficiently."
+    "intro": [
+      "A lasting power of attorney (LPA) lets you choose one or more people to make decisions on your behalf. In England and Wales, you must be at least 18 and have mental capacity to make the LPA. A spouse or relative does not automatically have authority to manage your finances.",
+      "There are two types. A property and financial affairs LPA can be used once registered, with your permission while you have capacity, subject to any restrictions in the document. A health and welfare LPA can only be used when you cannot make the particular decision yourself.",
+      "The Office of the Public Guardian (OPG) says registration usually takes 8 to 10 weeks if the application has no mistakes. An LPA cannot be used before registration. Ask the independent provider what they can help you prepare and who will apply."
     ],
-    benefits: [
-      { "title": "Avoid Court of Protection Proceedings", "desc": "Without an LPA, family members have no legal authority to manage your affairs if you lose capacity. A deputyship application to the Court of Protection can take 6-12 months, cost several thousand pounds, and requires ongoing annual reporting. An LPA prevents all of this." },
-      { "title": "You Choose Your Attorneys", "desc": "An LPA gives you control over who makes decisions on your behalf. You can appoint multiple attorneys, specify how they must act (jointly or independently), and include specific instructions or preferences within the document itself." },
-      { "title": "Health Decision Authority", "desc": "A Health and Welfare LPA allows your attorneys to make decisions about medical treatment, care home placements, and daily living — including the right to refuse or consent to life-sustaining treatment if you choose to include this power." },
-      { "title": "Financial Management Continuity", "desc": "A Property and Financial Affairs LPA allows your attorneys to manage bank accounts, pay bills, collect income, deal with property, and make investment decisions on your behalf — essential for keeping finances running if you are unable to manage them yourself." }
+    "benefits": [
+      {
+        "title": "Plan who can act for you",
+        "desc": "A registered LPA can avoid the need for a deputy for decisions it covers. If there is no suitable authority and someone lacks capacity for a decision, the Court of Protection can make an order or appoint a deputy where appropriate."
+      },
+      {
+        "title": "You choose your attorneys",
+        "desc": "You can choose one or more attorneys and say how they should act. Ask the provider to explain joint appointments, replacements, and the difference between instructions and preferences."
+      },
+      {
+        "title": "Health and care decisions",
+        "desc": "A health and welfare attorney can make decisions within the LPA only if you lack capacity for the particular decision. They can decide about life-sustaining treatment only if you have expressly given them that authority."
+      },
+      {
+        "title": "Help with money and property",
+        "desc": "A property and financial affairs attorney can manage matters such as bills, bank accounts or property, within the authority in the registered document."
+      }
     ],
-    candidateIntro: "Lasting Powers of Attorney are essential for:",
-    candidates: [
-      "All adults — loss of mental capacity can happen at any age through accident, illness, or dementia, and an LPA cannot be made after capacity is lost",
-      "Those approaching or in later life, particularly where cognitive decline is a concern",
-      "Business owners needing to ensure business decisions can be made on their behalf without interruption",
-      "Those with complex financial affairs including property, investments, or overseas assets",
-      "Anyone who has seen a family member go through Court of Protection proceedings and wants to prevent the same for their loved ones"
+    "candidateIntro": "People who may find it useful to consider an LPA include:",
+    "candidates": [
+      "Adults who want to choose who could manage their affairs if they later need help",
+      "People who want to discuss how a health condition may affect planning",
+      "Business owners who want to check which decisions an attorney could take and which need separate arrangements",
+      "People with investments, property or assets overseas who want to check the scope of an English and Welsh LPA"
     ],
-    process: [
-      { "title": "Consultation and Attorney Planning", "desc": "Your specialist discusses the two types of LPA, explains attorney duties and responsibilities, and helps you think through who to appoint, how they should act, and whether any specific instructions or restrictions are needed." },
-      { "title": "LPA Drafting", "desc": "Both LPA documents are drafted and sent to you for review. Your specialist explains every section including the certificate provider requirement, how to notify people of your LPA, and the legal implications of each provision." },
-      { "title": "Execution Process", "desc": "LPAs require signatures from you, your attorneys, and a certificate provider (an independent person who confirms you understand the document and are not under pressure). Your specialist guides everyone through this process correctly." },
-      { "title": "OPG Registration", "desc": "Your completed LPAs are submitted to the Office of the Public Guardian for registration. Current processing time is approximately 20 weeks. Your specialist manages this process and notifies you when registration is confirmed." }
-    ],
+    "process": [
+      {
+        "title": "Discuss your choices",
+        "desc": "Ask the independent provider to explain the two types of LPA, what your attorneys could do and how you could appoint replacements."
+      },
+      {
+        "title": "Prepare the forms",
+        "desc": "Agree which forms you need and what the provider will prepare. Check names, addresses, instructions and whether you have named anyone to notify."
+      },
+      {
+        "title": "Sign and witness the forms",
+        "desc": "The donor, certificate provider and attorneys must sign in the required order, with witnesses where required. Follow the Office of the Public Guardian’s signing instructions for the relevant form."
+      },
+      {
+        "title": "Register with the OPG",
+        "desc": "Agree who will send the signed application to the Office of the Public Guardian. It normally takes 8 to 10 weeks if there are no mistakes. Ask how you will be told when the LPA is registered."
+      }
+    ]
   },
   "trust-planning": {
     intro: [

@@ -27,7 +27,7 @@ const PAIRS_WITH: Record<string, { slug: string; reason: string }> = {
   },
   'lasting-power-of-attorney': {
     slug: 'single-will',
-    reason: 'An LPA without a will leaves a critical gap — your attorney can manage your affairs while you live, but on death the estate falls to intestacy rules unless a will is in place. Most LPA clients don\'t already have an up-to-date will.',
+    reason: 'An LPA ends when you die. A will can say who should inherit the assets it covers and who you want to administer your estate.',
   },
   'trust-planning': {
     slug: 'estate-planning',
@@ -86,15 +86,15 @@ const COMMON_MISTAKES: Record<string, { headline: string; mistakes: { what: stri
     mistakes: [
       {
         what: 'Not registering the LPA until it\'s needed',
-        why: 'An LPA only takes effect once registered with the Office of the Public Guardian, which GOV.UK estimates takes 8 to 10 weeks if there are no mistakes. Waiting until you need the LPA (e.g. after a sudden stroke) means months of delay during which no-one can act. Ask the provider what they can help with and who will submit the application.',
+        why: 'An LPA only takes effect once registered with the Office of the Public Guardian, which GOV.UK estimates takes 8 to 10 weeks if there are no mistakes. If you lose capacity before making an LPA, you cannot make one while you lack the capacity to do so. If you have signed an LPA but it is not registered, it cannot yet be used. Ask the provider what they can help with and who will submit the application.',
       },
       {
         what: 'Choosing only one attorney with no replacement',
-        why: 'If your sole attorney dies, becomes incapacitated, or refuses to act, the LPA fails entirely and the Court of Protection takes over (slow, expensive, and your wishes are no longer the deciding factor). A specialist always recommends a replacement attorney structure.',
+        why: 'If your only attorney can no longer act and no replacement can step in, the LPA may end. Ask how a replacement appointment would work before you sign.',
       },
       {
         what: 'Combining property/financial and health/welfare into one decision',
-        why: 'These are two separate LPAs requiring separate forms, separate registration fees, and often different attorneys. Many people set up only the property/financial one and discover at the worst moment that no-one is authorised to make health decisions on their behalf.',
+        why: 'These are two separate LPAs requiring separate forms, separate registration fees, and often different attorneys. A financial attorney cannot make health decisions under a financial LPA. Decide whether you want to make one or both types.',
       },
     ],
   },

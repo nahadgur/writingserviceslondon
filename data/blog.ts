@@ -2219,497 +2219,58 @@ export const blogArticles: BlogArticle[] = [
       }
     ]
   },  {
-    slug: 'online-will-writing-services-for-london-residents',
-    hub: 'how-to-write-a-will-in-london',
-    draft: false,
-    title: 'Online Will Writing Services for London Residents',
-    metaTitle: 'Easy Online Will Writing for London Residents',
-    metaDescription: 'Secure your legacy with online will writing services for London residents. Learn UK Wills Act compliance, key benefits, top features, step-by-step process, and how to choose the best service today.',
-    category: 'Will Writing',
-    publishDate: '2026-01-15',
-    featuredImage: '/images/single-will.png',
-    excerpt: 'In London, where life moves at a relentless pace, a single oversight in estate planning can upend legacies. Online will writing services offer a swift, compliant solution tailored for busy residents. ...',
-    content: [
-        {
-            "type": "h3",
-            "text": "Benefits for London Residents"
-        },
-        {
-            "type": "p",
-            "text": "London residents using online will writing services avoid average probate delays and reduce inheritance tax exposure on properties. These digital will platforms help navigate complex UK will laws specific to the capital. Faster processing starts with proper estate planning."
-        },
-        {
-            "type": "p",
-            "text": "One key advantage is quicker probate at the Principal Registry Family Division in central London. This office handles high volumes efficiently for London probate office cases. Online wills ensure documents meet England will regulations for swift validation."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Faster probate at Principal Registry Family Division reduces wait times for executors.",
-                "IHT planning suits high-value properties common in London, minimising tax on estates.",
-                "Clarity for multi-property ownership prevents disputes over assets distribution.",
-                "Expat London workers specify UK vs overseas assets in their last will and testament."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "For example, Sarah in SE1 saved on IHT using Farewill's property will template. Her online will maker included trusts for her high-value home. This affordable will writing approach protected her beneficiaries effectively."
-        },
-        {
-            "type": "p",
-            "text": "London's high net worth estates benefit from professional will services tailored to local needs. Will drafting services incorporate guardianship and funeral wishes seamlessly. Residents gain peace of mind with secure online will storage."
-        },
-        {
-            "type": "h2",
-            "text": "Legal Requirements in London"
-        },
-        {
-            "type": "p",
-            "text": "England &amp; Wales wills must comply with the Wills Act 1837, requiring individuals over 18 with testamentary capacity, written documents, and two independent witnesses. London residents using online will writing services need to follow these rules for a valid last will and testament. Post-COVID changes allow virtual witnessing under temporary MHRA guidance introduced in 2020."
-        },
-        {
-            "type": "p",
-            "text": "The Wills Act 1837 sets core standards for will validation in London. Testators must sign in the presence of two witnesses, who also sign. Remote will signing was permitted between January 2020 and January 2024 under a temporary coronavirus order, and that provision has now lapsed."
-        },
-        {
-            "type": "p",
-            "text": "For London solicitors or online will platforms, proper execution prevents probate delays. Always check England will regulations for updates. Use a will signing guide to ensure compliance, especially for property in London wills or complex estates."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend keeping a short written note of who was present at the signing and where it took place. This protects against will contest claims like undue influence. London residents benefit from secure online will services that guide through these steps."
-        },
-        {
-            "type": "h3",
-            "text": "UK Wills Act Compliance"
-        },
-        {
-            "type": "p",
-            "text": "Under Wills Act 1837 Section 9, wills must be signed by testator in presence of two witnesses who also sign simultaneously. Virtual witnessing was allowed only until January 2024 under a temporary coronavirus order. This applies to all UK residents wills, including London postcode wills like SE1 or NW1."
-        },
-        {
-            "type": "p",
-            "text": "Key UK will laws include five main requirements for a legal will. First, the testator must be age 18+. Second, they need mental capacity under the Mental Capacity Act 2005 test. These ensure sound estate planning."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Written format: Use clear language on paper or digital will, avoiding holographic will risks without witnesses.",
-                "Two independent witnesses: Not beneficiaries or spouses, present at signing to prevent conflicts.",
-                "Proper signing sequence: Testator signs first, then witnesses, all in view for witnessed will validity."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Follow a signing checklist: two witnesses aged 18 or over, both in the room at the same time, neither a beneficiary nor married to one, and everyone signing the same physical document in one sitting. Online will makers often provide this. Research suggests witnessing errors cause many probate rejections at HMCTS."
-        },
-        {
-            "type": "p",
-            "text": "For affordable will writing in Greater London, choose SWW member or IPW qualified providers. They offer will review to match Wills Act compliance. This secures inheritance for beneficiaries and executor duties."
-        },
-        {
-            "type": "h2",
-            "text": "Choosing the Right Online Service"
-        },
-        {
-            "type": "p",
-            "text": "Compare top UK platforms by solicitor review level, pricing, and London-specific features to ensure legal validity and IHT optimisation. London residents benefit from services that address property in London wills and local probate rules. Select platforms compliant with England will regulations for smooth estate administration."
-        },
-        {
-            "type": "p",
-            "text": "Focus on regulation first, such as SRA oversight or Society of Will Writers membership. These ensure your last will and testament holds up in London's Principal Registry Family Division. Avoid unregulated DIY options that risk will contest or intestacy rules."
-        },
-        {
-            "type": "p",
-            "text": "Evaluate features like IHT planning tools and LPA bundling for comprehensive legacy planning. London-specific support, including home and office visits for the signing appointment, suits busy professionals. Pricing should match complexity, from simple wills to high net worth estates."
-        },
-        {
-            "type": "p",
-            "text": "Check customer support with London will experts for queries on assets distribution or trusts. Read reviews for real experiences with will validation and secure storage. This approach protects beneficiaries and executors from probate delays."
-        },
-        {
-            "type": "h3",
-            "text": "Key Features to Look For"
-        },
-        {
-            "type": "p",
-            "text": "Prioritise services reviewed by solicitors, such as Farewill's SRA-approved drafts, with IHT calculators and LPA bundling over basic templates. These professional will services offer probate guarantees absent in cheap will services. For London residents, solicitor-reviewed options reduce risks in complex estates."
-        },
-        {
-            "type": "p",
-            "text": "Essential features include mirror wills for couples, guardianship clauses, and funeral wishes. Look for secure online will storage and will update options like codicils. Platforms with digital legacy tools handle crypto assets and online bank integration."
-        },
-        {
-            "type": "p",
-            "text": "London focus matters for property wills and IHT optimisation on high-value homes. Services that bring the signing appointment to your home or office save a trip while keeping the will valid. Bundles with lasting power of attorney cover health and welfare needs."
-        },
-        {
-            "type": "p",
-            "text": "Choose solicitor-reviewed for probate guarantee. Basic templates suit simple wills but falter on trusts or minor children provisions. Tailor to your needs, like business owners wills or Sharia will compliance in London."
-        },
-        {
-            "type": "h2",
-            "text": "Step-by-Step Process"
-        },
-        {
-            "type": "p",
-            "text": "Complete your legally binding will in 20-45 minutes using guided online will writing services with real-time solicitor chat support."
-        },
-        {
-            "type": "p",
-            "text": "Farewill's platform simplifies estate planning for London residents. Start with quick account creation, then move through asset details and beneficiary choices. The process ensures your last will and testament meets UK will laws."
-        },
-        {
-            "type": "p",
-            "text": "Expect guided prompts at each step, with time estimates to keep you on track. For example, listing a London property takes moments with address input. Real solicitor support handles complex estates or inheritance tax queries."
-        },
-        {
-            "type": "p",
-            "text": "Finish with secure digital signing and storage. This online will maker approach suits busy professionals, business owners, and high net worth individuals in Greater London. Your digital will stays valid under England will regulations."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Create account: Enter email and password, verify in 2 minutes. Screenshot shows simple sign-up form with privacy notice.",
-                "Enter personal details: Add name, address, marital status in 3 minutes. Interface previews your profile instantly.",
-                "Inventory assets: List property, banks, pensions; note London average estate value context in 5 minutes. Screenshot displays editable asset table.",
-                "Name beneficiaries: Specify shares for family or charity in 5 minutes. Visual splits appear on screen.",
-                "Appoint executor: Choose spouse or solicitor in 3 minutes. Dropdown options guide selection.",
-                "Digital signing: Video call with witnesses in 5 minutes. Screenshot captures Zoom-like interface.",
-                "Storage registration: Upload to secure vault in 2 minutes. Confirmation screen shows Certainty registration."
-            ]
-        },
-        {
-            "type": "h3",
-            "text": "Creating and Signing Your Will"
-        },
-        {
-            "type": "p",
-            "text": "Step 1: Answer 10 guided questions about your £650K London property, family, and executors in Farewill's interface (10 mins)."
-        },
-        {
-            "type": "p",
-            "text": "Register with email verification first. The platform then prompts for asset details like property addresses in SE1 or NW1, bank accounts, and pensions. This builds your solicitor drafted will foundation."
-        },
-        {
-            "type": "list",
-            "items": [
-                "Register: Verify email for secure access, 2 minutes.",
-                "Input assets: Detail house in EC1, savings, ISAs, 5 minutes. Avoid vague entries for probate ease.",
-                "Name beneficiaries: Assign % splits to children or spouse, 4 minutes. Example: 60% to partner, 40% to kids.",
-                "Appoint executors: Select spouse plus solicitor, 3 minutes. Dual choices prevent delays in estate administration.",
-                "Add guardianship: Name carers for minors, include special needs trust options, 4 minutes.",
-                "In person witnessing: two witnesses watch you sign and then sign themselves, around 5 minutes. This is the only valid method in England and Wales.",
-                "Download PDF + register: Save file, add to Certainty National Will Register, 2 minutes. Enables will search service."
-            ]
-        },
-        {
-            "type": "p",
-            "text": "Common errors include naming a beneficiary as witness, which invalidates the will. Always check testamentary capacity and avoid undue influence. Total time: 25 minutes for a basic will package."
-        },
-        {
-            "type": "p",
-            "text": "For mirror wills or couples wills, sync entries together. London solicitors review via chat for property wills or IHT planning. Update with codicil if needed later."
-        },
-        {
-            "type": "h2",
-            "text": "Common Will Components"
-        },
-        {
-            "type": "p",
-            "text": "Essential clauses include executor appointment, specific legacies, residuary estate distribution, and guardianship. These form the core of any last will and testament for London residents using online will writing services. They ensure smooth probate and protect beneficiaries."
-        },
-        {
-            "type": "p",
-            "text": "A revocation clause cancels prior wills, preventing conflicts. Online will makers provide templates for this. London solicitors often recommend clear language to avoid disputes."
-        },
-        {
-            "type": "p",
-            "text": "Key components also cover trusts for minors and IHT planning. These help with inheritance tax thresholds relevant to London properties. Professional will writers tailor them to UK will laws."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend including funeral wishes and guardianship details. This guides executors during estate administration. Online platforms make adding these straightforward for busy Londoners."
-        },
-        {
-            "type": "h3",
-            "text": "1. Revocation Clause"
-        },
-        {
-            "type": "p",
-            "text": "The revocation clause declares all previous wills invalid. It starts your legal will strongly. This prevents old documents from causing will contest issues."
-        },
-        {
-            "type": "p",
-            "text": "Template language reads: \"I revoke all former wills and testamentary dispositions made by me.\" Use this in your online will platform. It suits London residents updating via will review services."
-        },
-        {
-            "type": "p",
-            "text": "Without it, courts may apply intestacy rules. Online will writing services include it automatically. This protects your legacy planning intentions."
-        },
-        {
-            "type": "h3",
-            "text": "2. Executor Appointment"
-        },
-        {
-            "type": "p",
-            "text": "Name your executor, the person handling probate application. Include a substitute for reliability. London residents often pick family or professionals."
-        },
-        {
-            "type": "p",
-            "text": "Template: \"I appoint Jane Doe of SE1 as my Executrix, and in the alternative, John Smith of NW1 as substitute Executor.\" This fits mirror wills for couples. Online will makers simplify the process."
-        },
-        {
-            "type": "p",
-            "text": "Choose someone local to the London probate office. They manage assets distribution efficiently. Discuss duties beforehand to avoid surprises."
-        },
-        {
-            "type": "h3",
-            "text": "3. Specific Gifts"
-        },
-        {
-            "type": "p",
-            "text": "Specific gifts allocate items like a London flat to son. List them clearly for beneficiaries. This personalises your estate planning."
-        },
-        {
-            "type": "p",
-            "text": "Example: \"I give my flat at 123 High Street, Islington, to my son, Tom Brown.\" Use will templates from affordable will writing services. Note any property in London mortgages."
-        },
-        {
-            "type": "p",
-            "text": "These take priority over general shares. Will drafting services ensure precision. Update after sales or gifts to keep accuracy."
-        },
-        {
-            "type": "h3",
-            "text": "4. Residuary Estate"
-        },
-        {
-            "type": "p",
-            "text": "The residuary estate covers everything left after specific gifts. Direct it to main beneficiaries, like remainder to spouse. This catches overlooked digital assets."
-        },
-        {
-            "type": "p",
-            "text": "Template: \"I give the residue of my estate to my spouse, or if predeceased, equally to my children.\" Vital for complex estates in Greater London. Online services handle calculations."
-        },
-        {
-            "type": "p",
-            "text": "It prevents partial intestacy. Professional will writers advise percentages for fairness. Review with life changes like births."
-        },
-        {
-            "type": "h3",
-            "text": "5. Trusts for Minors"
-        },
-        {
-            "type": "p",
-            "text": "Set up trusts for minors until age 21 or 25. This manages inheritance responsibly. Common for London parents with minor children."
-        },
-        {
-            "type": "p",
-            "text": "Example: \"My share for each child under 25 held in trust by trustees until age 25.\" Options include discretionary trust. Solicitor drafted wills offer security."
-        },
-        {
-            "type": "p",
-            "text": "Trustees invest funds wisely. Online will platforms include clauses easily. Protects against early spending."
-        },
-        {
-            "type": "h3",
-            "text": "6. Guardianship"
-        },
-        {
-            "type": "p",
-            "text": "Guardianship names carers for minor children if parents pass. Crucial for families. Research suggests many overlook it."
-        },
-        {
-            "type": "p",
-            "text": "Template: \"I appoint Sarah Green of EC1 as guardian for my minor children.\" Discuss with nominees first. London will experts stress backups."
-        },
-        {
-            "type": "p",
-            "text": "Courts decide without it, per England will regulations. Include in couples wills. Online services prompt for this detail."
-        },
-        {
-            "type": "h3",
-            "text": "7. Funeral Wishes"
-        },
-        {
-            "type": "p",
-            "text": "State funeral wishes like burial or cremation site. Eases burden on loved ones. Londoners specify local venues."
-        },
-        {
-            "type": "p",
-            "text": "Example: \"I wish cremation at Golders Green Crematorium, ashes to family.\" Not legally binding but guides executors. Add to digital will."
-        },
-        {
-            "type": "p",
-            "text": "Include organ donation views. End of life planning services integrate this. Keeps costs and choices clear."
-        },
-        {
-            "type": "h3",
-            "text": "8. IHT Planning"
-        },
-        {
-            "type": "p",
-            "text": "IHT planning minimises inheritance tax on estates over thresholds. Use gifts or trusts for London properties. Essential for high net worth individuals."
-        },
-        {
-            "type": "p",
-            "text": "Template: \"I direct trustees to hold assets in a life assurance trust to mitigate IHT.\" Will trusts probate solicitors advise best structures. Online tools flag opportunities."
-        },
-        {
-            "type": "p",
-            "text": "Plan for business owners or crypto assets. Regular will updates adapt to tax changes. Protects your legacy fully."
-        },
-        {
-            "type": "h2",
-            "text": "Costs and Pricing Comparison"
-        },
-        {
-            "type": "p",
-            "text": "Online wills cost £40-£150 vs £300-£800 for London solicitors, with solicitor-reviewed options like Farewill at £90 offering probate guarantees. This makes online will writing services a practical choice for London residents seeking affordable legacy planning. You get legal protection without high street solicitor fees."
-        },
-        {
-            "type": "p",
-            "text": "Compare costs across providers to find the best fit for your estate planning needs. Services like Farewill and WillJini offer single wills and mirror wills at fixed low prices. High street solicitors charge far more for similar outcomes."
-        },
-        {
-            "type": "p",
-            "text": "DIY templates suit simple estates but lack professional checks. Opt for services with solicitor review to ensure your last will and testament meets UK will laws. This avoids probate delays for executors and beneficiaries."
-        },
-        {
-            "type": "p",
-            "text": "Save £360 vs solicitor for identical legal outcome with online options. These platforms handle property wills, guardianship, and funeral wishes securely. Check ratings to pick trusted will drafting services."
-        },
-        {
-            "type": "h2",
-            "text": "Security and Privacy Measures"
-        },
-        {
-            "type": "p",
-            "text": "Top platforms use AES-256 encryption (bank-level), GDPR compliance, and SOC2 certification. Farewill stores wills across 3 UK data centres with 2FA access. This setup protects last will and testament documents for London residents using online will writing services."
-        },
-        {
-            "type": "p",
-            "text": "Reputable services layer multiple protections. They include AES-256 encryption for data at rest and in transit. GDPR Article 32 compliance ensures secure processing of personal details like beneficiaries and inheritance plans."
-        },
-        {
-            "type": "p",
-            "text": "SOC2 Type II audits verify controls over security and privacy. Two-factor authentication adds login protection for will drafting and storage. UK-based servers avoid US PATRIOT Act risks, keeping data under British jurisdiction."
-        },
-        {
-            "type": "p",
-            "text": "Audit trails log all access to your digital will. Farewill offers full compliance, unlike basic sites with shared US hosting. Experts recommend these measures for secure online will maker platforms handling estate planning."
-        },
-        {
-            "type": "list",
-            "items": [
-                "AES-256 encryption: Scrambles data like bank transactions.",
-                "GDPR Article 32: Mandates technical safeguards for sensitive info.",
-                "SOC2 Type II audit: Independent review of security practices.",
-                "Two-factor authentication: Requires phone code beyond password.",
-                "UK-based servers: Data stays in the UK, compliant with local laws.",
-                "Audit trails: Tracks every view or edit for accountability."
-            ]
-        },
-        {
-            "type": "h2",
-            "text": "Storage and Updates"
-        },
-        {
-            "type": "p",
-            "text": "Register with Certainty National Will Register (£30 lifetime) for probate-proof storage. This service guarantees a probate search, making it easier for executors to locate your last will and testament. London residents benefit from this amid Principal Registry probate delays averaging 8 weeks without registered will location."
-        },
-        {
-            "type": "p",
-            "text": "Safe will storage protects your estate planning from loss or damage. Online will writing services often pair with these options for added security. Compare four key storage choices to suit your needs as a UK resident."
-        },
-        {
-            "type": "p",
-            "text": "A hybrid approach combines an online platform with Certainty for double assurance. This suits London solicitors and DIY will makers alike. It ensures beneficiaries face fewer hurdles in probate application."
-        },
-        {
-            "type": "h3",
-            "text": "Updating Your Will"
-        },
-        {
-            "type": "p",
-            "text": "Use a codicil for minor changes affecting less than 25% of your will. This affordable will writing update handles tweaks like adding a beneficiary or pet provisions. Full rewrites cost around £90 for major shifts, such as new assets distribution."
-        },
-        {
-            "type": "p",
-            "text": "Life events like marriage, divorce, or new children demand a will review. Online will makers simplify this with digital will tools. Always consult England will regulations to avoid intestacy rules."
-        },
-        {
-            "type": "p",
-            "text": "For mirror wills or couples wills, updates keep both aligned. Examples include changing guardianship for minor children or IHT planning. Executors appreciate clear, current documents during estate administration."
-        },
-        {
-            "type": "h3",
-            "text": "Why Storage Matters for London Residents"
-        },
-        {
-            "type": "p",
-            "text": "London's probate registry processes many estates yearly. Registered wills speed up validation and reduce will contest risks. Services like Certainty will register provide peace of mind for property in London wills."
-        },
-        {
-            "type": "p",
-            "text": "Experts recommend secure document storage against fire or theft. Home filing risks loss, complicating legacy planning. Pair with will writing clinic London for comprehensive advice."
-        },
-        {
-            "type": "p",
-            "text": "Digital legacy options emerge, but traditional registration remains key under UK will laws. This protects high net worth wills and complex estates. London will experts endorse hybrid storage for reliability."
-        },
-        {
-            "type": "h2",
-            "text": "Frequently Asked Questions"
-        },
-        {
-            "type": "h3",
-            "text": "What are Online Will Writing Services for London Residents?"
-        },
-        {
-            "type": "p",
-            "text": "Online Will Writing Services for London Residents are digital platforms that allow you to create, customise, and legally validate a will from the comfort of your home. Tailored for those living in London, these services ensure compliance with UK laws, including specifics for England and Wales, making the process fast, secure, and affordable without needing in-person visits."
-        },
-        {
-            "type": "h3",
-            "text": "Are Online Will Writing Services for London Residents legally binding?"
-        },
-        {
-            "type": "p",
-            "text": "Yes, Online Will Writing Services for London Residents produce fully legally binding wills when you follow the guided process correctly. The document is drafted online, but it only becomes valid once you print it and sign the paper copy in front of two witnesses, as the Wills Act 1837 requires. Electronic signatures do not satisfy that requirement. Many services also offer a solicitor review option before you sign."
-        },
-        {
-            "type": "h3",
-            "text": "How much do Online Will Writing Services for London Residents cost?"
-        },
-        {
-            "type": "p",
-            "text": "Online Will Writing Services for London Residents typically range from £20 to £150, depending on complexity—such as single wills, mirror wills for couples, or those with trusts. This is far cheaper than traditional solicitors, who may charge £300+, and includes extras like storage, updates, and London-specific inheritance tax advice."
-        },
-        {
-            "type": "h3",
-            "text": "Can Online Will Writing Services for London Residents handle property in London?"
-        },
-        {
-            "type": "p",
-            "text": "Absolutely, Online Will Writing Services for London Residents are designed to handle London properties, including freehold flats, leaseholds, and high-value estates. They guide you through specifying beneficiaries, executors, and guardians while addressing local issues like probate registries in London and potential stamp duty implications."
-        },
-        {
-            "type": "h3",
-            "text": "Is it safe to use Online Will Writing Services for London Residents?"
-        },
-        {
-            "type": "p",
-            "text": "Yes, reputable Online Will Writing Services for London Residents use bank-level encryption, secure servers, and GDPR compliance to protect your personal and financial data. Look for services regulated by bodies like the Society of Will Writers, with features like digital vaults for safe storage and unlimited updates for life events."
-        },
-        {
-            "type": "h3",
-            "text": "How long does it take to complete Online Will Writing Services for London Residents?"
-        },
-        {
-            "type": "p",
-            "text": "Completing Online Will Writing Services for London Residents usually takes 15-45 minutes. The intuitive questionnaires cover your assets, family, and wishes, with instant previews and downloads. For complex cases, solicitor checks add 1-2 days, but you can have a valid will ready the same day."
-        }
+    "slug": "online-will-writing-services-for-london-residents",
+    "hub": "how-to-write-a-will-in-london",
+    "draft": false,
+    "title": "Read This Before Buying a £20 Will Online",
+    "metaTitle": "Buying a £20 Will Online? What to Check First",
+    "metaDescription": "Check what an online will includes, who reviews it, how to sign it and when a template may not be enough.",
+    "category": "Will Writing",
+    "publishDate": "2026-01-15",
+    "dateModified": "2026-12-20",
+    "featuredImage": "/images/single-will.png",
+    "excerpt": "Before you pay for a low-cost online will, find out what gets checked, what costs extra and how to sign it properly.",
+    "content": [
+      {
+        "type": "p",
+        "text": "A £20 price tag tells you what the first screen says. It does not tell you whether anyone will look at your answers, whether the service fits your family, or where the signed original will be in ten years. Before you pay, find out exactly what the price buys. This guide is for wills governed by the law of England and Wales."
+      },
+      {
+        "type": "h2",
+        "text": "Are you buying a template or someone's judgment?"
+      },
+      {
+        "type": "p",
+        "text": "Some online services generate a document from a questionnaire. Others include a human review. Ask who checks the completed document, what they check, whether they will flag a situation the service cannot handle, and whether a correction is included. Will writing itself is not regulated in England and Wales. If the provider says a regulated solicitor will advise you, ask who that is and who will be responsible for the work. [MoneyHelper's guide to will-writing services](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/will-writing-services-pros-and-cons)."
+      },
+      {
+        "type": "h2",
+        "text": "Check the total, not the headline"
+      },
+      {
+        "type": "p",
+        "text": "Ask for the full price in writing and separate any optional charges. Does delivery, an amendment, or ongoing storage cost extra? Is a professional executor being suggested, and how would their fees be worked out? If storage is bundled in or renewed, check who holds the signed original and how you or your executors can retrieve it. Keep a copy of the agreed terms. [CMA checklist for buying will-writing services](https://www.gov.uk/government/publications/what-to-consider-when-buying-will-writing-services/what-to-consider-when-buying-will-writing-services). For comparison, see [what affects the cost of a will in London](/blog/will-writing-costs-in-london/)."
+      },
+      {
+        "type": "h2",
+        "text": "Online drafting is not online signing"
+      },
+      {
+        "type": "p",
+        "text": "A download is not a signed will. For an ordinary signing, sign or acknowledge your signature with two witnesses physically present together. Each witness must sign or acknowledge their signature in your presence; the witnesses do not have to sign in each other's presence. Choose witnesses who are not beneficiaries or married to, or in a civil partnership with, a beneficiary. Otherwise the relevant gift can fail even if the will remains valid. [Wills Act 1837, section 9](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9), [section 15](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/15), and [GOV.UK signing guidance](https://www.gov.uk/make-will/make-sure-your-will-is-legal)."
+      },
+      {
+        "type": "h2",
+        "text": "When it's worth speaking to someone first"
+      },
+      {
+        "type": "p",
+        "text": "A basic service may be enough for straightforward wishes. Talk to a suitably qualified adviser if you want your partner to stay in a home you intend your children to inherit, have assets overseas, own a business, or expect a dispute. Those are questions a template can make easy to answer without making the result right. Ask how the provider would handle the particular issue before buying. [MoneyHelper on when to use a solicitor](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/using-a-solicitor-to-write-your-will)."
+      },
+      {
+        "type": "p",
+        "text": "One useful checkout question: “If my answers reveal something this product can’t handle, will you tell me before I’m charged for more work?” If you want to speak to someone instead, [request an introduction](/contact/). The independent provider drafts the documents and agrees the price with you directly."
+      }
     ]
   },
   {

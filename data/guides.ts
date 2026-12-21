@@ -903,77 +903,94 @@ export const guides: Guide[] = [
 
   // ─── 12. Updating your will ───────────────────────────────────────────────
   {
-    slug: 'updating-your-will',
-    featuredImage: '/images/guides/updating-your-will.webp',
-    featuredImageAlt: 'London homeowner reviewing an existing will after moving house',
-    title: 'When and How to Update Your Will',
-    metaTitle: 'How to Update Your Will UK — When & Why 2026',
-    metaDescription: 'When you need to update your will and how to do it correctly. Covers the events that trigger a review, codicils versus new wills, marriage and divorce effects, and deed of variation.',
-    category: 'wills',
-    publishDate: '2026-01-15',
-    readingTime: 9,
-    heroHeading: 'Marriage revokes your existing will. Most people do not know this until it is too late',
-    heroParagraph: 'A will is not a permanent document. Life events change the appropriate distribution of an estate, the suitability of named executors and guardians, and the tax efficiency of existing provisions. Several events -- including marriage -- have automatic legal effects on an existing will. This guide explains which events require a review, what to do when they occur, and how to make changes correctly.',
-    relatedService: 'estate-planning',
-    relatedLocations: ['islington', 'clapham', 'richmond'],
-    relatedGuides: ['how-to-write-a-will-in-london', 'mirror-wills-guide', 'estate-planning-over-50'],
-    sections: [
-      {
-        id: 'automatic-revocation',
-        heading: 'Events that automatically affect your will',
-        body: [
-          'Marriage automatically revokes a will in England and Wales. If you made a will before your marriage and have not made a new one since, your existing will is legally void -- you are intestate regardless of the will\'s existence. This surprises many people, including some who assume that naming a spouse in the will is sufficient protection. It is not. The will is void from the date of marriage.',
-          'The exception is a will that is expressed to be "made in contemplation of marriage to [specific person]." Such a will, if it contains the necessary declaration, is not revoked by the subsequent marriage to that person. This requires specific drafting and must name the intended spouse.',
-          'Divorce does not revoke the will, but it removes an ex-spouse as a beneficiary and as executor, as if they had died on the date the decree absolute (or final divorce order) was made. This can leave a will with gaps -- if the entire estate was left to the now-removed spouse with no alternative provisions, the estate may pass partially intestate.',
-        ],
-        legalNote: 'The revocation of a will by marriage is governed by s.18 of the Wills Act 1837. The exception for wills in contemplation of marriage is under s.18(3), inserted by the Law Reform (Succession) Act 1995. The effect of divorce on existing wills is under s.18A, also inserted by the 1995 Act.',
-      },
-      {
-        id: 'life-events',
-        heading: 'Life events that should trigger a review',
-        body: [
-          'Birth of a child or grandchild: a will that does not name a new child may still adequately provide for them if residue passes to "my children" -- but specific bequests, guardian appointments, and trust provisions should be reviewed.',
-          'Death of an executor or beneficiary: an executor who has predeceased you cannot act. A beneficiary who has predeceased you may cause gifts to lapse (fall into the residue) unless the will includes a substitution clause. A will should name at least two executors and should include appropriate substitution provisions.',
-          'Significant change in assets: the introduction of business interests, substantial property acquisitions, large investment portfolios, or significant debts may change the tax efficiency of existing provisions. A will drafted when you rented a flat may not be adequate after you have become a London homeowner with a property above the IHT threshold.',
-          'Relationship breakdown: separation does not automatically affect a will. A separated partner named in your will retains their gift until the divorce is finalised. Many separated couples do not want their ex-partner to inherit during the separation period -- which may last years.',
-        ],
-        toolSlot: 'review-date-calculator',
-      },
-      {
-        id: 'codicil-vs-new-will',
-        heading: 'Codicil versus new will -- almost always the new will',
-        body: [
-          'A codicil is a supplement to an existing will that modifies specific provisions without replacing the whole document. It must be executed with the same formalities as a will -- signed by the testator and witnessed by two independent witnesses. In principle, it is a cheaper and simpler option for minor changes.',
-          'In practice, most estate planning solicitors recommend a new will rather than a codicil, for several reasons. Multiple codicils create complexity and potential for interpretation disputes -- the will and all its codicils must be read together and the relationship between them resolved. A codicil executed many years after the original will may suggest changes in the testator\'s circumstances that invite scrutiny. And the cost difference is modest -- a professionally drafted updated will costs little more than a codicil.',
-          'One situation where a codicil is appropriate is the targeted amendment of a small provision -- for example, updating a specific bequest -- where the rest of the will is entirely satisfactory and the risk of any dispute is negligible.',
-        ],
-      },
-      {
-        id: 'what-not-to-do',
-        heading: 'What not to do to your will',
-        body: [
-          'Never write on your will. Any alteration to a will after execution is presumed not to be valid unless it is itself executed with the same formalities as a will -- which informal handwritten amendments are not. A crossed-out clause or handwritten addition may raise questions about whether the original provision was validly revoked.',
-          'Never remove pages from your will. A will with missing pages raises presumptions in probate that are difficult to rebut. If the original is damaged or tampered with, its validity may be challenged. Keep the original in a safe place, unchanged, and update it through a properly executed codicil or new will.',
-          'Never assume that your previous will remains valid after a major life event. Review it with a solicitor after marriage, divorce, a significant change in assets, or the birth of a child. The few hundred pounds spent on a review is insignificant against the cost of an invalid or inadequate will reaching probate.',
-        ],
-      },
-      {
-        id: 'deed-of-variation',
-        heading: 'Deed of variation -- changing an inheritance after death',
-        body: [
-          'A deed of variation allows beneficiaries who have already received (or are entitled to receive) an inheritance to redirect it to someone else, within two years of the date of death. The variation is treated for IHT and CGT purposes as if it had been made by the deceased\'s will -- meaning it can reduce the IHT on the original estate and change the CGT base cost for the redirected assets.',
-          'Deeds of variation are used in several contexts: to redirect an inheritance to a lower-generation beneficiary to skip a generation of IHT; to introduce charitable gifts that qualify for the 36% reduced IHT rate; to correct a poorly drafted will; or to improve the overall tax efficiency of a distribution that the family agrees was not optimal.',
-          'All beneficiaries affected by the variation must consent. HMRC must be notified if the variation affects the IHT or CGT position. The variation must be in writing and must state that it is intended to take effect under the relevant legislation.',
-        ],
-        legalNote: 'Deeds of variation are governed by s.142 of the Inheritance Tax Act 1984 (for IHT) and s.62(7) of the Taxation of Chargeable Gains Act 1992 (for CGT). The variation must be made within two years of the death and must contain a statement that the parties intend it to take effect under s.142 IHTA 1984 / s.62(7) TCGA 1992.',
-      },
+    "slug": "updating-your-will",
+    "featuredImage": "/images/guides/updating-your-will.webp",
+    "featuredImageAlt": "London homeowner reviewing an existing will after moving house",
+    "title": "When and How to Update Your Will",
+    "metaTitle": "How to Update Your Will: Marriage, Divorce and Codicils",
+    "metaDescription": "When to update a will in England and Wales, how marriage and divorce can affect it, and when to consider a codicil or a new will.",
+    "category": "wills",
+    "publishDate": "2026-01-15",
+    "dateModified": "2026-12-21",
+    "readingTime": 6,
+    "heroHeading": "Getting married? Check your will before the wedding",
+    "heroParagraph": "In England and Wales, marriage or a new civil partnership usually revokes an earlier will. If you only want to change one gift, a properly signed and witnessed codicil may be enough. Here’s what to check and when a new will is the clearer choice.",
+    "relatedService": "estate-planning",
+    "relatedLocations": [
+      "islington",
+      "clapham",
+      "richmond"
     ],
-    faqs: [
-      { question: 'How often should I review my will?', answer: 'As a minimum, every three to five years. Additionally, after any major life event: marriage, divorce or separation, birth of a child or grandchild, death of an executor or beneficiary, significant change in assets or business interests, or a major change in tax law. Setting a calendar reminder for a periodic review is the simplest way to ensure it happens.' },
-      { question: 'Does divorce automatically protect my children?', answer: 'Under s.18A of the Wills Act 1837, divorce removes your ex-spouse as a beneficiary and executor as if they had died on the date of the divorce. If your will then says "if my spouse does not survive me, to my children," the children inherit. But if there is no fallback provision, the gift to the spouse lapses and falls into the residue -- which may or may not reach the children. Review the will carefully after divorce.' },
-      { question: 'Can I update my will online?', answer: 'Some online will services allow updates. However, any update must be properly executed -- signed by you and witnessed by two independent adults present at the same time. An online will that is filled in electronically but executed on paper using the correct formalities is valid. One that is entirely electronic is not valid in England and Wales under current law.' },
-      { question: 'What is the cost of updating a will?', answer: 'A straightforward updated single will costs £150-£350. Updated mirror wills for couples cost £250-£550 for the pair. A codicil to address a small change typically costs £100-£200. A full estate planning review that includes a will update, LPA review, and IHT assessment costs more but provides comprehensive assurance.' },
+    "relatedGuides": [
+      "how-to-write-a-will-in-london",
+      "mirror-wills-guide",
+      "estate-planning-over-50"
     ],
+    "sections": [
+      {
+        "id": "automatic-revocation",
+        "heading": "What marriage, civil partnership and divorce do to an existing will",
+        "body": [
+          "Marriage usually revokes an earlier will. Simply naming your future spouse as a beneficiary does not by itself keep the will in force. Under [section 18 of the Wills Act](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18), a will can survive a marriage if it shows that you expected to marry that particular person and intended the will to survive that marriage. The section also contains narrower exceptions, so get the existing wording checked rather than assuming it works.",
+          "Forming a civil partnership has a similar general rule and exceptions under [section 18B](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18B). Converting an existing civil partnership to a marriage under the England and Wales conversion procedure is not the same as marrying afresh for this purpose. If you are already married and are unsure whether your old will survived, get it checked rather than relying on the fact that you still have the signed original.",
+          "Separation alone does not normally cancel a will or remove a gift. Once a divorce is final, [section 18A](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18A) generally treats a former spouse as having died on the date the marriage ended for gifts and appointments like executor or trustee, unless the will shows a contrary intention. [Section 18C](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18C) applies similar rules when a civil partnership ends. That does not mean your children automatically inherit: the fallback wording matters."
+        ]
+      },
+      {
+        "id": "life-events",
+        "heading": "What to check before the wedding or after a change at home",
+        "toolSlot": "review-date-calculator",
+        "body": [
+          "Find the signed original and any codicils. Read them together. Check who would inherit, who would act as executor, and what happens if one of those people dies before you. If you have children from a previous relationship, check the backup gifts and any guardianship provisions rather than assuming the existing plan still fits.",
+          "Review your will after a birth, bereavement, separation, major change in assets or a move abroad. If you are getting married, put the review on the list before the ceremony. Tell the person preparing the documents who you are marrying and when, so they can check the timing and wording.",
+          "[MoneyHelper’s will review checklist](https://www.moneyhelper.org.uk/en/family-and-care/death-and-bereavement/changing-your-will) is a useful starting point. If a change involves jointly owned property, pensions or a business, bring those documents too. Not everything passes under the will."
+        ]
+      },
+      {
+        "id": "codicil-vs-new-will",
+        "heading": "Can a codicil save you rewriting the whole will?",
+        "body": [
+          "A codicil is a separate document that changes part of your will without replacing it. Changing one specific cash gift is an example worth asking about. Changes to several gifts, the people who inherit the rest of the estate, or your wider family arrangements are usually easier to follow in one fresh document.",
+          "[GOV.UK’s update guidance](https://www.gov.uk/make-will/updating-your-will) says a codicil must be signed and witnessed in the same way as a will. Under [section 9](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9) you sign or acknowledge your signature in front of two witnesses who are both present at the same time. Each witness signs or acknowledges their own signature in your presence; they do not have to do that in each other’s presence. Use independent witnesses who do not benefit under the document and are not married to or in a civil partnership with anyone who does. [Section 15](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/15) explains why a gift can fail if a beneficiary or their spouse or civil partner witnesses it.",
+          "Ask for a written quote for both routes, including checking the existing will and any codicils, signing instructions and storage. A shorter document is not automatically cheaper if the old wording needs a careful review. The person doing the work should explain which option they recommend and why."
+        ]
+      },
+      {
+        "id": "what-not-to-do",
+        "heading": "Leave the signed original alone",
+        "body": [
+          "Don’t write new instructions in the margins, cross out a gift or pull out pages. [Section 21](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/21) sets formal rules for alterations after signing. If the original is already marked or damaged, keep it as it is and ask for advice.",
+          "If you make a codicil, keep the signed original with the will and tell your executors where both documents are. If you make a replacement will, ask how to deal with the superseded originals. See our [guide to storing your will in London](/blog/where-to-store-your-will-in-london/)."
+        ]
+      },
+      {
+        "id": "deed-of-variation",
+        "heading": "Changing who receives an inheritance after death is different",
+        "body": [
+          "A variation after death is not a codicil. Beneficiaries whose entitlement is reduced generally need to agree. There are extra issues if a child or someone who cannot consent is affected. The usual two-year window is relevant to the special tax treatment, which is not automatic.",
+          "[GOV.UK’s guidance on changing an inheritance](https://www.gov.uk/alter-a-will-after-a-death) explains when HMRC needs a copy. Ask for advice before signing anything if tax, trusts or property are involved. For a change to your own will during your lifetime, see [our estate planning introduction service](/services/estate-planning/). An independent provider can explain the work and agree fees directly with you.",
+          "This guide explains the general rules in England and Wales. It cannot tell you whether a particular will is valid."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does getting married cancel my will?",
+        "answer": "Usually, yes. One exception is a will that shows you intended it to survive marriage to the particular person you expected to marry. Don’t assume that naming them as a beneficiary is enough."
+      },
+      {
+        "question": "Does separation or divorce cancel my will?",
+        "answer": "Separation alone does not normally change it. Divorce does not revoke the whole will, but gifts and certain appointments for a former spouse usually take effect as if they had died when the marriage ended, unless the will says otherwise."
+      },
+      {
+        "question": "Can I change my own will without rewriting it?",
+        "answer": "A properly signed and witnessed codicil can change part of a will. It can be appropriate for a single change, but handwritten edits to the signed original are not a substitute."
+      },
+      {
+        "question": "How often should I review my will?",
+        "answer": "Review it after major changes in your family, assets or plans, and revisit it periodically even if nothing obvious has changed. GOV.UK recommends reviewing it every five years and after major life changes."
+      }
+    ]
   },
 
 ];

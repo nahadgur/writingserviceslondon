@@ -393,76 +393,86 @@ export const guides: Guide[] = [
 
   // ─── 5. Mirror wills guide ────────────────────────────────────────────────
   {
-    slug: 'mirror-wills-guide',
-    featuredImage: '/images/guides/mirror-wills-guide.webp',
-    featuredImageAlt: 'London couple comparing their separate mirror will documents with an adviser',
-    title: 'Mirror Wills for Couples -- Everything You Need to Know',
-    metaTitle: 'Mirror Wills for Couples — Complete UK Guide 2026',
-    metaDescription: 'Everything about mirror wills for couples in the UK. How they work, the difference from joint wills, the second marriage problem, costs, and when to use them.',
-    category: 'wills',
-    publishDate: '2026-01-15',
-    readingTime: 10,
-    heroHeading: 'Most couples have identical wishes -- mirror wills are how those wishes become legally binding',
-    heroParagraph: 'Mirror wills are the most common estate planning document for couples in England and Wales, and among the most commonly misunderstood. They are not a single document -- they are two legally independent wills with matching provisions. Understanding the distinction matters, particularly when relationships change.',
-    relatedService: 'mirror-wills',
-    relatedLocations: ['clapham', 'islington', 'battersea'],
-    relatedGuides: ['how-to-write-a-will-in-london', 'will-for-unmarried-couples', 'trust-planning-guide'],
-    sections: [
-      {
-        id: 'what-are-mirror-wills',
-        heading: 'What mirror wills are',
-        body: [
-          'Mirror wills are two separate wills -- one for each partner -- that contain matching provisions. Typically, each partner leaves their entire estate to the other, and then both wills specify the same secondary beneficiaries (usually children) and the same executors. The "mirroring" refers to the symmetry of the provisions, not any legal link between the documents.',
-          'Each will is a legally independent document. Either partner can amend or revoke their will at any time without the other\'s knowledge or consent. This is both the strength and the perceived weakness of mirror wills: they give each partner full autonomy, which also means either can change their mind.',
-          'Mirror wills are the most common form of estate planning for married couples and civil partners in England and Wales. They are straightforward to draft, cost-effective (a pair typically costs £250-£550), and appropriate for most straightforward couples with aligned interests.',
-        ],
-      },
-      {
-        id: 'joint-will-difference',
-        heading: 'Mirror wills versus joint wills -- a critical distinction',
-        body: [
-          'A joint will is a single document signed by both partners, which is legally binding on both. In theory, this prevents either partner from changing the provisions after the first death. In practice, joint wills are almost never recommended by English law practitioners, for two reasons.',
-          'First, the law is unclear. English courts have held in various cases that a joint will may or may not be mutually binding -- the position depends on whether a "mutual wills doctrine" can be established, which requires proof of an agreement not to revoke. This uncertainty creates litigation risk rather than protection.',
-          'Second, even if the survivor is bound by the joint will, the restriction is inequitable. If your spouse dies and leaves everything to you, your circumstances may change significantly -- you may need to sell assets, support dependents, or face unexpected care costs. Being irrevocably bound to provisions agreed before those changes is rarely in anyone\'s best interests.',
-          'The mutual wills doctrine, which achieves a similar outcome to a joint will by treating the surviving partner as a constructive trustee, is technically available -- but courts are reluctant to find a binding agreement without very clear evidence. Any couple who want to protect their estate from changes after the first death should consider a life interest trust within their wills rather than a joint will.',
-        ],
-        legalNote: 'The mutual wills doctrine derives from equity and has been considered in cases including Re Goodchild [1997] 1 WLR 1216 and Olins v Walters [2008] EWCA Civ 782. The courts require clear and satisfactory evidence of an agreement not to revoke before imposing a constructive trust on the survivor.',
-      },
-      {
-        id: 'second-marriage-problem',
-        heading: 'The second marriage problem',
-        body: [
-          'The most significant risk with straightforward mirror wills arises when one partner remarries after the first death. If partner A dies and leaves everything to partner B, and partner B subsequently remarries, the new marriage automatically revokes partner B\'s existing will under s.18 of the Wills Act 1837. If partner B dies without making a new will, the estate passes under intestacy -- potentially to the new spouse rather than the children from the original relationship.',
-          'Even if partner B makes a new will after remarrying, they are free to leave the inherited estate (including assets that originally belonged to partner A) to the new spouse or anyone else. The children from the original relationship have no automatic protection.',
-          'This is not a theoretical risk. In London, where estate values are high and longevity is increasing, the gap between the first and second death is often 20 or more years. A lot can change. The solution is to include a life interest trust in the will for the survivor -- the survivor can use and benefit from the estate during their lifetime, but the capital passes to the agreed beneficiaries on the second death. This is covered in our [trust planning guide](/guides/trust-planning-guide/).',
-        ],
-        tip: 'If you have children from a previous relationship, or if your partner does, straightforward mirror wills may not adequately protect their inheritance. Ask your will writer about a life interest trust provision.',
-      },
-      {
-        id: 'unmarried-couples-mirror',
-        heading: 'Mirror wills for unmarried couples',
-        body: [
-          'Mirror wills are equally important -- arguably more important -- for unmarried couples than for married ones. Married partners at least receive the statutory legacy of £322,000 under the intestacy rules. An unmarried partner receives nothing. Mirror wills are the only mechanism that ensures each partner inherits from the other.',
-          'For cohabiting couples in London, mirror wills should be combined with a review of property ownership. Property held as joint tenants passes automatically on the first death regardless of the will; property held as tenants in common does not. Our [guide to wills for unmarried couples](/guides/will-for-unmarried-couples/) covers this in full.',
-        ],
-      },
-      {
-        id: 'when-to-update',
-        heading: 'When mirror wills need to change',
-        body: [
-          'Marriage revokes existing wills. If you are making mirror wills in contemplation of marriage, they should be expressed as "wills made in contemplation of marriage to [name]" to survive the marriage under s.18(3) of the Wills Act 1837. Otherwise, the marriage will automatically revoke both documents.',
-          'The arrival of children is another common trigger for review. A mirror will that leaves everything to the surviving partner with no secondary provision for children is adequate while both partners are alive -- but creates vulnerability if both die in the same accident. Mirror wills for couples with children should include a clear secondary distribution to the children and a guardian appointment.',
-          'Separation or divorce is the most important trigger. Divorce removes an ex-spouse as beneficiary and executor under s.18A of the Wills Act 1837, but the will is not revoked. This means a divorced person who has not updated their will may die intestate in effect -- the former spouse cannot inherit, but the existing provisions for them are void, and there is no valid substitute.',
-        ],
-        legalNote: 'S.18(3) of the Wills Act 1837 (inserted by the Law Reform (Succession) Act 1995) provides that a will expressed to be made in contemplation of a marriage to a specified person is not revoked by the solemnisation of that marriage. The provision is strict -- the marriage must be to the named person.',
-      },
+    "slug": "mirror-wills-guide",
+    "featuredImage": "/images/guides/mirror-wills-guide.webp",
+    "featuredImageAlt": "London couple comparing separate mirror wills with an adviser",
+    "title": "Mirror Wills for Couples: What They Do and Don’t Protect",
+    "metaTitle": "Mirror Wills for Couples and Blended Families",
+    "metaDescription": "How mirror wills work in England and Wales, why they may not protect children from previous relationships and what to ask before signing.",
+    "category": "wills",
+    "publishDate": "2026-01-15",
+    "dateModified": "2026-12-21",
+    "readingTime": 5,
+    "heroHeading": "A mirror will does not lock in what your children inherit",
+    "heroParagraph": "Two separate wills can set out a matching plan. But if one person inherits the assets outright, their own will can ordinarily change. If either of you has children from another relationship, start with what you want to happen to your home and savings after each death.",
+    "relatedService": "mirror-wills",
+    "relatedLocations": [
+      "clapham",
+      "islington",
+      "battersea"
     ],
-    faqs: [
-      { question: 'Can I change my mirror will without telling my partner?', answer: 'Yes. Mirror wills are two independent documents. Either partner can revoke or amend their will at any time without the other\'s knowledge or consent. This is intentional -- English law does not generally permit irrevocable wills. If you want to prevent changes after the first death, a life interest trust within the will is the appropriate mechanism.' },
-      { question: 'Are mirror wills cheaper than two separate wills?', answer: 'Yes, typically. Most will writers charge a reduced combined fee for mirror wills -- usually £250-£550 for the pair, compared to £150-£350 each for single wills drafted separately. The saving reflects the similarity of the drafting work.' },
-      { question: 'What happens to mirror wills if we separate but do not divorce?', answer: 'Nothing automatically -- the wills remain in force. Separation alone does not revoke or amend a will. If you separate, you should review your will immediately. Divorce subsequently removes the former spouse as beneficiary and executor under s.18A of the Wills Act 1837, but does not substitute other provisions.' },
-      { question: 'Do mirror wills need to be updated if we have another child?', answer: 'Not necessarily if the existing wills already make provision for "my children" generically rather than naming specific children. But if the wills name specific children, or if the distribution provisions need adjusting, an update is advisable. In any case, a review on the birth of each child is good practice.' },
+    "relatedGuides": [
+      "how-to-write-a-will-in-london",
+      "will-for-unmarried-couples",
+      "trust-planning-guide"
     ],
+    "sections": [
+      {
+        "id": "what-are-mirror-wills",
+        "heading": "What mirror wills do",
+        "body": [
+          "Mirror wills are two separate documents with similar wishes. Each person might leave their estate to the other and name the same backup beneficiaries. Similar wording does not create a promise to keep either will unchanged. The [Society of Will Writers explains how mirror wills work](https://www.willwriters.com/blog/reflecting-on-mirror-wills/).",
+          "If a will gives assets outright to the survivor, those assets belong to the survivor. A backup gift in the first person’s will does not control where such assets go when the survivor dies."
+        ]
+      },
+      {
+        "id": "joint-will-difference",
+        "heading": "Joint, mirror and mutual wills aren’t the same",
+        "body": [
+          "A joint will describes a single document made by two people. That format alone does not establish an agreement not to change the plan. Mutual wills are different: what matters is whether there was a binding agreement about the terms and whether they could be changed. Matching wording alone does not prove that agreement.",
+          "If you think you made a binding mutual-wills agreement, get advice before changing either document. A proven agreement can affect what the survivor can do. [HMRC’s explanation of mutual wills](https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm12063) describes how they differ from ordinary mirror wills."
+        ]
+      },
+      {
+        "id": "second-marriage-problem",
+        "heading": "When children from a previous relationship could miss out",
+        "body": [
+          "Imagine you each have children from earlier relationships. You leave your share of the home to your partner outright, expecting them to leave it to all the children later. They may fully intend to, but they can ordinarily change their own will. They might also need to sell the home, spend some of the assets or remarry.",
+          "A new marriage usually revokes an earlier will, subject to the exceptions in [section 18 of the Wills Act](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18). If the survivor dies without an effective will, [intestacy rules](https://www.gov.uk/inherits-someone-dies-without-will) determine who inherits their estate. Don’t assume the earlier documents still protect the children named in them.",
+          "If you want your partner to stay in the property but want your share ultimately to reach particular people, ask about a right to occupy or a life interest trust. Ask what happens if your partner moves, who pays for repairs and who makes decisions. A trust is not automatically the right answer. See our [trust planning guide](/guides/trust-planning-guide/)."
+        ]
+      },
+      {
+        "id": "unmarried-couples-mirror",
+        "heading": "If you’re not married, check how your home is owned",
+        "body": [
+          "An unmarried partner does not inherit automatically under intestacy. A home held as beneficial joint tenants normally passes by survivorship. If you hold it as tenants in common, your share can pass under your will and does not automatically go to the co-owner. [GOV.UK explains joint property ownership](https://www.gov.uk/joint-property-ownership). See our [guide for unmarried couples](/guides/will-for-unmarried-couples/) for questions to bring to the review."
+        ]
+      },
+      {
+        "id": "when-to-update",
+        "heading": "Questions to ask before you sign or update",
+        "body": [
+          "Who inherits on each death? What if the survivor changes their will or needs to sell the home? Who owns the property now? If your answers differ, ask what separate plans might look like.",
+          "Review both wills when you marry, form a civil partnership, separate or have a child. Final divorce can affect gifts and appointments to a former spouse without revoking the whole will; the wording can change the outcome. See [section 18A](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18A) and our [guide to updating your will](/guides/updating-your-will/).",
+          "Through [our mirror wills service](/services/mirror-wills/) we can introduce you to an independent provider who can explain the choices and agree fees directly. This is general information for England and Wales, not advice on a particular estate."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can the survivor change an ordinary mirror will?",
+        "answer": "Generally, yes. Matching wording does not bind the survivor. If there may have been a binding mutual-wills agreement, seek advice before making a change."
+      },
+      {
+        "question": "Will my children definitely inherit under our mirror wills?",
+        "answer": "Not if that depends on the survivor keeping the same will or retaining assets inherited outright. The exact wording and ownership matter."
+      },
+      {
+        "question": "Are mirror wills always cheaper?",
+        "answer": "No. Ask for a written quote and what it includes, particularly if you have a blended family or need advice on property or trusts."
+      }
+    ]
   },
 
   // ─── 6. Trust planning guide ──────────────────────────────────────────────
